@@ -1,0 +1,24 @@
+name: Shopstudio öffentlich bereitstellen
+on:
+  push:
+    branches: [main]
+    paths: ['shopstudio/delivery.json']
+permissions:
+  contents: write
+concurrency:
+  group: shopstudio-download
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Geprüften Installer freigeben und ohne Anmeldung herunterladen
+        env:
+          GH_REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+        run: python shopstudio/publish.py
