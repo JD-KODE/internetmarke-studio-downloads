@@ -1,4 +1,33 @@
-# Internetmarke Studio
+# Heimatkraft für JTL-Händler
+
+Zwei Windows-Programme für die Arbeit mit JTL-Wawi und JTL-Shop. Beide Setups sind ohne GitHub-Konto verfügbar. Du kannst jedes Programm einzeln installieren.
+
+| Programm | Windows 10 oder 11 · 64 Bit | Hilfe |
+| --- | --- | --- |
+| **Shopstudio** – Artikel und Varianten prüfen, KI-Vorschläge vergleichen, Bilder und Newsletter bearbeiten | [Shopstudio 0.29.3 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.29.3/Heimatkraft-Shopstudio-Setup-0.29.3.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/shopstudio-v0.29.3) |
+| **Versandstudio** – Lieferscheine laden, Internetmarken und DHL-Labels drucken und Sendungen verfolgen | [Versandstudio 1.0.16 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.16/Heimatkraft-Versandstudio-Setup-1.0.16.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/v1.0.16) |
+
+> [!IMPORTANT]
+> Ist die **DHL-Automatik im Echtbetrieb** aktiviert, kann sie nach dem Neustart wieder kostenpflichtige Sendungen buchen und Labels drucken. Schalte sie vor dem Update aus, wenn du das vermeiden möchtest. Sichere vor einer Aktualisierung deine Daten.
+
+## Was kostet die Nutzung?
+
+- **Shopstudio** ist bis einschließlich **31. Dezember 2026** ohne Lizenzgebühr nutzbar. Du brauchst für KI-Funktionen einen eigenen Zugang. Dein KI-Anbieter kann die Nutzung berechnen. Ab 1. Januar 2027 bleiben gespeicherte Texte, Entwürfe und Verlauf ohne aktive Lizenz im Lesemodus zugänglich. Prüfe rechtzeitig geplante PC-Backups und offene Wartungen.
+- **Versandstudio** umfasst ohne Abo 100 reguläre Versandlabels oder Internetmarken pro Firma und Kalendermonat. Käufe im Marken-Shop zählen nicht mit. Porto und Versandkosten fallen separat an.
+- **Eine Firmenlizenz** für 9,90 € netto monatlich zuzüglich Umsatzsteuer gilt für beide Programme und alle Arbeitsplätze der Firma. Bestehende Abos und Dauerlizenzen gelten weiter. Durch Download oder Update entsteht kein Abo.
+
+[Produktübersicht](https://heimatkraft.de/internetmarke-studio/) · [Downloads](https://heimatkraft.de/internetmarke-studio/downloads.html) · [Lizenz und Preise](https://heimatkraft.de/internetmarke-studio/lizenz.html) · [Hilfe](https://heimatkraft.de/internetmarke-studio/hilfe.html)
+
+Heimatkraft ist ein unabhängiges Angebot für Unternehmen. JTL, Deutsche Post und DHL sind keine Herausgeber dieser Programme. Der Quellcode bleibt privat.
+
+---
+
+<details>
+<summary>Archiv · Internetmarke Studio bis 0.23.18</summary>
+
+**Historischer Stand.** Die folgenden Angaben zu Preisen, Funktionen und Installation beziehen sich ausschließlich auf frühe Betaversionen. Für die aktuellen Programme gelten die Angaben oben.
+
+### Internetmarke Studio
 
 **Kostenlose Windows-App · öffentliche Beta 0.23.18**
 
@@ -8,9 +37,7 @@
 4. **Archiv & Drucklayout:** Marken finden, Nummern kopieren, Wawi-Status sehen und eigene Etiketten gestalten.
 5. **Porto automatisch aufladen – BETA:** optionaler Guthabengrenzwert und Aufladebetrag per SEPA-Lastschrift.
 
-[**Windows-Setup herunterladen**](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/latest) · [Einrichtung und Update](INSTALLATION.md)
-
-## Neu in 0.23.18
+### Neu in 0.23.18
 
 - Kompakte Statusleiste für **JTL-ERP, Post, Drucker und Updates**, ohne doppelte Routinemeldungen. Details beim Darüberfahren, Einstellungen per Klick.
 - Konkrete Hinweise direkt in der Sendungszeile mit passender Aktion per Doppelklick.
@@ -18,14 +45,14 @@
 - **Portokasse aufladen** neben Aktualisieren; **Sendungen laden** neben **Sendungsdetails** unter der Liste.
 - Kauf- und Archivsperren bleiben erhalten. Kauf und Druck erfolgen weiterhin erst nach Wawi-Freigabe.
 
-## Neu in 0.23.17
+### Neu in 0.23.17
 
 - Status direkt in der Spalte **Wawi-Status**, ohne zusätzliche Filter- oder Aktionsleiste.
 - Hinweise per Doppelklick; Aktionen per Rechtsklick auf die Sendung.
 - Ältere Archivkäufe mit Prüfhinweis werden nicht mehr zusätzlich im Versand angezeigt. Archivdaten und Kaufsperren bleiben erhalten.
 - Prüfhinweise verändern den gespeicherten Wawi-Datenstand nicht mehr.
 
-## Neu in 0.23.16
+### Neu in 0.23.16
 
 - Einzelne problematische Sendungen werden zur Prüfung zurückgestellt; andere gültige, von Wawi freigegebene Sendungen laufen weiter.
 - Sendungsstatus **Wartet auf Wawi**, **In Bearbeitung** und **Bitte prüfen**; ab 0.23.17 direkt in der Sendungszeile.
@@ -34,16 +61,14 @@
 - Erkannte Updates bleiben deutlich in der Statusleiste sichtbar.
 - Kürzerer Einrichtungsassistent und neuer Schalter **Porto automatisch aufladen AN/AUS · BETA** direkt im Versand. Beim Aktivieren Guthabengrenze, Betrag und wiederholte Lastschrift bestätigen.
 
-[Aktueller Forumsbeitrag](https://forum.jtl-software.de/threads/beta-kostenlos-internetmarke-studio-jtl-csv-einlesen-internetmarken-kaufen-und-drucken.250123/#post-1373008)
-
-## Neu in 0.23.15
+### Neu in 0.23.15
 
 - Vollständige Namen werden auch in nur einem Namensfeld akzeptiert und unverändert übernommen.
 - Gültige Namens- und Adresskorrekturen aus Wawi werden beim Ausführen übernommen. Paketzuordnung und Schutz vor Doppelkauf bleiben bestehen.
 - Adresshinweise benennen das fehlende oder ungültige Feld.
 - **Ignorieren und weitermachen:** Betroffene Sendungen für diese Sitzung ohne Kauf und Druck auslassen. Die übrigen freigegebenen Sendungen können nach Aktivierung der Automatik weiterlaufen. Geänderte Daten und ein Neustart führen zu einer erneuten Prüfung.
 
-## Neu in 0.23.14
+### Neu in 0.23.14
 
 - Offene Lieferscheine bleiben sichtbar, wenn andere Sendungen eine Prüfung benötigen. Hinweise nennen den Lieferschein und den Grund; unklare Freigaben berechtigen nicht zum Kauf.
 - Kompakte Statusleiste unten mit farbigem Moduspunkt und Text.
@@ -53,13 +78,13 @@
 
 Ein gültiges SEPA-Mandat in der Portokasse ist erforderlich. PayPal-Aufladung nur über die Post-Webseite. Automatisches Aufladen läuft nur bei geöffneter App, auch im Hintergrund, und nicht im Testlauf. Echte Lastschriften wurden im Entwicklungstest nicht ausgeführt. Vorhandene unklare Kaufversuche werden nicht pauschal erneut gekauft.
 
-## Hinweise zum Ablauf
+### Hinweise zum Ablauf
 
 Studio muss den offenen Lieferschein zuvor erfasst haben. Die Versandart wird erst nach „Ausführen“ ausgewertet und über eine einmalige Zuordnung dem Portoprodukt zugewiesen. CSV bleibt als Alternative verfügbar. Die JTL-Anbindung verarbeitet eindeutig zuordenbare Lieferscheine mit genau einem Paket. Sie ergänzt die Sendungsnummer per SQL; sie löst keinen vollständigen Versandabschluss über jtlCore.dll und keine erneute Plattformmeldung aus. Den eigenen Wawi-/Plattformablauf prüfen.
 
 DHL und andere Anbieter können unter **Wawi & Versandquelle → Versandarten → DHL (extern) oder Andere** ausgeschlossen werden. Sie werden nach erkannter Wawi-Freigabe ohne Internetmarkenkauf archiviert. Es werden keine DHL-Etiketten erstellt.
 
-## Update
+### Update
 
 Daten sichern → Studio vollständig beenden, auch neben der Windows-Uhr → Setup über die vorhandene Installation installieren → ersten Ablauf kontrolliert prüfen. Kein separates Python nötig.
 
@@ -68,3 +93,5 @@ Automatisierte Tests sowie Windows-Installation und Programmstart erfolgreich ge
 Öffentliche Beta, Nutzung auf eigene Verantwortung; gesetzliche Ansprüche bleiben unberührt. Software kostenlos, Porto kostenpflichtig. Freigegebene Live-Automatik kauft ohne Einzelrückfrage. „Druck übergeben“ bestätigt die Windows-Übergabe, nicht den Papierausdruck. Installer unsigniert. Unabhängiges Projekt, kein offizielles Produkt von JTL, DHL oder Deutsche Post.
 
 Dieses Repository enthält Downloads und Dokumentation. **Der Quellcode bleibt privat.**
+
+</details>
