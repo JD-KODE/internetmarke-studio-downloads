@@ -1,0 +1,20 @@
+{
+  "version": "0.31.0",
+  "package": {
+    "blobs": [
+      "ade0b43bf2e8a15e444ffe56275c4d487cc4efd7",
+      "65108e8efe75867795965d714aaae3c09ca0d274",
+      "7610c8348cac7b2236c8c73eeeb4341e3028255c",
+      "016f36daa8492bf9540a8ee187920dcb2a9f6458",
+      "d0d9385207f40e13f982e24e89355fb3043eea8f"
+    ],
+    "sha256": "bce33abf6af6672c97287599c82534654957624405912913b9968db138413050"
+  },
+  "icon": {
+    "blobs": [
+      "c8c22c1db273c19f5ed064d8c0fbbc556f2cd34f"
+    ],
+    "sha256": "64ce3855d96791001fe200f55de774aa09fa2d50303dece70a98137386a97712"
+  },
+  "notes": "Heimatkraft Shopstudio 0.31.0 für Windows\n\n- Der Newsletter führt in vier Schritten durch Aktion, Kundenauswahl, Entwurf und Versand. Vorlagen haben Symbole, Datumsfelder einen gemeinsamen Kalenderstil.\n- Kontakte lassen sich auch mit der E-Mail-Adresse allein hinzufügen. Der Abgleich mit den bestätigten Shop-Abos bleibt erhalten. Die Anrede berücksichtigt Privatpersonen und Firmen.\n- In Schritt 1 lässt sich der Newsletter bei Bedarf aktivieren. Absender und SMTP-Zugang können pro Shop oder für alle Shops desselben Händlers eingerichtet werden.\n- Die optionale Rabatt-Automatik erstellt beim freigegebenen Versand einen JTL-Coupon für die vorgestellten Artikel. Code und letztes Gültigkeitsdatum stehen in der Mail. Vorschau und Testmail lösen keine Aktion aus.\n- Die Shop-Wartung trennt die Vollständigkeit der Pluginliste vom Versionsvergleich. Über die Statusleiste und offene Verbindungen kommst du direkt zu den passenden Einstellungen.\n\n**Für die eigene Empfängerauswahl und automatische Coupons** zuerst laufende Aktionen abschließen. Unter **Newsletter → Einrichtung & Status** die Erweiterung 1.1.0 übertragen und im JTL-Plugin-Manager aktivieren oder aktualisieren. Abos abgleichen und vor der Freigabe eine Testmail prüfen. Die klassische Übergabe an JTL-Gruppen bleibt ohne Rabatt-Automatik verfügbar.\n"
+}
