@@ -4,7 +4,7 @@ Zwei Windows-Programme für die Arbeit mit JTL-Wawi und JTL-Shop. Beide Setups s
 
 | Programm | Windows 10 oder 11 · 64 Bit | Hilfe |
 | --- | --- | --- |
-| **Shopstudio** – Artikel und Varianten prüfen, KI-Vorschläge vergleichen, Bilder und Newsletter bearbeiten | [Shopstudio 0.31.0 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.31.0/Heimatkraft-Shopstudio-Setup-0.31.0.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/shopstudio-v0.31.0) |
+| **Shopstudio** – Artikel und Varianten prüfen, KI-Vorschläge vergleichen, Bilder und Newsletter bearbeiten | [Shopstudio 0.35.0 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.35.0/Heimatkraft-Shopstudio-Setup-0.35.0.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/shopstudio-v0.35.0) |
 | **Versandstudio** – Lieferscheine laden, Internetmarken und DHL-Labels drucken und Sendungen verfolgen | [Versandstudio 1.0.18 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.18/Heimatkraft-Versandstudio-Setup-1.0.18.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/v1.0.18) |
 
 > [!IMPORTANT]

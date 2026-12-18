@@ -1,8 +1,10 @@
 # Heimatkraft Shopstudio für Windows
 
-[Shopstudio 0.31.0 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.31.0/Heimatkraft-Shopstudio-Setup-0.31.0.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.31.0/Heimatkraft-Shopstudio-Setup-0.31.0.sha256)
+[Shopstudio 0.35.0 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.35.0/Heimatkraft-Shopstudio-Setup-0.35.0.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.35.0/Heimatkraft-Shopstudio-Setup-0.35.0.sha256)
 
-Für die eigene Empfängerauswahl und automatische Rabattcoupons bitte **Heimatkraft Newsletter 1.1.0** unter **Newsletter → Einrichtung & Status** übertragen und im JTL-Plugin-Manager aktivieren oder aktualisieren. Laufende Aktionen vorher abschließen. Jede neue Aktion zuerst per Testmail prüfen.
+Unter **Einstellungen → Shopdateien → Zugang** wählst du Protokoll und Verschlüsselung. Shopstudio erkennt den JTL-Shop automatisch. Für FTP mit TLS kannst du **FTP** und **Automatisch** verwenden. Der erste Versuch nutzt explizites TLS auf Port 21. [Dateizugang einrichten](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html#dateizugang)
+
+Für die eigene Empfängerauswahl und automatische Rabattcoupons bitte laufende Sendungen abschließen. Übertrage **Heimatkraft Newsletter 1.2.0** unter **Newsletter → Einrichtung & Status** und aktualisiere und aktiviere die Erweiterung im JTL-Plugin-Manager. Prüfe jede neue Aktion zuerst per Testmail.
 
 [Öffentliche Shopstudio-Versionen und Windows-Setup](https://github.com/JD-KODE/internetmarke-studio-downloads/releases?q=shopstudio)
 
