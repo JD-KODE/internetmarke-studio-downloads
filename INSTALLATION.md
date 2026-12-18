@@ -1,3 +1,29 @@
+# Heimatkraft Versandstudio 1.0.17 für Windows
+
+## Vor einem Update
+
+Sichere deine Daten. **Schalte die DHL-Automatik im Echtbetrieb vor dem Update aus, wenn du nach dem nächsten Start keine kostenpflichtigen Buchungen auslösen möchtest.** Warte laufende Vorgänge ab und beende Versandstudio über das Symbol neben der Windows-Uhr. Das Schließen des Fensters allein kann die App im Hintergrund weiterlaufen lassen.
+
+## Installieren
+
+1. Lade [Heimatkraft-Versandstudio-Setup-1.0.17.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.17/Heimatkraft-Versandstudio-Setup-1.0.17.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.17/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
+2. Installiere das Update in den bisherigen Programmordner. Die Nutzungsbedingungen und die Datenschutzhinweise erscheinen auf eigenen Seiten. Du findest die Texte später unter **Einstellungen → Hilfe & Updates → Anbieter & Rechtliches → Softwaredokumente**.
+3. Am Ende kannst du **Versandstudio jetzt starten** und **Shopstudio herunterladen und installieren** unabhängig voneinander wählen. Beide Optionen sind zunächst ausgeschaltet. Eine vorhandene Shopstudio-Installation bleibt erhalten.
+4. Bei Auswahl des zusätzlichen Downloads prüft Versandstudio Größe und SHA-256 der öffentlichen Shopstudio-Version 0.31.0. Shopstudio führt dich durch einen eigenen Assistenten. Wenn du dort abbrichst, bleibt Versandstudio installiert.
+
+Wenn du die private Testversion 1.0.17 genutzt hast, schließe sie vor der Installation. Wähle den regulären Programmordner und öffne danach die Verknüpfung **Heimatkraft Versandstudio** ohne den Zusatz „Test“. Beide Versionen greifen im selben Windows-Konto auf gemeinsame Einstellungen und das Versandarchiv zu.
+
+## Einrichtung und Hilfe
+
+Nutze für eine neue Installation den Einrichtungsassistenten und prüfe vor der ersten echten Sendung Drucker, Zugang und Versandart. Du kannst den Shopstudio-Banner nach der Installation von Shopstudio ausblenden und unter **Einstellungen → Hilfe & Updates** wieder einblenden.
+
+[Einrichtungsanleitung](https://heimatkraft.de/internetmarke-studio/dokumentation.html#einrichten) · [Updates und Sicherungen](https://heimatkraft.de/internetmarke-studio/dokumentation.html#updates) · [Alle Versionshinweise](https://heimatkraft.de/internetmarke-studio/neu.html)
+
+---
+
+<details>
+<summary>Archiv · Anleitung für Internetmarke Studio 0.23.15</summary>
+
 # Internetmarke Studio 0.23.15 – Einrichtung und Update
 
 ## 1. Installieren
@@ -44,3 +70,5 @@ Unter **Einstellungen → Datenschutz** Aufbewahrung und Sicherung festlegen. CS
 Bei Fehlern zuerst Archiv und Windows-Druckwarteschlange prüfen. Kein erneuter Kauf einer bereits gekauften oder unklaren Marke. Für Rückmeldungen App-/Windows-/Wawi-Version und Ablauf nennen; keine Passwörter, Kundenadressen oder scannbaren Marken veröffentlichen.
 
 Öffentliche Beta auf eigene Verantwortung; gesetzliche Ansprüche bleiben unberührt. Software kostenlos, Porto kostenpflichtig. Kein offizielles Produkt von JTL oder Deutsche Post.
+
+</details>
