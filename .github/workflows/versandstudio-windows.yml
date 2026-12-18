@@ -1,4 +1,4 @@
-name: Versandstudio 1.0.18 unter Windows prüfen und veröffentlichen
+name: Versandstudio 1.0.19 unter Windows prüfen und veröffentlichen
 on:
   push:
     branches: [main]
@@ -38,7 +38,7 @@ jobs:
         run: python windows.py test
       - uses: actions/upload-artifact@v4
         with:
-          name: Versandstudio-1.0.18
+          name: Versandstudio-1.0.19
           path: versandstudio/output/*
           if-no-files-found: error
           retention-days: 7
@@ -54,7 +54,7 @@ jobs:
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
-          name: Versandstudio-1.0.18
+          name: Versandstudio-1.0.19
           path: out
       - name: Getestete Dateien freigeben und öffentliche Downloads verifizieren
         env:

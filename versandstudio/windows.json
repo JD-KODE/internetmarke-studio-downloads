@@ -1,18 +1,18 @@
 {
-  "version": "1.0.18",
+  "version": "1.0.19",
   "files": {
-    "InternetmarkeStudio.exe": "e231886c8c53cdee35ca783887a1d113e1f2ce8372b7988b56b1e3665da1b6f8",
+    "RELEASE-NOTES.txt": "9f0ddca32aeb3e7f6773367863acad8a85952980e2e6fa2c959a8ca84a498861",
     "app/assets/studio-icon.ico": "246f5c2a9fbb1c17a8aa0c7a30d7bdae18281fdbd2ea565be378c17c01f8f9c8",
     "recht/Datenschutz.txt": "b0fa356dbcfc16fa2fcc5b3df5e60c1b2218a67989460df3d805195091e6e884",
     "recht/Nutzungsbedingungen.txt": "1350c3317bd831efb7c45846d3c0a45329b6bd4b15388590a924208d022a1d0b",
-    "RELEASE-NOTES.txt": "0d6daa9272c7f0e30084c5c206b02270a6266748440b2bec9cb2882c05fba8f3"
+    "InternetmarkeStudio.exe": "c0e001ee6d140ba6b0f16ef1dad88d4051b90774a2420c4b18cf6c2dd739edcc"
   },
-  "sha256": "b92242653982349960c29ff645910b7feb08bcc425728e202dc11adf02765639",
+  "sha256": "78f3856801951a9578750b6cda49454d0deb6316abef4d80a41e8550ba2ca806",
   "blobs": [
-    "3483fcb6a8c2aad290ac796cd5dba38d92376e55",
-    "6b74b5485813c32f675ad9e3b371f408f66cc6e5",
-    "b93c8a099dd4a9b27e0e575a20654ef71b181352",
-    "6ed1ccf779aa8a49b00b450d4abb661be8887c68"
+    "eac5d06c807f5b6a662ee3a8d63653400007c591",
+    "1168be7a532d40130820b4914860bd32eee75849",
+    "d958a346dfb2a6e32a705dc089ee1ccff0a293d4",
+    "e138716e536da18fbe90bc0a1649107de02eedf5"
   ],
   "revision": 1
 }

@@ -13,7 +13,7 @@ import urllib.request
 import zipfile
 
 REPO = 'JD-KODE/internetmarke-studio-downloads'
-VERSION = '1.0.18'
+VERSION = '1.0.19'
 APP = 'InternetmarkeStudio.exe'
 TARGET = Path(os.environ['RUNNER_TEMP']) / 'Versandstudio'
 BASE = 'https://github.com/' + REPO + '/releases/download/'
@@ -35,10 +35,10 @@ def install(exe, path):
 
 def prepare():
     old = Path('previous.exe')
-    urllib.request.urlretrieve(BASE + 'v1.0.17/Heimatkraft-Versandstudio-Setup-1.0.17.exe', old)
-    assert digest(old) == 'f077897977c4c31d1f54becaeb2143f525b25ea42f13ac2631f465f8643b1e7d'
+    urllib.request.urlretrieve(BASE + 'v1.0.18/Heimatkraft-Versandstudio-Setup-1.0.18.exe', old)
+    assert digest(old) == '0ad76524e41d976f6a6d4183ce155ad5bfea4c2038d5cfdaaf591f471b1dc7b8'
     assert not TARGET.exists() and install(old, TARGET) == 0
-    assert digest(TARGET / APP) == 'bb6731227229a2c0986b9c41f423a40bd83160b2eb378ed941274e00d5568d8e'
+    assert digest(TARGET / APP) == 'e231886c8c53cdee35ca783887a1d113e1f2ce8372b7988b56b1e3665da1b6f8'
     dist = Path('dist/InternetmarkeStudio')
     dist.mkdir(parents=True)
     for folder in ('_internal', 'jtl-bridge'):
@@ -62,7 +62,7 @@ def prepare():
             out = dist / APP if name == APP else Path(name)
             out.write_bytes(archive.read(name))
             assert digest(out) == CFG['files'][name]
-    print('Öffentliche Basis 1.0.17 und alle aktualisierten Dateien geprüft.')
+    print('Öffentliche Basis 1.0.18 und alle aktualisierten Dateien geprüft.')
 
 
 def smoke(path, provider=''):
