@@ -1,4 +1,4 @@
-# Heimatkraft Versandstudio 1.0.17 für Windows
+# Heimatkraft Versandstudio 1.0.18 für Windows
 
 ## Vor einem Update
 
@@ -6,12 +6,24 @@ Sichere deine Daten. **Schalte die DHL-Automatik im Echtbetrieb vor dem Update a
 
 ## Installieren
 
-1. Lade [Heimatkraft-Versandstudio-Setup-1.0.17.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.17/Heimatkraft-Versandstudio-Setup-1.0.17.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.17/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
+1. Lade [Heimatkraft-Versandstudio-Setup-1.0.18.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.18/Heimatkraft-Versandstudio-Setup-1.0.18.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.18/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
 2. Installiere das Update in den bisherigen Programmordner. Die Nutzungsbedingungen und die Datenschutzhinweise erscheinen auf eigenen Seiten. Du findest die Texte später unter **Einstellungen → Hilfe & Updates → Anbieter & Rechtliches → Softwaredokumente**.
 3. Am Ende kannst du **Versandstudio jetzt starten** und **Shopstudio herunterladen und installieren** unabhängig voneinander wählen. Beide Optionen sind zunächst ausgeschaltet. Eine vorhandene Shopstudio-Installation bleibt erhalten.
 4. Bei Auswahl des zusätzlichen Downloads prüft Versandstudio Größe und SHA-256 der öffentlichen Shopstudio-Version 0.31.0. Shopstudio führt dich durch einen eigenen Assistenten. Wenn du dort abbrichst, bleibt Versandstudio installiert.
 
-Wenn du die private Testversion 1.0.17 genutzt hast, schließe sie vor der Installation. Wähle den regulären Programmordner und öffne danach die Verknüpfung **Heimatkraft Versandstudio** ohne den Zusatz „Test“. Beide Versionen greifen im selben Windows-Konto auf gemeinsame Einstellungen und das Versandarchiv zu.
+Wenn du die private Testversion 1.0.18 genutzt hast, schließe sie vor der Installation. Wähle den regulären Programmordner und öffne danach die Verknüpfung **Heimatkraft Versandstudio** ohne den Zusatz „Test“. Beide Versionen greifen im selben Windows-Konto auf gemeinsame Einstellungen und das Versandarchiv zu.
+
+## Fortschritt bei Updates
+
+Öffne **Einstellungen → Hilfe & Updates → Software-Updates** und wähle **Nach Updates suchen**. Wenn eine neue Version verfügbar ist, wähle **Herunterladen und installieren** und bestätige den Download.
+
+Ab der installierten Version 1.0.18 erscheint der Fortschritt in der Fenstermitte. Beim Wechsel von einer älteren Version auf 1.0.18 siehst du noch die bisherige Anzeige.
+
+- Beim Verbindungsaufbau siehst du, wie lange du schon wartest.
+- Beim Download erscheinen der Fortschrittsbalken, der Prozentwert und die geladenen Megabyte.
+- Nach dem Download sichert Versandstudio ausgewählte Einstellungen, prüft die Datei erneut und öffnet den Installationsassistenten. Warte, bis er erscheint.
+
+Auch beim optionalen Download von Shopstudio im Windows-Setup siehst du den Fortschritt.
 
 ## Einrichtung und Hilfe
 
