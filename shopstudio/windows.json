@@ -1,14 +1,14 @@
 {
-  "version": "0.35.0",
+  "version": "0.36.1",
   "package": {
     "blobs": [
-      "3db7fda5f6c4e23e9b70021a222aad309a9fac62",
-      "450c190b00121e55633f582de875254e71d063f1",
-      "7b1af8a24c9b46d402e7f363691227665b344d01",
-      "b13b0a0b7d37a2739382298b781c2151dfecae54",
-      "8df3389936530c9fe41be72d2a8ab54f167c3c53"
+      "663b31140748e0ca20e193042ca0e6f0a24a21c1",
+      "ff779441b7b0dbaeb84d8e747b1cf3b24d6a78d5",
+      "249e5f2d93d8ba0c146dbaa0c9208d6b7f9fa600",
+      "bd34474de38df3c259afac5fc749d321d85d60ba",
+      "d59952ae3ef73ea9ba54c02c1a5b83530d3d3f69"
     ],
-    "sha256": "e9783da428a4a5ee9560edced32665dde6009cbf1eb984b3f20db6fce557c697"
+    "sha256": "9d5a1eb1fe65adda56373004c9b9c41c38f5671545b39b9d3489872285295697"
   },
   "icon": {
     "blobs": [
@@ -16,6 +16,6 @@
     ],
     "sha256": "64ce3855d96791001fe200f55de774aa09fa2d50303dece70a98137386a97712"
   },
-  "distribution_sha256": "b477d05c1641d5e8ac510079420393da0c04596945d2e41ec334ff76e299ac0b",
-  "notes": "Heimatkraft Shopstudio 0.35.0 für Windows\n\n- Unter **Einstellungen → Shopdateien → Zugang** wählst du Protokoll und Verschlüsselung getrennt. Shopstudio setzt den passenden Standardport und erkennt die JTL-Installation automatisch. Ein Ordner muss nicht mehr angegeben werden.\n- Die Automatik prüft zuerst explizites FTP über TLS auf Port 21. Sie wechselt niemals selbstständig zu unverschlüsseltem FTP. SFTP über SSH und implizites FTPS sind ebenfalls verfügbar.\n- Beim Verbindungstest siehst du, wie weit die Prüfung gekommen ist. Nur bei freigegebenen Änderungen prüft Shopstudio das Schreiben mit einer temporären Datei und entfernt sie anschließend.\n- Unter **Artikelbilder** kannst du Alt-Texte nach dem Wawi-Abgleich auf der Produktseite prüfen und Abweichungen bearbeiten.\n- Im Newsletter lassen sich Artikel und Empfänger gezielter auswählen. Eine Testmail an die eigene Testadresse ist ohne Kundenscan möglich. Unter **Hilfe & Updates** kannst du den belegten Speicher prüfen und bereinigen.\n\n**Für Newsletter-Nutzer beim Wechsel von 0.31.0**\nLaufende Sendungen zuerst abschließen. Unter **Newsletter → Einrichtung & Status** die Erweiterung **Heimatkraft Newsletter 1.2.0** für den jeweiligen Shop übertragen oder als private ZIP speichern. Im JTL-Plugin-Manager aktualisieren und aktivieren. Dann die Abos abgleichen und eine Testmail prüfen.\n"
+  "distribution_sha256": "071a2c3e963f7cf56307af102f65ec98d1133c213443d43564b70c2682f33009",
+  "notes": "Heimatkraft Shopstudio 0.36.1 für Windows\n\n- **Artikel** zeigt die Kennzeichnung „Vaterartikel“ farbig direkt neben der Artikelnummer. So erkennst du auf einen Blick, ob du den Vaterartikel bearbeitest.\n- **Produktbilder und Alt-Texte** hat die gleichen Schaltflächen für den vorherigen und den nächsten Artikel wie der Artikeleditor. „Bild mit KI optimieren“ findest du unten neben „KI-Vorschlag“.\n- **Newsletter** prüft beim Öffnen, was dem ausgewählten Shop noch fehlt. Nach der Einrichtung gelangst du direkt zu den vier Schritten der Kampagne. Über „Einrichtung & Status“ kannst du deine Angaben später bearbeiten.\n- **Heimatkraft Newsletter 1.2.0** lässt sich direkt aus Shopstudio installieren und aktivieren. Liegt das verknüpfte Plugin schon im Shop, ist kein erneuter Upload nötig. Shopstudio prüft anschließend die Verbindung.\n- Bei fehlenden Einstellungen führt „Zur Einrichtung“ direkt zum passenden Bereich. Die Vorlagenliste nutzt die ganze Feldbreite. Die Auswahlpfeile sind einheitlich und der Fehler „popdown“ beim Scrollen in geöffneten Listen ist behoben.\n\n**Vor dem ersten Versand** prüfe bitte die Zustellung mit einer Testmail. Der Einrichtungsassistent versendet selbst keine Nachrichten.\n"
 }

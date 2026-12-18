@@ -7,9 +7,9 @@ from publish import gh,wait_public,REPO
 
 assert os.environ['GH_REPO']==REPO
 info=json.loads(Path('shopstudio/windows.json').read_text(encoding='utf-8'))
-assert info['version']=='0.35.0'
-tag='shopstudio-v0.35.0'
-exe=Path('out/Heimatkraft-Shopstudio-Setup-0.35.0.exe')
+assert info['version']=='0.36.1'
+tag='shopstudio-v0.36.1'
+exe=Path('out/Heimatkraft-Shopstudio-Setup-0.36.1.exe')
 size=exe.stat().st_size
 digest=hashlib.sha256(exe.read_bytes()).hexdigest()
 assert digest==os.environ['SHA256'] and size==int(os.environ['SIZE'])
@@ -19,7 +19,7 @@ notes=Path('out/notes.md')
 notes.write_text(info['notes'],encoding='utf-8')
 releases=json.loads(gh('release','list','--limit','1000','--json','tagName,isDraft'))
 assert not any(r['tagName']==tag for r in releases), 'Version bereits vorhanden'
-gh('release','create',tag,'--draft','--latest=false','--title','Heimatkraft Shopstudio 0.35.0','--notes-file',str(notes),str(exe),str(sums))
+gh('release','create',tag,'--draft','--latest=false','--title','Heimatkraft Shopstudio 0.36.1','--notes-file',str(notes),str(exe),str(sums))
 release=json.loads(gh('release','view',tag,'--json','databaseId,isDraft'))
 assert release['isDraft']
 items=json.loads(gh('api',f"repos/{REPO}/releases/{int(release['databaseId'])}/assets"))
