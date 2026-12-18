@@ -89,7 +89,6 @@ begin
     Result := PrivacyRead.Checked;
     if not Result then begin
       MsgBox('Bitte bestätige, dass du die Datenschutzhinweise zur Kenntnis genommen hast.', mbInformation, MB_OK);
-      PrivacyRead.SetFocus;
     end;
   end;
 end;
