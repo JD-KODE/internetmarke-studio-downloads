@@ -1,0 +1,65 @@
+name: Versandstudio 1.0.17 unter Windows prüfen und veröffentlichen
+on:
+  push:
+    branches: [main]
+    paths: ['versandstudio/windows.json']
+concurrency:
+  group: publish-update
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  setup:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    outputs:
+      digest: ${{ steps.check.outputs.digest }}
+      bytes: ${{ steps.check.outputs.bytes }}
+    defaults:
+      run:
+        working-directory: versandstudio
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Geprüfte Komponenten und öffentliche Vorgängerversion übernehmen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python windows.py prepare
+      - name: Windows-Installer mit Inno Setup erstellen
+        run: |
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" /Q Setup.iss
+          if ($LASTEXITCODE -ne 0) {throw 'Fehler beim Erstellen des Installers'}
+      - name: Update, Neuinstallation, Programmstart und optionalen Download prüfen
+        id: check
+        run: python windows.py test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Versandstudio-1.0.17
+          path: versandstudio/output/*
+          if-no-files-found: error
+          retention-days: 7
+  publish:
+    needs: setup
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: Versandstudio-1.0.17
+          path: out
+      - name: Getestete Dateien freigeben und öffentliche Downloads verifizieren
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          SIZE: ${{ needs.setup.outputs.bytes }}
+          SHA256: ${{ needs.setup.outputs.digest }}
+        run: python3 versandstudio/publish.py

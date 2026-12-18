@@ -1,0 +1,17 @@
+{
+  "version": "1.0.17",
+  "files": {
+    "InternetmarkeStudio.exe": "bb6731227229a2c0986b9c41f423a40bd83160b2eb378ed941274e00d5568d8e",
+    "app/assets/studio-icon.ico": "246f5c2a9fbb1c17a8aa0c7a30d7bdae18281fdbd2ea565be378c17c01f8f9c8",
+    "recht/Datenschutz.txt": "b0fa356dbcfc16fa2fcc5b3df5e60c1b2218a67989460df3d805195091e6e884",
+    "recht/Nutzungsbedingungen.txt": "1350c3317bd831efb7c45846d3c0a45329b6bd4b15388590a924208d022a1d0b",
+    "RELEASE-NOTES.txt": "340398a74bd5d13339948f2d9d707254b98eb5c7d927101077691dea5807a4fa"
+  },
+  "sha256": "6ca117e2f67e73b2c8c1aed25b7b84b6fcfb29cc02a69239ba6000403f256223",
+  "blobs": [
+    "8b3bcba09a3841ca0b0ea507b653221cd898660d",
+    "053551c083e8958adf844f510aa47691cd58e3f9",
+    "3a8b249a6e02c17b45b23158dc4ef067d00fa557",
+    "ef36e4b016db1aa345d382f223bdce8a95ae4f1e"
+  ]
+}
