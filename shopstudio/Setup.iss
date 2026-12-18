@@ -2,13 +2,13 @@
 AppId=Heimatkraft.Shopstudio
 AppName=Heimatkraft Shopstudio
 SetupIconFile=assets\shopstudio.ico
-AppVersion=0.31.0
-AppVerName=Heimatkraft Shopstudio 0.31.0
+AppVersion=0.35.0
+AppVerName=Heimatkraft Shopstudio 0.35.0
 AppPublisher=Dimitri Ruppel
 AppSupportURL=mailto:info@heimatkraft.de
 VersionInfoCompany=Dimitri Ruppel
 VersionInfoDescription=Heimatkraft Shopstudio für Windows
-VersionInfoVersion=0.31.0.0
+VersionInfoVersion=0.35.0.0
 WizardStyle=modern
 LicenseFile=recht\Nutzungsbedingungen.txt
 InfoBeforeFile=recht\Datenschutz.txt
@@ -16,7 +16,7 @@ DefaultDirName={localappdata}\Programs\Heimatkraft Shopstudio
 DefaultGroupName=Heimatkraft Shopstudio
 PrivilegesRequired=lowest
 OutputDir=output
-OutputBaseFilename=Heimatkraft-Shopstudio-Setup-0.31.0
+OutputBaseFilename=Heimatkraft-Shopstudio-Setup-0.35.0
 Compression=lzma2
 SolidCompression=yes
 UninstallDisplayIcon={app}\Heimatkraft-Shopstudio.exe
@@ -28,6 +28,9 @@ Source: "Beispiel.csv"; DestDir: "{app}"
 [Icons]
 Name: "{group}\Heimatkraft Shopstudio"; Filename: "{app}\Heimatkraft-Shopstudio.exe"
 Name: "{userdesktop}\Heimatkraft Shopstudio"; Filename: "{app}\Heimatkraft-Shopstudio.exe"
+
+[Run]
+Filename: "{app}\Heimatkraft-Shopstudio.exe"; Description: "Shopstudio jetzt öffnen"; Flags: postinstall nowait skipifsilent
 
 [InstallDelete]
 Type: files; Name: "{app}\leistung\node.exe"; Check: HasOldMeter

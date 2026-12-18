@@ -1,4 +1,4 @@
-name: Shopstudio 0.31.0 mit der öffentlichen Windows-Laufzeit testen
+name: Shopstudio 0.35.0 mit der öffentlichen Windows-Laufzeit testen
 on:
   push:
     branches: [main]
@@ -22,11 +22,14 @@ jobs:
       - name: Geprüfte öffentliche Vorgängerversion installieren
         run: |
           $base = Join-Path $env:RUNNER_TEMP 'ShopstudioBase'
-          $url = 'https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.30.1/Heimatkraft-Shopstudio-Setup-0.30.1.exe'
+          $url = 'https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.31.0/Heimatkraft-Shopstudio-Setup-0.31.0.exe'
           Invoke-WebRequest $url -OutFile old.exe
-          if ((Get-FileHash old.exe).Hash -ne '3db58cbea01b153a1bc951169e43e502a83056309fa8c5eec88743001602e794') { throw 'Falsche Basis' }
+          if ((Get-FileHash old.exe).Hash -ne 'a66ed43ecf0e2db56668ef044bf936ffae7cdcb102080cf30cc45a24f938afc2') { throw 'Falsche Basis' }
           $p = Start-Process .\old.exe -ArgumentList @('/VERYSILENT','/NORESTART','/SUPPRESSMSGBOXES',"/DIR=`"$base`"") -PassThru -Wait
           if ($p.ExitCode -ne 0) {throw 'Basisinstallation fehlgeschlagen'}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Geprüfte Programmbestandteile übernehmen
         run: python shopstudio/windows.py
         env:
@@ -40,13 +43,13 @@ jobs:
         id: test
         working-directory: shopstudio
         run: |
-          $setup = (Resolve-Path 'output\Heimatkraft-Shopstudio-Setup-0.31.0.exe').Path
+          $setup = (Resolve-Path 'output\Heimatkraft-Shopstudio-Setup-0.35.0.exe').Path
           $base = Join-Path $env:RUNNER_TEMP 'ShopstudioBase'
           Set-Content "$base/eigene-datei.txt" 'Bestand'
           foreach ($target in @($base,(Join-Path $env:RUNNER_TEMP 'ShopstudioNew'))) {
             $p = Start-Process $setup -ArgumentList @('/VERYSILENT','/NORESTART','/SUPPRESSMSGBOXES',"/DIR=`"$target`"") -PassThru -Wait
             if ($p.ExitCode -ne 0) {throw 'Installation fehlgeschlagen'}
-            foreach ($file in @('Heimatkraft-Shopstudio.exe','jtl-bridge/ShopJtl.dll','_internal/newsletter_plugin.php','_internal/newsletter_customers.sql','_internal/README.md')) {
+            foreach ($file in @('Heimatkraft-Shopstudio.exe','jtl-bridge/ShopJtl.dll','jtl-bridge/ShopJtl.exe','jtl-bridge/ShopJtl.deps.json','jtl-bridge/ShopJtl.runtimeconfig.json','recht/Datenschutz.txt','_internal/alt_plugin.php','_internal/newsletter_plugin.php','_internal/newsletter_customers.sql','_internal/README.md')) {
               if ((Get-FileHash "$target/$file").Hash -ne (Get-FileHash "dist/Heimatkraft-Shopstudio/$file").Hash) {throw "Unvollständige Installation $file"}
             }
             if (!(Get-ChildItem "$target/recht/Lizenzen" -File -Recurse)) {throw 'Lizenztexte fehlen'}
@@ -62,13 +65,13 @@ jobs:
           $hash = (Get-FileHash $setup).Hash.ToLowerInvariant()
           $bytes = (Get-Item $setup).Length
           if ($bytes -lt 180000000 -or $bytes -gt 350000000) {throw 'Unerwartete Größe'}
-          Write-Host "Shopstudio 0.31.0 $bytes $hash"
+          Write-Host "Shopstudio 0.35.0 $bytes $hash"
           "digest=$hash" >> $env:GITHUB_OUTPUT
           "bytes=$bytes" >> $env:GITHUB_OUTPUT
       - uses: actions/upload-artifact@v4
         with:
-          name: Shopstudio-0.31.0
-          path: shopstudio/output/Heimatkraft-Shopstudio-Setup-0.31.0.exe
+          name: Shopstudio-0.35.0
+          path: shopstudio/output/Heimatkraft-Shopstudio-Setup-0.35.0.exe
           retention-days: 7
           if-no-files-found: error
   release:
@@ -83,7 +86,7 @@ jobs:
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
-          name: Shopstudio-0.31.0
+          name: Shopstudio-0.35.0
           path: out
       - name: Genau den getesteten Installer freigeben und anonym prüfen
         env:
