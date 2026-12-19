@@ -5,18 +5,20 @@ Zwei Windows-Programme für die Arbeit mit JTL-Wawi und JTL-Shop. Beide Setups s
 | Programm | Windows 10 oder 11 · 64 Bit | Hilfe |
 | --- | --- | --- |
 | **Shopstudio** – Artikel und Varianten prüfen, KI-Vorschläge vergleichen, Bilder und Newsletter bearbeiten | [Shopstudio 0.36.1 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.36.1/Heimatkraft-Shopstudio-Setup-0.36.1.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/shopstudio-v0.36.1) |
-| **Versandstudio** – Lieferscheine laden, Internetmarken und DHL-Labels drucken und Sendungen verfolgen | [Versandstudio 1.0.19 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.19/Heimatkraft-Versandstudio-Setup-1.0.19.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/v1.0.19) |
+| **Versandstudio** – Lieferscheine laden, Internetmarken und DHL-Labels drucken und Sendungen verfolgen | [Versandstudio 1.0.20 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.20/Heimatkraft-Versandstudio-Setup-1.0.20.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/v1.0.20) |
 
 > [!IMPORTANT]
 > Ist die **DHL-Automatik im Echtbetrieb** aktiviert, kann sie nach dem Neustart wieder kostenpflichtige Sendungen buchen und Labels drucken. Schalte sie vor dem Update aus, wenn du das vermeiden möchtest. Sichere vor einer Aktualisierung deine Daten.
 
 ## Installation von Versandstudio
 
-**Neu in 1.0.19** · Über [Versand → Zusammenfassen](https://heimatkraft.de/internetmarke-studio/dokumentation.html#zusammenfassen) kannst du mehrere passende Lieferscheine mit einem DHL-Etikett oder einer Internetmarke versenden. Auch bei eingeschalteter Automatik entscheidest du vor dem Kauf. Lade alle beteiligten Lieferscheine vor der ersten Buchung.
+**Neu in 1.0.20** · „JTL verbinden“ zeigt die Versandstudio-Version an. Beim Wechsel der Wawi-Datenbank lädt der Assistent die Benutzer des gewählten Mandanten neu. [Hilfe zur Benutzerauswahl](https://heimatkraft.de/internetmarke-studio/dokumentation.html#benutzerschluessel)
 
-Im [Windows-Setup](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.19/Heimatkraft-Versandstudio-Setup-1.0.19.exe) bestätigst du die Nutzungsbedingungen und die Kenntnisnahme der Datenschutzhinweise getrennt. Zum Schluss kannst du Versandstudio starten und Shopstudio zusätzlich herunterladen. Beide Optionen sind zunächst ausgeschaltet. Der Shopstudio-Assistent öffnet sich erst nach der Dateiprüfung. Sobald Versandstudio die Installation erkennt, kannst du den Banner ausblenden und unter **Einstellungen → Hilfe & Updates** wieder einblenden.
+Über [Versand → Zusammenfassen](https://heimatkraft.de/internetmarke-studio/dokumentation.html#zusammenfassen) kannst du mehrere passende Lieferscheine mit einem DHL-Etikett oder einer Internetmarke versenden. Auch bei eingeschalteter Automatik entscheidest du vor dem Kauf. Lade alle beteiligten Lieferscheine vor der ersten Buchung.
 
-[Einrichtung und Aktualisierung](INSTALLATION.md) · [Versionshinweise](https://heimatkraft.de/internetmarke-studio/neu.html#version-1-0-19)
+Im [Windows-Setup](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.20/Heimatkraft-Versandstudio-Setup-1.0.20.exe) bestätigst du die Nutzungsbedingungen und die Kenntnisnahme der Datenschutzhinweise getrennt. Zum Schluss kannst du Versandstudio starten und Shopstudio zusätzlich herunterladen. Beide Optionen sind zunächst ausgeschaltet. Der Shopstudio-Assistent öffnet sich erst nach der Dateiprüfung. Sobald Versandstudio die Installation erkennt, kannst du den Banner ausblenden und unter **Einstellungen → Hilfe & Updates** wieder einblenden.
+
+[Einrichtung und Aktualisierung](INSTALLATION.md) · [Versionshinweise](https://heimatkraft.de/internetmarke-studio/neu.html#version-1-0-20)
 
 ## Was kostet die Nutzung?
 

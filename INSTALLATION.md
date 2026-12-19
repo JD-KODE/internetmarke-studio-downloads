@@ -1,4 +1,4 @@
-# Heimatkraft Versandstudio 1.0.19 für Windows
+# Heimatkraft Versandstudio 1.0.20 für Windows
 
 ## Vor einem Update
 
@@ -6,12 +6,18 @@ Sichere deine Daten. **Schalte die DHL-Automatik im Echtbetrieb vor dem Update a
 
 ## Installieren
 
-1. Lade [Heimatkraft-Versandstudio-Setup-1.0.19.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.19/Heimatkraft-Versandstudio-Setup-1.0.19.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.19/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
+1. Lade [Heimatkraft-Versandstudio-Setup-1.0.20.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.20/Heimatkraft-Versandstudio-Setup-1.0.20.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.20/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
 2. Installiere das Update in den bisherigen Programmordner. Die Nutzungsbedingungen und die Datenschutzhinweise erscheinen auf eigenen Seiten. Du findest die Texte später unter **Einstellungen → Hilfe & Updates → Anbieter & Rechtliches → Softwaredokumente**.
 3. Am Ende kannst du **Versandstudio jetzt starten** und **Shopstudio herunterladen und installieren** unabhängig voneinander wählen. Beide Optionen sind zunächst ausgeschaltet. Eine vorhandene Shopstudio-Installation bleibt erhalten.
 4. Bei Auswahl des zusätzlichen Downloads prüft Versandstudio Größe und SHA-256 der öffentlichen Shopstudio-Version 0.31.0. Shopstudio führt dich durch einen eigenen Assistenten. Wenn du dort abbrichst, bleibt Versandstudio installiert.
 
 Wenn du die private Testversion 1.0.19 genutzt hast, schließe sie vor der Installation. Wähle den regulären Programmordner und öffne danach die Verknüpfung **Heimatkraft Versandstudio** ohne den Zusatz „Test“. Beide Versionen greifen im selben Windows-Konto auf gemeinsame Einstellungen und das Versandarchiv zu.
+
+## JTL-Verbindung nach dem Update prüfen
+
+Im Fenster **JTL verbinden** siehst du ab 1.0.20 die Versionsnummer von Versandstudio. Die frühere Anzeige 0.6.1 gehörte zum Verbindungsassistenten.
+
+Falls die Prüfung zuvor am Benutzerschlüssel scheiterte, wähle in Schritt 3 die Datenbank deiner Firma. Klicke auf **Wawi-Benutzer neu laden** und wähle deinen Benutzer aus der neuen Liste. Klicke auf **Weiter**. Nach erfolgreicher Prüfung kannst du die Verbindung speichern.
 
 ## Fortschritt bei Updates
 
