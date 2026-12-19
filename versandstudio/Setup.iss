@@ -4,7 +4,7 @@ AppName=Heimatkraft Versandstudio
 AppPublisher=Dimitri Ruppel · Heimatkraft
 AppPublisherURL=https://heimatkraft.de/internetmarke-studio/impressum.html
 AppSupportURL=https://heimatkraft.de/internetmarke-studio/dokumentation.html
-AppVersion=1.0.19
+AppVersion=1.0.20
 DefaultDirName={localappdata}\Programs\InternetmarkeStudio
 DefaultGroupName=Heimatkraft Versandstudio
 PrivilegesRequired=lowest
@@ -12,7 +12,7 @@ ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 MinVersion=10.0
 OutputDir=output
-OutputBaseFilename=Heimatkraft-Versandstudio-Setup-1.0.19
+OutputBaseFilename=Heimatkraft-Versandstudio-Setup-1.0.20
 SetupIconFile=app\assets\studio-icon.ico
 UninstallDisplayIcon={app}\InternetmarkeStudio.exe
 Compression=lzma2
@@ -51,6 +51,7 @@ Source: "RELEASE-NOTES.txt"; DestDir: "{app}"; DestName: "Versandstudio-Hinweise
 Source: "app\Wawi-Import-Anleitung.txt"; DestDir: "{app}"; Flags: ignoreversion
 
 [InstallDelete]
+Type: files; Name: "{app}\jtl-bridge\StudioJtlTest.pdb"
 Type: files; Name: "{userprograms}\Internetmarke Studio.lnk"
 Type: files; Name: "{userdesktop}\Internetmarke Studio für JTL.lnk"
 

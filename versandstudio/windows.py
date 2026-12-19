@@ -13,8 +13,9 @@ import urllib.request
 import zipfile
 
 REPO = 'JD-KODE/internetmarke-studio-downloads'
-VERSION = '1.0.19'
+VERSION = '1.0.20'
 APP = 'InternetmarkeStudio.exe'
+BRIDGE = tuple('jtl-bridge/StudioJtlTest.' + ext for ext in ('exe', 'dll', 'deps.json', 'runtimeconfig.json'))
 TARGET = Path(os.environ['RUNNER_TEMP']) / 'Versandstudio'
 BASE = 'https://github.com/' + REPO + '/releases/download/'
 SETUP = Path('output') / f'Heimatkraft-Versandstudio-Setup-{VERSION}.exe'
@@ -35,14 +36,15 @@ def install(exe, path):
 
 def prepare():
     old = Path('previous.exe')
-    urllib.request.urlretrieve(BASE + 'v1.0.18/Heimatkraft-Versandstudio-Setup-1.0.18.exe', old)
-    assert digest(old) == '0ad76524e41d976f6a6d4183ce155ad5bfea4c2038d5cfdaaf591f471b1dc7b8'
+    urllib.request.urlretrieve(BASE + 'v1.0.19/Heimatkraft-Versandstudio-Setup-1.0.19.exe', old)
+    assert digest(old) == '84cb17d5f5934b297541fdd82be6ab4fb855790228796ded3d22aa37d5c27c48'
     assert not TARGET.exists() and install(old, TARGET) == 0
-    assert digest(TARGET / APP) == 'e231886c8c53cdee35ca783887a1d113e1f2ce8372b7988b56b1e3665da1b6f8'
+    assert digest(TARGET / APP) == 'c0e001ee6d140ba6b0f16ef1dad88d4051b90774a2420c4b18cf6c2dd739edcc'
     dist = Path('dist/InternetmarkeStudio')
     dist.mkdir(parents=True)
     for folder in ('_internal', 'jtl-bridge'):
         shutil.copytree(TARGET / folder, dist / folder)
+    (dist / 'jtl-bridge/StudioJtlTest.pdb').unlink(missing_ok=True)
     shutil.copytree(TARGET / 'recht', 'recht')
     Path('app/assets').mkdir(parents=True)
     for name in ('Beispiel-JTL.csv', 'Wawi-Import-Anleitung.txt'):
@@ -54,15 +56,16 @@ def prepare():
         assert result['sha'] == part and result['encoding'] == 'base64' and result['size'] <= 2097152
         bundle.extend(base64.b64decode(result['content']))
     assert hashlib.sha256(bundle).hexdigest() == CFG['sha256']
-    wanted = {APP, 'recht/Nutzungsbedingungen.txt', 'recht/Datenschutz.txt',
+    wanted = {APP, *BRIDGE, 'test-fixtures/JTLwawiExtern.dll', 'recht/Nutzungsbedingungen.txt', 'recht/Datenschutz.txt',
               'RELEASE-NOTES.txt', 'app/assets/studio-icon.ico'}
     with zipfile.ZipFile(io.BytesIO(bundle)) as archive:
         assert set(archive.namelist()) == set(CFG['files']) == wanted and len(archive.infolist()) == len(wanted)
         for name in sorted(wanted):
-            out = dist / APP if name == APP else Path(name)
+            out = dist / name if name == APP or name in BRIDGE else Path(name)
+            out.parent.mkdir(parents=True, exist_ok=True)
             out.write_bytes(archive.read(name))
             assert digest(out) == CFG['files'][name]
-    print('Öffentliche Basis 1.0.18 und alle aktualisierten Dateien geprüft.')
+    print('Öffentliche Basis 1.0.19 und alle aktualisierten Dateien geprüft.')
 
 
 def smoke(path, provider=''):
@@ -78,6 +81,35 @@ def smoke(path, provider=''):
     else:
         assert data['version'] == VERSION and data['purchase'] == 'not performed'
     print('Start und Funktion geprüft', path.name, provider or 'alle', flush=True)
+
+
+def check_bridge(folder):
+    bridge = folder / 'jtl-bridge'
+    assert not (bridge / 'StudioJtlTest.pdb').exists()
+    assert not (bridge / 'test-fixtures').exists()
+    assembly = bridge / 'StudioJtlTest.dll'
+    version = subprocess.check_output([
+        'powershell.exe', '-NoProfile', '-NonInteractive', '-Command',
+        '[Reflection.AssemblyName]::GetAssemblyName($env:BRIDGE_DLL).Version.ToString(3)'
+    ], env=dict(os.environ, BRIDGE_DLL=str(assembly)), text=True).strip()
+    assert version == VERSION, version
+    exe = bridge / 'StudioJtlTest.exe'
+    fixtures = bridge / 'test-fixtures'
+    result = bridge / 'test-result.txt'
+    assert not result.exists()
+    fixtures.mkdir()
+    try:
+        shutil.copy2('test-fixtures/JTLwawiExtern.dll', fixtures)
+        process = subprocess.run([str(exe), '--self-test'], timeout=120)
+        output = result.read_text(encoding='utf-8-sig')
+        assert process.returncode == 0 and 'Prüfungen erfolgreich' in output, output
+        print('JTL-Assistent', version, folder.name, output, flush=True)
+    finally:
+        shutil.rmtree(fixtures)
+        result.unlink(missing_ok=True)
+    probe = subprocess.run([str(exe), '--studio-reference'], input=b'{}', capture_output=True,
+                           timeout=30)
+    assert probe.returncode == 1 and json.loads(probe.stdout)['Ok'] is False
 
 
 def test():
@@ -99,10 +131,11 @@ def test():
     for folder in (TARGET, TARGET.parent / 'Versandstudio Neu'):
         assert (folder / APP).exists() == (folder == TARGET)
         assert install(SETUP, folder) == 0
-        for name in [APP, 'recht/Datenschutz.txt', 'recht/Nutzungsbedingungen.txt', 'RELEASE-NOTES.txt']:
+        for name in [APP, *BRIDGE, 'recht/Datenschutz.txt', 'recht/Nutzungsbedingungen.txt', 'RELEASE-NOTES.txt']:
             installed = 'Versandstudio-Hinweise.txt' if name == 'RELEASE-NOTES.txt' else name
             assert digest(folder / installed) == CFG['files'][name], name
         assert marker.read_text(encoding='utf-8') == 'Bestand'
+        check_bridge(folder)
         smoke(folder)
         if folder != TARGET:
             for provider in ('dhl', 'post', 'empty'):

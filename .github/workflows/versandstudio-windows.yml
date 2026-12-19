@@ -1,4 +1,4 @@
-name: Versandstudio 1.0.19 unter Windows prüfen und veröffentlichen
+name: Versandstudio 1.0.20 unter Windows prüfen und veröffentlichen
 on:
   push:
     branches: [main]
@@ -33,12 +33,12 @@ jobs:
         run: |
           & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" /Q Setup.iss
           if ($LASTEXITCODE -ne 0) {throw 'Fehler beim Erstellen des Installers'}
-      - name: Update, Neuinstallation, Programmstart und optionalen Download prüfen
+      - name: Update, Neuinstallation, JTL-Assistent, Programmstart und optionalen Download prüfen
         id: check
         run: python windows.py test
       - uses: actions/upload-artifact@v4
         with:
-          name: Versandstudio-1.0.19
+          name: Versandstudio-1.0.20
           path: versandstudio/output/*
           if-no-files-found: error
           retention-days: 7
@@ -54,7 +54,7 @@ jobs:
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
-          name: Versandstudio-1.0.19
+          name: Versandstudio-1.0.20
           path: out
       - name: Getestete Dateien freigeben und öffentliche Downloads verifizieren
         env:
