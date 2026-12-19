@@ -13,7 +13,7 @@ import urllib.request
 import zipfile
 
 REPO = 'JD-KODE/internetmarke-studio-downloads'
-VERSION = '1.0.20'
+VERSION = '1.0.21'
 APP = 'InternetmarkeStudio.exe'
 BRIDGE = tuple('jtl-bridge/StudioJtlTest.' + ext for ext in ('exe', 'dll', 'deps.json', 'runtimeconfig.json'))
 TARGET = Path(os.environ['RUNNER_TEMP']) / 'Versandstudio'
@@ -36,10 +36,10 @@ def install(exe, path):
 
 def prepare():
     old = Path('previous.exe')
-    urllib.request.urlretrieve(BASE + 'v1.0.19/Heimatkraft-Versandstudio-Setup-1.0.19.exe', old)
-    assert digest(old) == '84cb17d5f5934b297541fdd82be6ab4fb855790228796ded3d22aa37d5c27c48'
+    urllib.request.urlretrieve(BASE + 'v1.0.20/Heimatkraft-Versandstudio-Setup-1.0.20.exe', old)
+    assert digest(old) == '24a2852d5a3c09f4772348065d7c437209f00c1fc2c663d2cd8892227e179109'
     assert not TARGET.exists() and install(old, TARGET) == 0
-    assert digest(TARGET / APP) == 'c0e001ee6d140ba6b0f16ef1dad88d4051b90774a2420c4b18cf6c2dd739edcc'
+    assert digest(TARGET / APP) == '55a191088f7b4a5f2425275f6cb7ba3728163ebe3fde5f36ea9182cc9a4a7d18'
     dist = Path('dist/InternetmarkeStudio')
     dist.mkdir(parents=True)
     for folder in ('_internal', 'jtl-bridge'):
@@ -65,7 +65,7 @@ def prepare():
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_bytes(archive.read(name))
             assert digest(out) == CFG['files'][name]
-    print('Öffentliche Basis 1.0.19 und alle aktualisierten Dateien geprüft.')
+    print('Öffentliche Basis 1.0.20 und alle aktualisierten Dateien geprüft.')
 
 
 def smoke(path, provider=''):
@@ -100,9 +100,11 @@ def check_bridge(folder):
     fixtures.mkdir()
     try:
         shutil.copy2('test-fixtures/JTLwawiExtern.dll', fixtures)
-        process = subprocess.run([str(exe), '--self-test'], timeout=120)
+        process = subprocess.run([str(exe), '--self-test'], timeout=180,
+                                 env=dict(os.environ, STUDIO_TEST_DIRECTORY='LocalDB21'))
         output = result.read_text(encoding='utf-8-sig')
         assert process.returncode == 0 and 'Prüfungen erfolgreich' in output, output
+        assert 'SQL LocalDB Mandant_1 und Mandant_2 erfolgreich.' in output, output
         print('JTL-Assistent', version, folder.name, output, flush=True)
     finally:
         shutil.rmtree(fixtures)
