@@ -65,6 +65,7 @@ def prepare():
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_bytes(archive.read(name))
             assert digest(out) == CFG['files'][name]
+    check_bridge(dist.resolve())
     print('Öffentliche Basis 1.0.20 und alle aktualisierten Dateien geprüft.')
 
 

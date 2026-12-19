@@ -3,7 +3,7 @@
   "files": {
     "InternetmarkeStudio.exe": "456a9beb953e2653482302a78eac26be41b3f9ed0f052a21993d5e17cf86906e",
     "jtl-bridge/StudioJtlTest.exe": "9f867ab2e3ca0cbaf0dcc17e37f8797998d4c57b6aefac3a878a0d2251189053",
-    "jtl-bridge/StudioJtlTest.dll": "3845aaa6c8d6af86a5199ae846eb81a01303ec1566756a82efc2d2109a5ff889",
+    "jtl-bridge/StudioJtlTest.dll": "ff250a3a8b16441737b083d1011442ca4f65e0c36c2cd4597e71b91d99edd655",
     "jtl-bridge/StudioJtlTest.deps.json": "3f6a1e6142f0e3f96fc2c9c59fc82d2d8b9e1ed95d4761b0a161f8b54dd82758",
     "jtl-bridge/StudioJtlTest.runtimeconfig.json": "67ca0e73a51958ed4b19f1b6536059f3646e760a1e9c795e8e481a4fd9413735",
     "test-fixtures/JTLwawiExtern.dll": "a39acac99310fb0b8bc865e028ec671c8514c9a22f3b3249649588a0f65465ca",
@@ -12,12 +12,12 @@
     "recht/Datenschutz.txt": "b0fa356dbcfc16fa2fcc5b3df5e60c1b2218a67989460df3d805195091e6e884",
     "recht/Nutzungsbedingungen.txt": "1350c3317bd831efb7c45846d3c0a45329b6bd4b15388590a924208d022a1d0b"
   },
-  "sha256": "98070c7559c2e788b76f0dd95158142c12bd24ae8fe970e7b42bf34216b6ca57",
+  "sha256": "b32e617c265516e6c62a571095b09bad99605c22d0af14f1b8ff5712cfd1c2a2",
   "blobs": [
     "0f5ce9b1a3e8739c763097bc63ed7ba72f75a991",
     "980a57fcdae3aaac480b5ff9da0e19e4a5587146",
     "80e5b0427cf748afef4ea63990afafdf4ab833cb",
-    "dffd55f789d3380a775620fee2b75edfa5f448eb"
+    "93f935950ece84626c78ac628c67eb9d1aa97515"
   ],
-  "revision": 1
+  "revision": 2
 }
