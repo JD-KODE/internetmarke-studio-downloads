@@ -1,23 +1,23 @@
 {
-  "version": "1.0.21",
+  "version": "1.0.22",
   "files": {
-    "InternetmarkeStudio.exe": "456a9beb953e2653482302a78eac26be41b3f9ed0f052a21993d5e17cf86906e",
-    "jtl-bridge/StudioJtlTest.exe": "9f867ab2e3ca0cbaf0dcc17e37f8797998d4c57b6aefac3a878a0d2251189053",
-    "jtl-bridge/StudioJtlTest.dll": "ff250a3a8b16441737b083d1011442ca4f65e0c36c2cd4597e71b91d99edd655",
-    "jtl-bridge/StudioJtlTest.deps.json": "3f6a1e6142f0e3f96fc2c9c59fc82d2d8b9e1ed95d4761b0a161f8b54dd82758",
+    "InternetmarkeStudio.exe": "f864b4c3f5cc6ea145c0fb013a5bda179c4f8dce952335a811b3051fcbcfc47e",
+    "jtl-bridge/StudioJtlTest.exe": "18805a4658bf66828710988f5938434f9f1c11ce788fab3ccdd4663a65180fd1",
+    "jtl-bridge/StudioJtlTest.dll": "5c3c49133972f97d32a2779d52d8b53f716245a9c44ff645d61ff31e3002ffed",
+    "jtl-bridge/StudioJtlTest.deps.json": "f5d8337ca7ee9b742134c5796134c5343479c8f281b8476a93cbcaa1bd951fa1",
     "jtl-bridge/StudioJtlTest.runtimeconfig.json": "67ca0e73a51958ed4b19f1b6536059f3646e760a1e9c795e8e481a4fd9413735",
-    "test-fixtures/JTLwawiExtern.dll": "a39acac99310fb0b8bc865e028ec671c8514c9a22f3b3249649588a0f65465ca",
-    "RELEASE-NOTES.txt": "49c9663e0af25729b277e58967b38436705503a77887700be10f87cf38a965fe",
+    "test-fixtures/JTLwawiExtern.dll": "19d1d87d60cbc6de083f0c30496f70b4ccbc0fe100eff006be7ff54e65235837",
+    "RELEASE-NOTES.txt": "4ad74fb73380108138e7cc4ab54df1c18611727ab77de1f43cbfde92bec63e85",
     "app/assets/studio-icon.ico": "246f5c2a9fbb1c17a8aa0c7a30d7bdae18281fdbd2ea565be378c17c01f8f9c8",
     "recht/Datenschutz.txt": "b0fa356dbcfc16fa2fcc5b3df5e60c1b2218a67989460df3d805195091e6e884",
     "recht/Nutzungsbedingungen.txt": "1350c3317bd831efb7c45846d3c0a45329b6bd4b15388590a924208d022a1d0b"
   },
-  "sha256": "b32e617c265516e6c62a571095b09bad99605c22d0af14f1b8ff5712cfd1c2a2",
+  "sha256": "8cc1a1d3758e792b803635c96d6006eef00b3a8e6867f4ccafde5ebc4e56503d",
   "blobs": [
-    "0f5ce9b1a3e8739c763097bc63ed7ba72f75a991",
-    "980a57fcdae3aaac480b5ff9da0e19e4a5587146",
-    "80e5b0427cf748afef4ea63990afafdf4ab833cb",
-    "93f935950ece84626c78ac628c67eb9d1aa97515"
+    "5ab1cfe184e58a67a824b639c2b86075d9e547bd",
+    "a3a3f8fc8796eb5284de6c1ec707d20c54bbdd82",
+    "83331b0e4d8877931d489cc5c9b7ff6df2c0ba4d",
+    "988f69ff1c0a5769235d23f8f3caad78bc1b357c"
   ],
-  "revision": 2
+  "revision": 1
 }

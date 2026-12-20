@@ -15,7 +15,7 @@ if ($PSVersionTable.PSEdition -eq 'Core') {
     return
 }
 
-$name = 'HKStudioCI21'
+$name = 'HKStudioCI22'
 $instance = Join-Path $env:LOCALAPPDATA "Microsoft\Microsoft SQL Server Local DB\Instances\$name"
 $stamp = "$env:GITHUB_RUN_ID-$env:GITHUB_RUN_ATTEMPT-$env:GITHUB_JOB"
 $marker = Join-Path $instance 'studio-ci-owner.txt'
@@ -63,6 +63,17 @@ try {
     }
     $connection.ChangeDatabase('eazybusiness')
     $cmd.CommandText = @'
+CREATE TABLE [Mandant_1].dbo.tVersandArt (cName nvarchar(255), nEigeneVersandart tinyint, cAktiv char(1));
+CREATE TABLE [Mandant_2].dbo.tVersandArt (cName nvarchar(255), nEigeneVersandart tinyint, cAktiv char(1));
+INSERT INTO [Mandant_1].dbo.tVersandArt VALUES
+  ('A Post',1,'Y'), ('B DHL',1,'Y'), ('C Eigene',1,'Y'), ('B DHL',1,'Y'), ('Imported',0,'Y'),
+  ('Disabled',1,NULL), (NULL,1,'Y'), ('  ',1,'Y');
+DECLARE @i int=0;
+WHILE @i<127 BEGIN
+  INSERT INTO [Mandant_1].dbo.tVersandArt VALUES (CONCAT('Inactive ',@i),1,'N');
+  SET @i+=1;
+END;
+INSERT INTO [Mandant_2].dbo.tVersandArt VALUES ('Inactive only',1,'N');
 CREATE TABLE dbo.tMandant (kMandant int PRIMARY KEY, cDB nvarchar(128));
 CREATE TABLE dbo.tBenutzerFirma (kBenutzer int, kMandant int, kFirma int);
 INSERT INTO dbo.tMandant VALUES (1,N'eazybusiness'), (42,N'Mandant_1'), (17,N'Mandant_2');

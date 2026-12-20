@@ -1,4 +1,4 @@
-name: Versandstudio 1.0.21 unter Windows prüfen und veröffentlichen
+name: Versandstudio 1.0.22 unter Windows prüfen und veröffentlichen
 on:
   push:
     branches: [main]
@@ -45,7 +45,7 @@ jobs:
         run: .\fixture.ps1 -Cleanup
       - uses: actions/upload-artifact@v4
         with:
-          name: Versandstudio-1.0.21
+          name: Versandstudio-1.0.22
           path: versandstudio/output/*
           if-no-files-found: error
           retention-days: 7
@@ -61,7 +61,7 @@ jobs:
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
-          name: Versandstudio-1.0.21
+          name: Versandstudio-1.0.22
           path: out
       - name: Getestete Dateien freigeben und öffentliche Downloads verifizieren
         env:
