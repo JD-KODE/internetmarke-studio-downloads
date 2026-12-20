@@ -1,4 +1,4 @@
-# Heimatkraft Versandstudio 1.0.21 für Windows
+# Heimatkraft Versandstudio 1.0.22 für Windows
 
 ## Vor einem Update
 
@@ -6,7 +6,7 @@ Sichere deine Daten. **Schalte die DHL-Automatik im Echtbetrieb vor dem Update a
 
 ## Installieren
 
-1. Lade [Heimatkraft-Versandstudio-Setup-1.0.21.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.21/Heimatkraft-Versandstudio-Setup-1.0.21.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.21/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
+1. Lade [Heimatkraft-Versandstudio-Setup-1.0.22.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.22/Heimatkraft-Versandstudio-Setup-1.0.22.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.22/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
 2. Installiere das Update in den bisherigen Programmordner. Die Nutzungsbedingungen und die Datenschutzhinweise erscheinen auf eigenen Seiten. Du findest die Texte später unter **Einstellungen → Hilfe & Updates → Anbieter & Rechtliches → Softwaredokumente**.
 3. Am Ende kannst du **Versandstudio jetzt starten** und **Shopstudio herunterladen und installieren** unabhängig voneinander wählen. Beide Optionen sind zunächst ausgeschaltet. Eine vorhandene Shopstudio-Installation bleibt erhalten.
 4. Bei Auswahl des zusätzlichen Downloads prüft Versandstudio Größe und SHA-256 der öffentlichen Shopstudio-Version 0.31.0. Shopstudio führt dich durch einen eigenen Assistenten. Wenn du dort abbrichst, bleibt Versandstudio installiert.
@@ -22,6 +22,14 @@ Wähle in Schritt 3 immer die Datenbank, aus der du versendest. Für zusätzlich
 Bei einer vorhandenen Verbindung zu einem Zusatzmandanten wähle den Benutzer einmal erneut aus. Klicke auf **Wawi-Benutzer neu laden** und wähle deinen Benutzer aus der neuen Liste. Klicke auf **Weiter**. Nach erfolgreicher Prüfung kannst du die Verbindung speichern.
 
 Falls die Liste leer bleibt, prüfe die [Firmenzuordnung in JTL-Wawi](https://heimatkraft.de/internetmarke-studio/dokumentation.html#benutzerschluessel) und die Leserechte des SQL-Zugangs für die zentrale Benutzerverwaltung.
+
+## JTL-Versandarten und Internetmarken
+
+Unter **Einstellungen → JTL-Wawi → JTL-Versandarten** kannst du die aktiven eigenen Versandarten neu laden. Suche nach dem Namen, wähle den Dienstleister **Internetmarke** und dann den Tarif. Kontrolliere die Automatik-Schalter vor dem Speichern der Zuordnung.
+
+Die **Warensendung** für Deutschland bis 1.000 g findest du dort und im Marken-Shop. Bei JTL muss das Gewicht einschließlich Verpackung hinterlegt sein. [Hinweise zur Warensendung](https://heimatkraft.de/internetmarke-studio/dokumentation.html#warensendung)
+
+Wähle für den **DYMO LabelWriter 450** die Vorlage **Shipping 99014**. Das Etikett ist im Querformat 100,8 × 54 mm groß. Der Treiber kann die lange Seite auf 101 mm runden. [Neutrale Druckprobe und Kalibrierung](https://heimatkraft.de/internetmarke-studio/dokumentation.html#dymo-99014)
 
 ## Fortschritt bei Updates
 
