@@ -1,4 +1,4 @@
-name: Versandstudio 1.0.22 unter Windows prüfen und veröffentlichen
+name: Versandstudio 1.0.23 unter Windows prüfen und veröffentlichen
 on:
   push:
     branches: [main]
@@ -25,9 +25,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Getrennte SQL-Testinstanz mit zentraler Benutzerverwaltung anlegen
-        shell: powershell
-        run: .\fixture.ps1
       - name: Geprüfte Komponenten und öffentliche Vorgängerversion übernehmen
         env:
           GH_TOKEN: ${{ github.token }}
@@ -39,13 +36,9 @@ jobs:
       - name: Update, Neuinstallation, JTL-Assistent, Programmstart und optionalen Download prüfen
         id: check
         run: python windows.py test
-      - name: Eigene SQL-Testinstanz entfernen
-        if: always()
-        shell: powershell
-        run: .\fixture.ps1 -Cleanup
       - uses: actions/upload-artifact@v4
         with:
-          name: Versandstudio-1.0.22
+          name: Versandstudio-1.0.23
           path: versandstudio/output/*
           if-no-files-found: error
           retention-days: 7
@@ -61,7 +54,7 @@ jobs:
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
-          name: Versandstudio-1.0.22
+          name: Versandstudio-1.0.23
           path: out
       - name: Getestete Dateien freigeben und öffentliche Downloads verifizieren
         env:

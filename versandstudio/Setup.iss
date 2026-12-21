@@ -4,7 +4,7 @@ AppName=Heimatkraft Versandstudio
 AppPublisher=Dimitri Ruppel · Heimatkraft
 AppPublisherURL=https://heimatkraft.de/internetmarke-studio/impressum.html
 AppSupportURL=https://heimatkraft.de/internetmarke-studio/dokumentation.html
-AppVersion=1.0.22
+AppVersion=1.0.23
 DefaultDirName={localappdata}\Programs\InternetmarkeStudio
 DefaultGroupName=Heimatkraft Versandstudio
 PrivilegesRequired=lowest
@@ -12,7 +12,7 @@ ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 MinVersion=10.0
 OutputDir=output
-OutputBaseFilename=Heimatkraft-Versandstudio-Setup-1.0.22
+OutputBaseFilename=Heimatkraft-Versandstudio-Setup-1.0.23
 SetupIconFile=app\assets\studio-icon.ico
 UninstallDisplayIcon={app}\InternetmarkeStudio.exe
 Compression=lzma2
@@ -61,7 +61,7 @@ Name: "{userprograms}\Heimatkraft Versandstudio"; Filename: "{app}\Internetmarke
 
 [Run]
 Filename: "{app}\InternetmarkeStudio.exe"; Description: "Versandstudio jetzt starten"; Flags: nowait postinstall skipifsilent unchecked
-Filename: "{app}\InternetmarkeStudio.exe"; Parameters: "--install-shopstudio"; Description: "Shopstudio herunterladen und installieren (214 MB)"; Flags: nowait postinstall skipifsilent unchecked; Check: ShopstudioMissing
+Filename: "{app}\InternetmarkeStudio.exe"; Parameters: "--install-shopstudio"; Description: "Shopstudio herunterladen und installieren (212 MB)"; Flags: nowait postinstall skipifsilent unchecked; Check: ShopstudioMissing
 
 [Registry]
 Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueName: "InternetmarkeStudio"; Flags: dontcreatekey uninsdeletevalue

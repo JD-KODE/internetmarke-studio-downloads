@@ -9,7 +9,7 @@ import time
 import urllib.request
 
 repo = 'JD-KODE/internetmarke-studio-downloads'
-version = '1.0.22'
+version = '1.0.23'
 tag = 'v' + version
 assert __debug__ and os.environ['GH_REPO'] == repo
 cfg = json.loads(Path('versandstudio/windows.json').read_text(encoding='utf-8'))
@@ -59,7 +59,7 @@ sums.write_text(''.join(f'{sha}  {p.name}\n' for p in (app, old_name)), encoding
 files = [app, old_name, sums]
 expected = {p.name: (p.stat().st_size, 'sha256:' + digest(p)) for p in files}
 prior = json.loads(gh('api', f'repos/{repo}/releases/latest'))
-assert prior['tag_name'] == 'v1.0.21', 'Neuere oder unerwartete Version gefunden'
+assert prior['tag_name'] == 'v1.0.22', 'Neuere oder unerwartete Version gefunden'
 releases = json.loads(gh('release', 'list', '--limit', '1000', '--json', 'tagName,isDraft'))
 assert not any(item['tagName'] == tag for item in releases), 'Version bereits vorhanden'
 gh('release', 'create', tag, '--draft', '--latest=false', '--title',
@@ -68,7 +68,7 @@ draft = json.loads(gh('release', 'view', tag, '--json', 'databaseId,isDraft'))
 assert draft['isDraft']
 items = json.loads(gh('api', f"repos/{repo}/releases/{int(draft['databaseId'])}/assets"))
 assert len(items) == 3 and {a['name']: (a['size'], a['digest']) for a in items} == expected
-assert json.loads(gh('api', f'repos/{repo}/releases/latest'))['tag_name'] == 'v1.0.21'
+assert json.loads(gh('api', f'repos/{repo}/releases/latest'))['tag_name'] == 'v1.0.22'
 gh('release', 'edit', tag, '--draft=false', '--latest', '--notes-file', notes)
 for p in files:
     check_public(p)

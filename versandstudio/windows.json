@@ -1,23 +1,22 @@
 {
-  "version": "1.0.22",
+  "version": "1.0.23",
+  "revision": 2,
   "files": {
-    "InternetmarkeStudio.exe": "f864b4c3f5cc6ea145c0fb013a5bda179c4f8dce952335a811b3051fcbcfc47e",
-    "jtl-bridge/StudioJtlTest.exe": "18805a4658bf66828710988f5938434f9f1c11ce788fab3ccdd4663a65180fd1",
-    "jtl-bridge/StudioJtlTest.dll": "5c3c49133972f97d32a2779d52d8b53f716245a9c44ff645d61ff31e3002ffed",
-    "jtl-bridge/StudioJtlTest.deps.json": "f5d8337ca7ee9b742134c5796134c5343479c8f281b8476a93cbcaa1bd951fa1",
-    "jtl-bridge/StudioJtlTest.runtimeconfig.json": "67ca0e73a51958ed4b19f1b6536059f3646e760a1e9c795e8e481a4fd9413735",
-    "test-fixtures/JTLwawiExtern.dll": "19d1d87d60cbc6de083f0c30496f70b4ccbc0fe100eff006be7ff54e65235837",
-    "RELEASE-NOTES.txt": "4ad74fb73380108138e7cc4ab54df1c18611727ab77de1f43cbfde92bec63e85",
+    "InternetmarkeStudio.exe": "edb9363bd20aa21f7f9c5725adacab02fbc4d346125b1efc39a46bb6af8dc115",
+    "RELEASE-NOTES.txt": "20bfba8fe872195b536f17ec0a53b97034c8ffa78a274028185d83a978376c64",
+    "recht/Datenschutz.txt": "9f3597807e90a53b0a7cda00643d5b8055a6dae7ccf821e81d854eeb95f394a9",
+    "recht/Nutzungsbedingungen.txt": "1350c3317bd831efb7c45846d3c0a45329b6bd4b15388590a924208d022a1d0b",
     "app/assets/studio-icon.ico": "246f5c2a9fbb1c17a8aa0c7a30d7bdae18281fdbd2ea565be378c17c01f8f9c8",
-    "recht/Datenschutz.txt": "b0fa356dbcfc16fa2fcc5b3df5e60c1b2218a67989460df3d805195091e6e884",
-    "recht/Nutzungsbedingungen.txt": "1350c3317bd831efb7c45846d3c0a45329b6bd4b15388590a924208d022a1d0b"
+    "jtl-bridge/StudioJtlTest.exe": "e23a03018f5d5f204b394f9ae8f089ca06b323a337e90e89e926375ec5ec2faf",
+    "jtl-bridge/StudioJtlTest.dll": "416889f0cf7108d79c208908ecb08949ddde4463f449928da91946a0404dba6f",
+    "jtl-bridge/StudioJtlTest.deps.json": "579cd1d08eda16b64c7c814b88d7ea11abb2c2739b221732c81b2b4c85d432ae",
+    "jtl-bridge/StudioJtlTest.runtimeconfig.json": "67ca0e73a51958ed4b19f1b6536059f3646e760a1e9c795e8e481a4fd9413735"
   },
-  "sha256": "8cc1a1d3758e792b803635c96d6006eef00b3a8e6867f4ccafde5ebc4e56503d",
+  "sha256": "f150560561fa695b73ef74d2b80d880fb8e3992aac28bc642ec9763de31ea0f0",
   "blobs": [
-    "5ab1cfe184e58a67a824b639c2b86075d9e547bd",
-    "a3a3f8fc8796eb5284de6c1ec707d20c54bbdd82",
-    "83331b0e4d8877931d489cc5c9b7ff6df2c0ba4d",
-    "988f69ff1c0a5769235d23f8f3caad78bc1b357c"
-  ],
-  "revision": 1
+    "fa1880eff640ed4d883d7d77365cb0b382de73de",
+    "52c510164e4679396ea77799d3867d39941d9a75",
+    "8a1efae4d625853d7b0f72292cfa5bd88e42fd68",
+    "e413bd0e615da5495d2b0227da3b95d78e111832"
+  ]
 }
