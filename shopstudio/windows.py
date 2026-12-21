@@ -45,24 +45,34 @@ def digest(path):
 def manifest():
     files={p.relative_to(dist).as_posix().casefold():digest(p) for p in dist.rglob('*') if p.is_file()}
     files['beispiel.csv']=digest(Path('shopstudio/Beispiel.csv'))
+    return files
+
+
+def fingerprint(files):
     data=json.dumps(sorted(files.items()),separators=(',',':'),ensure_ascii=True).encode()
     return len(files),hashlib.sha256(data).hexdigest()
 
 
-baseline=manifest()
+expected=manifest()
+baseline=fingerprint(expected)
 print('Shopstudio 0.36.1', baseline)
-assert baseline==(2353,config['base_sha256']), 'Unexpected prior installation'
+assert baseline==(2355,config['base_sha256']), 'Unexpected prior installation'
 with zipfile.ZipFile(io.BytesIO(read_asset(config['package']))) as archive:
     wanted={'Heimatkraft-Shopstudio.exe','_internal/README.md','jtl-bridge/ShopJtl.dll'}
     assert set(archive.namelist())==wanted and len(archive.namelist())==len(wanted)
+    assert set(config['updated_sha256'])==wanted
     for name in sorted(wanted):
         assert (dist/name).is_file()
         data=archive.read(name)
         if name.endswith(('.dll','.exe')):assert data[:2]==b'MZ'
+        wanted_hash=config['updated_sha256'][name]
+        assert name.casefold() in expected and hashlib.sha256(data).hexdigest()==wanted_hash
+        expected[name.casefold()]=wanted_hash
         (dist/name).write_bytes(data)
         print(name,hashlib.sha256(data).hexdigest())
 assert '0.36.2' in (dist/'_internal/README.md').read_text(encoding='utf-8').splitlines()[0]
 shutil.copytree(dist/'recht','shopstudio/recht')
-count,actual=manifest()
+verified=manifest()
+count,actual=fingerprint(verified)
 print('Shopstudio 0.36.2',count,'files',actual)
-assert count==2353 and actual==config['distribution_sha256'], 'Unexpected runtime file or hash'
+assert count==2355 and verified==expected, 'Unexpected runtime file or hash'

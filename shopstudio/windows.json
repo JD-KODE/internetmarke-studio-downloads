@@ -16,7 +16,11 @@
     ],
     "sha256": "64ce3855d96791001fe200f55de774aa09fa2d50303dece70a98137386a97712"
   },
-  "distribution_sha256": "3a6739012917f3279ecb41ee3c4280d98d601b3da4392d2ed1ad50754bd2293e",
   "notes": "Heimatkraft Shopstudio 0.36.2 für Windows\n\n- **JTL-Wawi mit mehreren Mandanten** – Wähle die Datenbank deines Shops, zum Beispiel Mandant_1. Shopstudio lädt die aktiven, diesem Mandanten zugeordneten Benutzer aus eazybusiness. Deine Artikel und Shopdaten bleiben im ausgewählten Mandanten.\n- Beim Wechsel des Mandanten verwirft der Assistent die vorherige Benutzerauswahl. Auch bei der Übernahme einer Verbindung aus Versandstudio prüft Shopstudio die Zuordnung.\n- Der JTL-Assistent zeigt die Version des gestarteten Shopstudios an.\n\n**Bei einer bisherigen Fehlermeldung** öffne die JTL-Wawi-Einrichtung erneut. Wähle in Schritt 3 den Mandanten deines Shops, klicke auf „Wawi-Benutzer neu laden“ und wähle den Benutzer aus. Prüfe und speichere anschließend die Verbindung.\n",
-  "base_sha256": "15baedf657a40f67bd3fa4916be861b67459cc0323984ed6f53075e85343c1c4"
+  "base_sha256": "071a2c3e963f7cf56307af102f65ec98d1133c213443d43564b70c2682f33009",
+  "updated_sha256": {
+    "Heimatkraft-Shopstudio.exe": "bc61b2c22e93244c089e6fd3015dfb0d553dd4d62fbcb854da415ffd12f1f7b0",
+    "_internal/README.md": "54d91e824476fbde239371a4e1fce5537e47e6fadcecf7cd38a9f734e558de06",
+    "jtl-bridge/ShopJtl.dll": "f9a565b7e0ad5326a4524770b7f3b3e25eb5f73f515ab82e78b3d0a7fd1085fb"
+  }
 }
