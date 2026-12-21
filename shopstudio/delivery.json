@@ -1,6 +1,6 @@
 {
-  "version": "0.36.2",
-  "size": 212404215,
-  "sha256": "02170539f10b7911612af16f0744992aa9ba2fcd99dcbca90f4769cdaea7f994",
-  "notes": "Heimatkraft Shopstudio 0.36.2 für Windows\n\n- **JTL-Wawi mit mehreren Mandanten** – Wähle die Datenbank deines Shops, zum Beispiel Mandant_1. Shopstudio lädt die aktiven, diesem Mandanten zugeordneten Benutzer aus eazybusiness. Deine Artikel und Shopdaten bleiben im ausgewählten Mandanten.\n- Beim Wechsel des Mandanten verwirft der Assistent die vorherige Benutzerauswahl. Auch bei der Übernahme einer Verbindung aus Versandstudio prüft Shopstudio die Zuordnung.\n- Der JTL-Assistent zeigt die Version des gestarteten Shopstudios an.\n\n**Bei einer bisherigen Fehlermeldung** öffne die JTL-Wawi-Einrichtung erneut. Wähle in Schritt 3 den Mandanten deines Shops, klicke auf „Wawi-Benutzer neu laden“ und wähle den Benutzer aus. Prüfe und speichere anschließend die Verbindung.\n"
+  "version": "0.36.3",
+  "size": 212432354,
+  "sha256": "7b101f5202a030dd41e224626da0824ba0d5e1e8d86284ae2f8a0d1337565b86",
+  "notes": "Heimatkraft Shopstudio 0.36.3 für Windows\n\n- **Freiwillige Nutzungsstatistik** – Unter Einstellungen → Datenschutz kannst du je Händlerprofil selbst entscheiden, ob du eine Nutzungsmeldung erlaubst. Die Funktion ist standardmäßig aus und kann jederzeit wieder deaktiviert werden.\n- Im Lesemodus ist der Schalter auch im Lizenzbereich verfügbar. Die Wahl hat keinen Einfluss auf Kosten oder Funktionen.\n- Die Datenschutzhinweise im Setup, im Programm und auf der Webseite erklären die übermittelten Daten und den Widerruf. Artikel, Bestellungen und Kundendaten werden für die Statistik nicht übertragen.\n"
 }

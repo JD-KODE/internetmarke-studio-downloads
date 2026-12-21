@@ -1,4 +1,4 @@
-# Heimatkraft Versandstudio 1.0.22 für Windows
+# Heimatkraft Versandstudio 1.0.23 für Windows
 
 ## Vor einem Update
 
@@ -6,12 +6,16 @@ Sichere deine Daten. **Schalte die DHL-Automatik im Echtbetrieb vor dem Update a
 
 ## Installieren
 
-1. Lade [Heimatkraft-Versandstudio-Setup-1.0.22.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.22/Heimatkraft-Versandstudio-Setup-1.0.22.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.22/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
+1. Lade [Heimatkraft-Versandstudio-Setup-1.0.23.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.23/Heimatkraft-Versandstudio-Setup-1.0.23.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.23/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
 2. Installiere das Update in den bisherigen Programmordner. Die Nutzungsbedingungen und die Datenschutzhinweise erscheinen auf eigenen Seiten. Du findest die Texte später unter **Einstellungen → Hilfe & Updates → Anbieter & Rechtliches → Softwaredokumente**.
 3. Am Ende kannst du **Versandstudio jetzt starten** und **Shopstudio herunterladen und installieren** unabhängig voneinander wählen. Beide Optionen sind zunächst ausgeschaltet. Eine vorhandene Shopstudio-Installation bleibt erhalten.
-4. Bei Auswahl des zusätzlichen Downloads prüft Versandstudio Größe und SHA-256 der öffentlichen Shopstudio-Version 0.31.0. Shopstudio führt dich durch einen eigenen Assistenten. Wenn du dort abbrichst, bleibt Versandstudio installiert.
+4. Bei Auswahl des zusätzlichen Downloads prüft Versandstudio Größe und SHA-256 der öffentlichen Shopstudio-Version 0.36.3. Shopstudio führt dich durch einen eigenen Assistenten. Wenn du dort abbrichst, bleibt Versandstudio installiert.
 
 Wenn du die private Testversion 1.0.19 genutzt hast, schließe sie vor der Installation. Wähle den regulären Programmordner und öffne danach die Verknüpfung **Heimatkraft Versandstudio** ohne den Zusatz „Test“. Beide Versionen greifen im selben Windows-Konto auf gemeinsame Einstellungen und das Versandarchiv zu.
+
+## Freiwillige Nutzungsstatistik
+
+Die Statistik ist auch nach einem Update standardmäßig aus. Die Kenntnisnahme der Datenschutzhinweise im Setup ist keine Einwilligung in die Statistik. Unter **Einstellungen → Datenschutz** kannst du die Teilnahme für diesen Arbeitsplatz ein- und ausschalten. Ohne Teilnahme stehen dir die gleichen Funktionen und Kontingente zur Verfügung. [Was wird erfasst?](https://heimatkraft.de/internetmarke-studio/datenschutz.html#nutzungsstatistik)
 
 ## JTL-Verbindung nach dem Update prüfen
 

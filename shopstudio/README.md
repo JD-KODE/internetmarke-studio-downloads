@@ -1,8 +1,12 @@
 # Heimatkraft Shopstudio für Windows
 
-[Shopstudio 0.36.2 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.36.2/Heimatkraft-Shopstudio-Setup-0.36.2.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.36.2/Heimatkraft-Shopstudio-Setup-0.36.2.sha256)
+[Shopstudio 0.36.3 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.36.3/Heimatkraft-Shopstudio-Setup-0.36.3.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.36.3/Heimatkraft-Shopstudio-Setup-0.36.3.sha256)
 
-**Neu in 0.36.2**
+**Neu in 0.36.3**
+
+Unter **Einstellungen → Datenschutz** kannst du für das aktuelle Händlerprofil freiwillig eine tägliche Nutzungsmeldung erlauben und die Einwilligung dort jederzeit widerrufen. Im Lesemodus findest du den Schalter auch im Lizenzbereich. Er ist zunächst ausgeschaltet. Funktionen, Lizenz und Kosten bleiben unabhängig von deiner Wahl gleich. [Datenschutz](https://heimatkraft.de/internetmarke-studio/datenschutz.html#nutzungsstatistik)
+
+**JTL-Wawi**
 
 Unter **JTL-Wawi** wählst du den Mandanten deines Shops, zum Beispiel **Mandant_1**. Die aktiven Benutzer dieses Mandanten lädt Shopstudio aus **eazybusiness**. Artikel und Shopdaten bleiben im ausgewählten Mandanten. Bei einer bisherigen Fehlermeldung klicke in Schritt 3 auf **Wawi-Benutzer neu laden**, wähle den Benutzer aus und speichere die geprüfte Verbindung. [Anleitung für mehrere Mandanten](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html#wawi-mandanten)
 
