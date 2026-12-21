@@ -1,4 +1,4 @@
-name: Öffentliche Produktseiten vor der Auslieferung prüfen
+name: Öffentliche Produktseiten nach der Auslieferung prüfen
 on:
   push:
     branches: ['qa/produktseiten-20261221']
@@ -30,3 +30,19 @@ jobs:
           status=$(curl -sS --max-time 25 -o /dev/null -w "%{http_code}" "$SITE/statistik.php")
           echo "HTTP $status"
           test "$status" = "405"
+      - name: Öffentliche Downloadlinks, Handbücher und Versionshinweise
+        if: always()
+        run: |
+          for page in downloads.html index.html shopstudio.html funktionen.html bestellung.html dokumentation.html shopstudio-dokumentation.html handbuecher.html neu.html; do
+            curl -fsS --max-time 15 --retry 1 "$SITE/$page" -o "$page"
+            echo "OK $page"
+          done
+          for page in downloads.html index.html bestellung.html; do
+            grep -Fq 'releases/download/v1.0.23/Heimatkraft-Versandstudio-Setup-1.0.23.exe' "$page"
+            grep -Fq 'releases/download/shopstudio-v0.36.3/Heimatkraft-Shopstudio-Setup-0.36.3.exe' "$page"
+          done
+          grep -Fq 'releases/download/v1.0.23/Heimatkraft-Versandstudio-Setup-1.0.23.exe' funktionen.html
+          grep -Fq 'releases/download/shopstudio-v0.36.3/Heimatkraft-Shopstudio-Setup-0.36.3.exe' shopstudio.html
+          grep -Fq '1.0.23' dokumentation.html
+          grep -Fq '0.36.3' shopstudio-dokumentation.html
+          grep -Fq 'nutzungsstatistik' neu.html
