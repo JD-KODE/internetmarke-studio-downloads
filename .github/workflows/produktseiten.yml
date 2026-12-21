@@ -1,0 +1,32 @@
+name: Öffentliche Produktseiten vor der Auslieferung prüfen
+on:
+  push:
+    branches: ['qa/produktseiten-20261221']
+    paths: ['.github/workflows/produktseiten.yml']
+permissions: {}
+jobs:
+  produktseiten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    env:
+      SITE: https://heimatkraft.de/internetmarke-studio
+    steps:
+      - name: Datenschutzhinweise
+        run: |
+          curl -fsS --max-time 25 --retry 1 "$SITE/datenschutz.html" -o privacy
+          grep -q 'id="nutzungsstatistik"' privacy
+      - name: Zugang nur mit Anmeldung
+        if: always()
+        run: |
+          curl -fsS --max-time 25 --retry 1 "$SITE/admin/" -D headers -o page
+          grep -qi '^cache-control:.*no-store' headers
+          grep -Eq 'name="action" value="(login|setup)"' page
+          grep -q 'name="password"' page
+          if grep -q 'value="logout"' page; then exit 1; fi
+          curl -fsS --max-time 25 "$SITE/admin/dashboard.css" -o /dev/null
+      - name: Statistik nimmt keine GET-Anfragen entgegen
+        if: always()
+        run: |
+          status=$(curl -sS --max-time 25 -o /dev/null -w "%{http_code}" "$SITE/statistik.php")
+          echo "HTTP $status"
+          test "$status" = "405"
