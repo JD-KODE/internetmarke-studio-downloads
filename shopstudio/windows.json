@@ -1,14 +1,14 @@
 {
-  "version": "0.36.2",
+  "version": "0.36.3",
   "package": {
     "blobs": [
-      "7e36b83f7e1334ed1344d4216df04a26728d5559",
-      "6c09301d467e00b46c09e13b0326cf91a12ecf17",
-      "5f6b6b11e69cfc618e92b0b23c723baf074651cb",
-      "3cb6de9fa687ee192b53be929ca36571af55728e",
-      "a95a8da558eb2a5139b6b4cbd93e2cbd1b1e0fa4"
+      "99898dbf97d217a8ae9edbb000a4d68b23314498",
+      "8ad94015a8395cdaf429bfa88d981cd714236815",
+      "d7b4b4377e1bd2f9a70463f8c12f184066d307c9",
+      "785c242b8cd1923d6281626f1f0b6fc27693a672",
+      "e4202f5f85ed3a0ac7bc4e8439551cb49cd38993"
     ],
-    "sha256": "6f5b4f812d2a4d6d711c6e793ac7e54b0dd90295011ce9b00ba5bb3339fdaf53"
+    "sha256": "01108065a5ae9a709c60f9e70c3e8740159e88a107246bf67a682e941ca476f7"
   },
   "icon": {
     "blobs": [
@@ -16,12 +16,11 @@
     ],
     "sha256": "64ce3855d96791001fe200f55de774aa09fa2d50303dece70a98137386a97712"
   },
-  "notes": "Heimatkraft Shopstudio 0.36.2 für Windows\n\n- **JTL-Wawi mit mehreren Mandanten** – Wähle die Datenbank deines Shops, zum Beispiel Mandant_1. Shopstudio lädt die aktiven, diesem Mandanten zugeordneten Benutzer aus eazybusiness. Deine Artikel und Shopdaten bleiben im ausgewählten Mandanten.\n- Beim Wechsel des Mandanten verwirft der Assistent die vorherige Benutzerauswahl. Auch bei der Übernahme einer Verbindung aus Versandstudio prüft Shopstudio die Zuordnung.\n- Der JTL-Assistent zeigt die Version des gestarteten Shopstudios an.\n\n**Bei einer bisherigen Fehlermeldung** öffne die JTL-Wawi-Einrichtung erneut. Wähle in Schritt 3 den Mandanten deines Shops, klicke auf „Wawi-Benutzer neu laden“ und wähle den Benutzer aus. Prüfe und speichere anschließend die Verbindung.\n",
-  "base_sha256": "071a2c3e963f7cf56307af102f65ec98d1133c213443d43564b70c2682f33009",
+  "notes": "Heimatkraft Shopstudio 0.36.3 für Windows\n\n- **Freiwillige Nutzungsstatistik** – Unter Einstellungen → Datenschutz kannst du je Händlerprofil selbst entscheiden, ob du eine Nutzungsmeldung erlaubst. Die Funktion ist standardmäßig aus und kann jederzeit wieder deaktiviert werden.\n- Im Lesemodus ist der Schalter auch im Lizenzbereich verfügbar. Die Wahl hat keinen Einfluss auf Kosten oder Funktionen.\n- Die Datenschutzhinweise im Setup, im Programm und auf der Webseite erklären die übermittelten Daten und den Widerruf. Artikel, Bestellungen und Kundendaten werden für die Statistik nicht übertragen.\n",
+  "base_sha256": "93013f7ae02b2d26d533445fada10079c7b5a8e47789472f4bd7b3069ee5d485",
   "updated_sha256": {
-    "Heimatkraft-Shopstudio.exe": "bc61b2c22e93244c089e6fd3015dfb0d553dd4d62fbcb854da415ffd12f1f7b0",
-    "_internal/README.md": "54d91e824476fbde239371a4e1fce5537e47e6fadcecf7cd38a9f734e558de06",
-    "jtl-bridge/ShopJtl.dll": "f9a565b7e0ad5326a4524770b7f3b3e25eb5f73f515ab82e78b3d0a7fd1085fb"
-  },
-  "distribution_sha256": "93013f7ae02b2d26d533445fada10079c7b5a8e47789472f4bd7b3069ee5d485"
+    "Heimatkraft-Shopstudio.exe": "188b5d45199ea1a4d21ebd2b5b561ac4b0db5b11c13beedb87de73f68e9b5bcc",
+    "_internal/README.md": "863ac90c0a2e575e05da1c0bd4bb7de68d4ae5f09c0f9eecb1635022e8f01a90",
+    "recht/Datenschutz.txt": "58998f464cfffe937150258d4ad571c9514e4d138bc8dad931725d730ad1ef36"
+  }
 }

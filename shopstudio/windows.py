@@ -12,7 +12,7 @@ import os
 repo = 'JD-KODE/internetmarke-studio-downloads'
 assert os.environ['GITHUB_REPOSITORY']==repo
 config=json.loads(Path('shopstudio/windows.json').read_text(encoding='utf-8'))
-assert config['version']=='0.36.2'
+assert config['version']=='0.36.3'
 source=Path(os.environ['RUNNER_TEMP'])/'ShopstudioBase'
 source.mkdir(exist_ok=True)
 dist=Path('shopstudio/dist/Heimatkraft-Shopstudio')
@@ -55,10 +55,10 @@ def fingerprint(files):
 
 expected=manifest()
 baseline=fingerprint(expected)
-print('Shopstudio 0.36.1', baseline)
+print('Shopstudio 0.36.2', baseline)
 assert baseline==(2355,config['base_sha256']), 'Unexpected prior installation'
 with zipfile.ZipFile(io.BytesIO(read_asset(config['package']))) as archive:
-    wanted={'Heimatkraft-Shopstudio.exe','_internal/README.md','jtl-bridge/ShopJtl.dll'}
+    wanted={'Heimatkraft-Shopstudio.exe','_internal/README.md','recht/Datenschutz.txt'}
     assert set(archive.namelist())==wanted and len(archive.namelist())==len(wanted)
     assert set(config['updated_sha256'])==wanted
     for name in sorted(wanted):
@@ -70,9 +70,9 @@ with zipfile.ZipFile(io.BytesIO(read_asset(config['package']))) as archive:
         expected[name.casefold()]=wanted_hash
         (dist/name).write_bytes(data)
         print(name,hashlib.sha256(data).hexdigest())
-assert '0.36.2' in (dist/'_internal/README.md').read_text(encoding='utf-8').splitlines()[0]
+assert '0.36.3' in (dist/'_internal/README.md').read_text(encoding='utf-8').splitlines()[0]
 shutil.copytree(dist/'recht','shopstudio/recht')
 verified=manifest()
 count,actual=fingerprint(verified)
-print('Shopstudio 0.36.2',count,'files',actual)
+print('Shopstudio 0.36.3',count,'files',actual)
 assert count==2355 and verified==expected, 'Unexpected runtime file or hash'
