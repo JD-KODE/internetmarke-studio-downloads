@@ -6,9 +6,9 @@
       "8ad94015a8395cdaf429bfa88d981cd714236815",
       "d7b4b4377e1bd2f9a70463f8c12f184066d307c9",
       "785c242b8cd1923d6281626f1f0b6fc27693a672",
-      "e4202f5f85ed3a0ac7bc4e8439551cb49cd38993"
+      "95d9a036729c54db66d3a77276341399e95f28a5"
     ],
-    "sha256": "01108065a5ae9a709c60f9e70c3e8740159e88a107246bf67a682e941ca476f7"
+    "sha256": "547e62615b565699de88d2acd113d4d94762c85e9b4466f09bd3a5811c506a5d"
   },
   "icon": {
     "blobs": [
@@ -21,6 +21,6 @@
   "updated_sha256": {
     "Heimatkraft-Shopstudio.exe": "188b5d45199ea1a4d21ebd2b5b561ac4b0db5b11c13beedb87de73f68e9b5bcc",
     "_internal/README.md": "863ac90c0a2e575e05da1c0bd4bb7de68d4ae5f09c0f9eecb1635022e8f01a90",
-    "recht/Datenschutz.txt": "58998f464cfffe937150258d4ad571c9514e4d138bc8dad931725d730ad1ef36"
+    "recht/Datenschutz.txt": "7b8f64ec540b58db241a2f93b7d0be3cf04d18e998efec9c19ffcbae3e2e88e7"
   }
 }
