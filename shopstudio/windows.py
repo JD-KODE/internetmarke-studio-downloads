@@ -12,7 +12,7 @@ import os
 repo = 'JD-KODE/internetmarke-studio-downloads'
 assert os.environ['GITHUB_REPOSITORY']==repo
 config=json.loads(Path('shopstudio/windows.json').read_text(encoding='utf-8'))
-assert config['version']=='0.36.1'
+assert config['version']=='0.36.2'
 source=Path(os.environ['RUNNER_TEMP'])/'ShopstudioBase'
 source.mkdir(exist_ok=True)
 dist=Path('shopstudio/dist/Heimatkraft-Shopstudio')
@@ -49,20 +49,20 @@ def manifest():
     return len(files),hashlib.sha256(data).hexdigest()
 
 
-assert manifest()==(2351,'b477d05c1641d5e8ac510079420393da0c04596945d2e41ec334ff76e299ac0b'), 'Unexpected prior installation'
+baseline=manifest()
+print('Shopstudio 0.36.1', baseline)
+assert baseline==(2353,config['base_sha256']), 'Unexpected prior installation'
 with zipfile.ZipFile(io.BytesIO(read_asset(config['package']))) as archive:
-    updated={'Heimatkraft-Shopstudio.exe','_internal/README.md'}
-    new={'jtl-bridge/ShopNewsletter.'+suffix for suffix in ('exe','dll','deps.json','runtimeconfig.json')}
-    wanted=updated | new
+    wanted={'Heimatkraft-Shopstudio.exe','_internal/README.md','jtl-bridge/ShopJtl.dll'}
     assert set(archive.namelist())==wanted and len(archive.namelist())==len(wanted)
     for name in sorted(wanted):
-        assert (dist/name).is_file()==(name in updated)
+        assert (dist/name).is_file()
         data=archive.read(name)
         if name.endswith(('.dll','.exe')):assert data[:2]==b'MZ'
         (dist/name).write_bytes(data)
         print(name,hashlib.sha256(data).hexdigest())
-assert '0.36.1' in (dist/'_internal/README.md').read_text(encoding='utf-8').splitlines()[0]
+assert '0.36.2' in (dist/'_internal/README.md').read_text(encoding='utf-8').splitlines()[0]
 shutil.copytree(dist/'recht','shopstudio/recht')
 count,actual=manifest()
-print('Shopstudio 0.36.1',count,'files',actual)
-assert count==2355 and actual==config['distribution_sha256'], 'Unexpected runtime file or hash'
+print('Shopstudio 0.36.2',count,'files',actual)
+assert count==2353 and actual==config['distribution_sha256'], 'Unexpected runtime file or hash'

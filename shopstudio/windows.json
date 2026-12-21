@@ -1,14 +1,14 @@
 {
-  "version": "0.36.1",
+  "version": "0.36.2",
   "package": {
     "blobs": [
-      "663b31140748e0ca20e193042ca0e6f0a24a21c1",
-      "ff779441b7b0dbaeb84d8e747b1cf3b24d6a78d5",
-      "249e5f2d93d8ba0c146dbaa0c9208d6b7f9fa600",
-      "bd34474de38df3c259afac5fc749d321d85d60ba",
-      "d59952ae3ef73ea9ba54c02c1a5b83530d3d3f69"
+      "7e36b83f7e1334ed1344d4216df04a26728d5559",
+      "6c09301d467e00b46c09e13b0326cf91a12ecf17",
+      "5f6b6b11e69cfc618e92b0b23c723baf074651cb",
+      "3cb6de9fa687ee192b53be929ca36571af55728e",
+      "a95a8da558eb2a5139b6b4cbd93e2cbd1b1e0fa4"
     ],
-    "sha256": "9d5a1eb1fe65adda56373004c9b9c41c38f5671545b39b9d3489872285295697"
+    "sha256": "6f5b4f812d2a4d6d711c6e793ac7e54b0dd90295011ce9b00ba5bb3339fdaf53"
   },
   "icon": {
     "blobs": [
@@ -16,6 +16,7 @@
     ],
     "sha256": "64ce3855d96791001fe200f55de774aa09fa2d50303dece70a98137386a97712"
   },
-  "distribution_sha256": "071a2c3e963f7cf56307af102f65ec98d1133c213443d43564b70c2682f33009",
-  "notes": "Heimatkraft Shopstudio 0.36.1 für Windows\n\n- **Artikel** zeigt die Kennzeichnung „Vaterartikel“ farbig direkt neben der Artikelnummer. So erkennst du auf einen Blick, ob du den Vaterartikel bearbeitest.\n- **Produktbilder und Alt-Texte** hat die gleichen Schaltflächen für den vorherigen und den nächsten Artikel wie der Artikeleditor. „Bild mit KI optimieren“ findest du unten neben „KI-Vorschlag“.\n- **Newsletter** prüft beim Öffnen, was dem ausgewählten Shop noch fehlt. Nach der Einrichtung gelangst du direkt zu den vier Schritten der Kampagne. Über „Einrichtung & Status“ kannst du deine Angaben später bearbeiten.\n- **Heimatkraft Newsletter 1.2.0** lässt sich direkt aus Shopstudio installieren und aktivieren. Liegt das verknüpfte Plugin schon im Shop, ist kein erneuter Upload nötig. Shopstudio prüft anschließend die Verbindung.\n- Bei fehlenden Einstellungen führt „Zur Einrichtung“ direkt zum passenden Bereich. Die Vorlagenliste nutzt die ganze Feldbreite. Die Auswahlpfeile sind einheitlich und der Fehler „popdown“ beim Scrollen in geöffneten Listen ist behoben.\n\n**Vor dem ersten Versand** prüfe bitte die Zustellung mit einer Testmail. Der Einrichtungsassistent versendet selbst keine Nachrichten.\n"
+  "distribution_sha256": "3a6739012917f3279ecb41ee3c4280d98d601b3da4392d2ed1ad50754bd2293e",
+  "notes": "Heimatkraft Shopstudio 0.36.2 für Windows\n\n- **JTL-Wawi mit mehreren Mandanten** – Wähle die Datenbank deines Shops, zum Beispiel Mandant_1. Shopstudio lädt die aktiven, diesem Mandanten zugeordneten Benutzer aus eazybusiness. Deine Artikel und Shopdaten bleiben im ausgewählten Mandanten.\n- Beim Wechsel des Mandanten verwirft der Assistent die vorherige Benutzerauswahl. Auch bei der Übernahme einer Verbindung aus Versandstudio prüft Shopstudio die Zuordnung.\n- Der JTL-Assistent zeigt die Version des gestarteten Shopstudios an.\n\n**Bei einer bisherigen Fehlermeldung** öffne die JTL-Wawi-Einrichtung erneut. Wähle in Schritt 3 den Mandanten deines Shops, klicke auf „Wawi-Benutzer neu laden“ und wähle den Benutzer aus. Prüfe und speichere anschließend die Verbindung.\n",
+  "base_sha256": "15baedf657a40f67bd3fa4916be861b67459cc0323984ed6f53075e85343c1c4"
 }
