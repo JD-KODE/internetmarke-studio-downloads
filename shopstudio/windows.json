@@ -22,5 +22,6 @@
     "Heimatkraft-Shopstudio.exe": "bc61b2c22e93244c089e6fd3015dfb0d553dd4d62fbcb854da415ffd12f1f7b0",
     "_internal/README.md": "54d91e824476fbde239371a4e1fce5537e47e6fadcecf7cd38a9f734e558de06",
     "jtl-bridge/ShopJtl.dll": "f9a565b7e0ad5326a4524770b7f3b3e25eb5f73f515ab82e78b3d0a7fd1085fb"
-  }
+  },
+  "distribution_sha256": "93013f7ae02b2d26d533445fada10079c7b5a8e47789472f4bd7b3069ee5d485"
 }

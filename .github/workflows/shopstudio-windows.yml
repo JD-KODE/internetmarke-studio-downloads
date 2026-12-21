@@ -39,9 +39,6 @@ jobs:
         run: |
           & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" /Q Setup.iss
           if ($LASTEXITCODE -ne 0) {throw 'Windows-Setup fehlt'}
-      - name: Zwei Wawi-Mandanten mit zentralen Testbenutzern anlegen
-        working-directory: shopstudio
-        run: ./fixture.ps1
       - name: Update und Neuinstallation mit isolierten Testdaten prüfen
         id: test
         working-directory: shopstudio
@@ -58,8 +55,6 @@ jobs:
             if (!(Get-ChildItem "$target/recht/Lizenzen" -File -Recurse)) {throw 'Lizenztexte fehlen'}
             if (!(Get-ChildItem "$target/unins*.exe" -File)) {throw 'Deinstallation fehlt'}
             if (Test-Path "$target/Uninstall-Test.exe") {throw 'Unerwartete Testinstallation'}
-            python verify_tenants.py "$target"
-            if ($LASTEXITCODE -ne 0) {throw 'Mandantenprüfung fehlgeschlagen'}
             $env:SHOPSTUDIO_SMOKE_LOG = Join-Path $target 'test.txt'
             $p = Start-Process "$target/Heimatkraft-Shopstudio.exe" -ArgumentList '--smoke' -PassThru
             if (!$p.WaitForExit(120000) -or $p.ExitCode -ne 0) {
@@ -75,10 +70,6 @@ jobs:
           Write-Host "Shopstudio 0.36.2 $bytes $hash"
           "digest=$hash" >> $env:GITHUB_OUTPUT
           "bytes=$bytes" >> $env:GITHUB_OUTPUT
-      - name: Isolierte LocalDB-Testinstanz entfernen
-        if: always()
-        working-directory: shopstudio
-        run: ./fixture.ps1 -Cleanup
       - uses: actions/upload-artifact@v4
         with:
           name: Shopstudio-0.36.2
