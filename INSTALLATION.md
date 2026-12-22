@@ -1,12 +1,12 @@
-# Heimatkraft Versandstudio 1.0.23 für Windows
+# Heimatkraft Versandstudio 1.0.25 für Windows
 
 ## Vor einem Update
 
-Sichere deine Daten. **Schalte die DHL-Automatik im Echtbetrieb vor dem Update aus, wenn du nach dem nächsten Start keine kostenpflichtigen Buchungen auslösen möchtest.** Warte laufende Vorgänge ab und beende Versandstudio über das Symbol neben der Windows-Uhr. Das Schließen des Fensters allein kann die App im Hintergrund weiterlaufen lassen.
+Sichere deine Daten. **Schalte die Versandautomatik im Echtbetrieb vor dem Update aus, wenn du nach dem nächsten Start keine kostenpflichtigen Buchungen auslösen möchtest.** Warte laufende Vorgänge ab und beende Versandstudio über das Symbol neben der Windows-Uhr. Das Schließen des Fensters allein kann die App im Hintergrund weiterlaufen lassen.
 
 ## Installieren
 
-1. Lade [Heimatkraft-Versandstudio-Setup-1.0.23.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.23/Heimatkraft-Versandstudio-Setup-1.0.23.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.23/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
+1. Lade [Heimatkraft-Versandstudio-Setup-1.0.25.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.25/Heimatkraft-Versandstudio-Setup-1.0.25.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.25/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
 2. Installiere das Update in den bisherigen Programmordner. Die Nutzungsbedingungen und die Datenschutzhinweise erscheinen auf eigenen Seiten. Du findest die Texte später unter **Einstellungen → Hilfe & Updates → Anbieter & Rechtliches → Softwaredokumente**.
 3. Am Ende kannst du **Versandstudio jetzt starten** und **Shopstudio herunterladen und installieren** unabhängig voneinander wählen. Beide Optionen sind zunächst ausgeschaltet. Eine vorhandene Shopstudio-Installation bleibt erhalten.
 4. Bei Auswahl des zusätzlichen Downloads prüft Versandstudio Größe und SHA-256 der öffentlichen Shopstudio-Version 0.36.3. Shopstudio führt dich durch einen eigenen Assistenten. Wenn du dort abbrichst, bleibt Versandstudio installiert.
@@ -27,13 +27,25 @@ Bei einer vorhandenen Verbindung zu einem Zusatzmandanten wähle den Benutzer ei
 
 Falls die Liste leer bleibt, prüfe die [Firmenzuordnung in JTL-Wawi](https://heimatkraft.de/internetmarke-studio/dokumentation.html#benutzerschluessel) und die Leserechte des SQL-Zugangs für die zentrale Benutzerverwaltung.
 
+## Wann soll Porto gebucht werden?
+
+Bei **JTL direkt** gilt die Auswahl im Reiter **Versand** für Internetmarke, DHL Paket Deutschland und DHL Kleinpaket. Die Automatik startest du separat. Ein Wechsel der Vorgabe stoppt die Automatik. Prüfe vor dem Start die Ausnahmen.
+
+- **Nach Freigabe in JTL** wartet auf den Versandabschluss in JTL.
+- **Jeden Kauf bestätigen** zeigt dir die Sendung, bevor du sie buchst. Du siehst bei Internetmarken den Betrag und bei DHL Produkt, Gewicht und den Hinweis auf deinen Vertragspreis.
+- **Automatisch am Packtisch** bucht geeignete neue offene Lieferscheine nach dem Start ohne Einzelbestätigung. Bereits offene Pakete bleiben ausgenommen.
+
+Bei offenen Lieferscheinen brauchst du für Internetmarken den [JTL-Versanddatenimport](Versanddatenimport.md). Bei DHL wird die Sendungsnummer in das vorhandene offene Paket eingetragen. Den Versandstatus setzt du in JTL. Beim Wechsel von der Testversion 1.0.24 prüfe die bisherigen Regeln einmal, bevor du den automatischen Kauf für DHL startest.
+
 ## JTL-Versandarten und Internetmarken
 
-Unter **Einstellungen → JTL-Wawi → JTL-Versandarten** kannst du die aktiven eigenen Versandarten neu laden. Suche nach dem Namen, wähle den Dienstleister **Internetmarke** und dann den Tarif. Kontrolliere die Automatik-Schalter vor dem Speichern der Zuordnung.
+Unter **Einstellungen → JTL-Wawi → JTL-Versandarten** kannst du die aktiven eigenen Versandarten neu laden. Suche nach dem Namen, wähle den Dienstleister **Internetmarke** und dann den Tarif. Vorschläge kannst du einzeln übernehmen. Aktiviere **Für die Automatik freigeben** nur für die gewünschten Versandarten und wähle **Änderungen speichern**. Unzugeordnete Versandarten lösen keine Käufe aus.
 
 Die **Warensendung** für Deutschland bis 1.000 g findest du dort und im Marken-Shop. Bei JTL muss das Gewicht einschließlich Verpackung hinterlegt sein. [Hinweise zur Warensendung](https://heimatkraft.de/internetmarke-studio/dokumentation.html#warensendung)
 
 Wähle für den **DYMO LabelWriter 450** die Vorlage **Shipping 99014**. Das Etikett ist im Querformat 100,8 × 54 mm groß. Der Treiber kann die lange Seite auf 101 mm runden. [Neutrale Druckprobe und Kalibrierung](https://heimatkraft.de/internetmarke-studio/dokumentation.html#dymo-99014)
+
+Unter **Einstellungen → Versandautomatik** kannst du die Empfängeradresse für Internetmarken einschalten. Im Layout-Editor wählst du **Nur Briefmarke** oder **Briefmarke mit Empfängeradresse**. Verschiebe die Elemente mit der Maus und teste die Positionen über **Kostenlose Druckprobe**. Ein Etikett mit 90 × 29 mm ist zu klein für beides.
 
 ## Fortschritt bei Updates
 
@@ -49,7 +61,7 @@ Auch beim optionalen Download von Shopstudio im Windows-Setup siehst du den Fort
 
 ## Lieferscheine zusammenfassen
 
-Lade vor der ersten Buchung alle betreffenden Lieferscheine über **Versand → Sendungen laden**. Bei gleicher Lieferadresse, demselben Empfänger und passender Versandart kannst du einen Beleg auswählen und **Zusammenfassen** öffnen. Bei direkter JTL-Anbindung und laufender Automatik gibst du die Lieferscheine in JTL-Wawi frei. Die Automatik fragt vor dem gemeinsamen Versand nach. Fehlt noch eine Freigabe, kannst du darauf warten.
+Lade vor der ersten Buchung alle betreffenden Lieferscheine über **Versand → JTL-Sendungen prüfen**. Bei gleicher Lieferadresse, demselben Empfänger und passender Versandart kannst du einen Beleg auswählen und **Zusammenfassen** öffnen. Bei **Nach Freigabe in JTL** gibst du die Lieferscheine in JTL-Wawi frei. Die Automatik fragt vor dem gemeinsamen Versand nach. Fehlt noch eine Freigabe, kannst du darauf warten.
 
 Prüfe das Gesamtgewicht mit Verpackung und die Maße. Wähle bei Internetmarken das passende Briefformat. Mit **Zusammen versenden** verwendest du ein Etikett für alle angezeigten Belege. **Später** und Schließen vertagen die Entscheidung. Der [Abschnitt im Handbuch](https://heimatkraft.de/internetmarke-studio/dokumentation.html#zusammenfassen) erklärt den Ablauf für DHL und Internetmarken.
 
