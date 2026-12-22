@@ -1,14 +1,9 @@
 {
-  "version": "0.36.3",
+  "version": "0.37.1",
   "package": {
-    "blobs": [
-      "99898dbf97d217a8ae9edbb000a4d68b23314498",
-      "8ad94015a8395cdaf429bfa88d981cd714236815",
-      "d7b4b4377e1bd2f9a70463f8c12f184066d307c9",
-      "785c242b8cd1923d6281626f1f0b6fc27693a672",
-      "95d9a036729c54db66d3a77276341399e95f28a5"
-    ],
-    "sha256": "547e62615b565699de88d2acd113d4d94762c85e9b4466f09bd3a5811c506a5d"
+    "path": "shopstudio/updates/0.37.1.zip",
+    "sha256": "80f5e717b0d52175cf6d9ae6a13e6769c8e3265d634dfdaf74d285d849189dc5",
+    "size": 850399
   },
   "icon": {
     "blobs": [
@@ -16,11 +11,13 @@
     ],
     "sha256": "64ce3855d96791001fe200f55de774aa09fa2d50303dece70a98137386a97712"
   },
-  "notes": "Heimatkraft Shopstudio 0.36.3 für Windows\n\n- **Freiwillige Nutzungsstatistik** – Unter Einstellungen → Datenschutz kannst du je Händlerprofil selbst entscheiden, ob du eine Nutzungsmeldung erlaubst. Die Funktion ist standardmäßig aus und kann jederzeit wieder deaktiviert werden.\n- Im Lesemodus ist der Schalter auch im Lizenzbereich verfügbar. Die Wahl hat keinen Einfluss auf Kosten oder Funktionen.\n- Die Datenschutzhinweise im Setup, im Programm und auf der Webseite erklären die übermittelten Daten und den Widerruf. Artikel, Bestellungen und Kundendaten werden für die Statistik nicht übertragen.\n",
-  "base_sha256": "93013f7ae02b2d26d533445fada10079c7b5a8e47789472f4bd7b3069ee5d485",
+  "notes": "Heimatkraft Shopstudio 0.37.1 für Windows\n\n- **Alt-Texte abgleichen**. Mit „Für Abgleich vormerken“ markierst du das ausgewählte Bild und den zugehörigen Artikel in JTL-Wawi. Die vorübergehende Shop-Korrektur steht unter „Weitere Optionen“.\n- **Shopabgleich prüfen**. Im Artikel- und Bilderbereich siehst du, wie viele Artikel warten. Wenn verfügbar, zeigt Shopstudio die letzte Worker-Meldung. „Abgleich in Wawi öffnen“ versucht den Dialog in der laufenden Wawi auf demselben PC zu öffnen. Prüfe den Mandanten und bestätige den Abgleich in Wawi. Dabei können weitere Änderungen und Bestellungen übertragen werden.\n- **Newsletter**. Vier Schritte führen durch Aktion, Kundenauswahl, Entwurf und Versand. Die Sammelauswahl für Abos entfernt Kontakte, die ihr bestätigtes Abo verlieren. Vor dem Versand ist eine Testmail erforderlich.\n- **Shopadresse**. Eine Weiterleitung mit oder ohne www lässt sich im bestehenden Profil bestätigen. Shopstudio aktualisiert passende öffentliche Links in offenen Newsletter-Entwürfen.\n- **Artikeltexte**. Du kannst einen fehlenden KI-Vorschlag für die Beschreibung einzeln anfordern. Bei selbst bearbeiteten Beschreibungen fragt auch der KI-Gesamtvorschlag vor dem Ersetzen nach.\n- **Kleineres Setup**. Für den Käufertest ohne Edge oder Chrome entpacke das optionale Zusatzpaket und kopiere den Ordner pruefbrowser neben die EXE. Die Shopverwaltung benötigt Microsoft WebView2.\n\nDas reguläre Update behält deine Profile. Der separate Kompakttest wird nicht übernommen. Für die Abgleichsprüfung benötigst du den Microsoft ODBC Driver 17 oder 18 für SQL Server (x64). Sichere deine Daten vor Änderungen an der Wawi.\n",
+  "base_sha256": "43cb6b95e7420285ecac8ce9ba4e952dd43c9a53b3d4fb953eaaa4f37d1553a2",
   "updated_sha256": {
-    "Heimatkraft-Shopstudio.exe": "188b5d45199ea1a4d21ebd2b5b561ac4b0db5b11c13beedb87de73f68e9b5bcc",
-    "_internal/README.md": "863ac90c0a2e575e05da1c0bd4bb7de68d4ae5f09c0f9eecb1635022e8f01a90",
-    "recht/Datenschutz.txt": "7b8f64ec540b58db241a2f93b7d0be3cf04d18e998efec9c19ffcbae3e2e88e7"
+    "Heimatkraft-Shopstudio.exe": "f0310bdece62ebfda4c7c77efa5abf3cf0f89a5c8452936fcf964c4b5c3ed07b",
+    "_internal/README.md": "e259d9b334ea19f4d7ddbd4f2e27f05a0543af400634fc579d2da03f6923a0f6",
+    "recht/Datenschutz.txt": "b58a3f8c648568119becb9493308f6e1808c91e50210b68a6570894e1180382c",
+    "recht/Drittanbieter.txt": "83e29a77737e37b23485dfcb5b27d4401561845aaf3762e049cc71152125b941",
+    "recht/Komponenten.txt": "a33a12c5e7206439594ebd040db80f755c1f7fefdff96619440d0639cb328e4f"
   }
 }

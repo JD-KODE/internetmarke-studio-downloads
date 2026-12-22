@@ -1,8 +1,20 @@
 # Heimatkraft Shopstudio für Windows
 
-[Shopstudio 0.36.3 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.36.3/Heimatkraft-Shopstudio-Setup-0.36.3.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.36.3/Heimatkraft-Shopstudio-Setup-0.36.3.sha256)
+[Shopstudio 0.37.1 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.1/Heimatkraft-Shopstudio-Setup-0.37.1.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.1/Heimatkraft-Shopstudio-Setup-0.37.1.sha256)
 
-**Neu in 0.36.3**
+**Neu in 0.37.1**
+
+Bei einem abweichenden Alt-Text kannst du das Bild und den Artikel für den nächsten Wawi-Abgleich vormerken. Unter **Shopabgleich prüfen** siehst du offene Artikel und die letzte verfügbare Worker-Meldung. Die Fensterhilfe versucht, den manuellen Abgleich in der lokal geöffneten Wawi aufzurufen. Prüfe den Mandanten und bestätige den Abgleich in Wawi. [Anleitung](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html#shopabgleich)
+
+Im Newsletter wählst du Produkte und Empfänger aus, bearbeitest den Entwurf und prüfst den Versand. Die Ansichten **Mit Abo**, **Alle Kontakte** und **Ausgewählt** zeigen dir jeweils die Anzahl der Empfänger. Änderungen an der Auswahl, am Inhalt oder am Termin erfordern vor der Freigabe eine neue Testmail.
+
+Bei einer Weiterleitung mit oder ohne www kannst du die Shopadresse im bestehenden Profil korrigieren. Fehlt bei einem Artikel der KI-Vorschlag für die Beschreibung, findest du den Grund in den Prüfhinweisen und kannst nur dieses Feld neu anfordern.
+
+**Optionaler Prüfbrowser**
+
+Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.1/Heimatkraft-Shopstudio-Pruefbrowser-0.37.1.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
+
+**Freiwillige Nutzungsstatistik**
 
 Unter **Einstellungen → Datenschutz** kannst du für das aktuelle Händlerprofil freiwillig eine tägliche Nutzungsmeldung erlauben und die Einwilligung dort jederzeit widerrufen. Im Lesemodus findest du den Schalter auch im Lizenzbereich. Er ist zunächst ausgeschaltet. Funktionen, Lizenz und Kosten bleiben unabhängig von deiner Wahl gleich. [Datenschutz](https://heimatkraft.de/internetmarke-studio/datenschutz.html#nutzungsstatistik)
 
@@ -23,3 +35,7 @@ Unter **Einstellungen → Shopdateien → Zugang** wählst du Protokoll und Vers
 Öffne die neueste Shopstudio-Version und lade unter **Assets** die Datei **Heimatkraft-Shopstudio-Setup-…exe** herunter. Beim Wechsel von einer Pilotversion installierst du das Setup einmal über die vorhandene Installation.
 
 Ab Version 0.16.0 zeigt **Shopstudio-Updates** im Programm neue Versionen an. **Nach Updates suchen** prüft die Verfügbarkeit. **Update installieren** lädt das Setup und prüft die Dateigröße und SHA-256-Prüfsumme. Die automatische Prüfung beim Programmstart kannst du dort ein- und ausschalten.
+
+**Hinweis zum Build**
+
+Die Datei `updates/0.37.1.zip` enthält die kompilierten Änderungen für den automatischen Windows-Build auf Basis von 0.36.3. Für Installation und Update verwende das vollständige Setup unter „Releases“.

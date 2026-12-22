@@ -30,7 +30,7 @@ def verify_public(tag, name, size, digest):
     if release["draft"] or release["prerelease"] or release["tag_name"] != tag:
         raise ValueError("Öffentliche Freigabe fehlt")
     prefix = f"https://github.com/{REPO}/releases/download/{tag}/"
-    with urlopen(prefix + name.removesuffix(".exe") + ".sha256", timeout=30) as response:
+    with urlopen(prefix + name.removesuffix(".exe").removesuffix(".zip") + ".sha256", timeout=30) as response:
         if response.read(257).decode("utf-8-sig").strip().lower() != digest:
             raise ValueError("Öffentliche Prüfsumme stimmt nicht")
     with urlopen(prefix + name, timeout=90) as response:
