@@ -1,8 +1,14 @@
 # Heimatkraft Shopstudio für Windows
 
-[Shopstudio 0.37.1 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.1/Heimatkraft-Shopstudio-Setup-0.37.1.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.1/Heimatkraft-Shopstudio-Setup-0.37.1.sha256)
+[Shopstudio 0.37.2 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.2/Heimatkraft-Shopstudio-Setup-0.37.2.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.2/Heimatkraft-Shopstudio-Setup-0.37.2.sha256)
 
-**Neu in 0.37.1**
+**Neu in 0.37.2**
+
+Öffne **Shop-Wartung → Plugin-Manager** und wähle **Updates prüfen**. **Aktivierung** zeigt, ob das Plugin aktiv ist. Unter **Status** siehst du beispielsweise **Aktuell**, **Kein Update gemeldet** oder **Update verfügbar**. Du kannst einzelne Plugins oder mehrere Updates installieren. Shopstudio prüft danach die Version und die Aktivierung erneut.
+
+Unter **Automatik & Backup** legst du pro Shop fest, welche Plugins Shopstudio automatisch aktualisieren darf. Automatische Installation, Plesk-Backup und die zusätzliche Freigabe für Zahlungsplugins sind zunächst ausgeschaltet. [Plugin-Updates einrichten](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html#plugin-updates)
+
+**Artikel, Newsletter und Shopadresse**
 
 Bei einem abweichenden Alt-Text kannst du das Bild und den Artikel für den nächsten Wawi-Abgleich vormerken. Unter **Shopabgleich prüfen** siehst du offene Artikel und die letzte verfügbare Worker-Meldung. Die Fensterhilfe versucht, den manuellen Abgleich in der lokal geöffneten Wawi aufzurufen. Prüfe den Mandanten und bestätige den Abgleich in Wawi. [Anleitung](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html#shopabgleich)
 
@@ -12,7 +18,7 @@ Bei einer Weiterleitung mit oder ohne www kannst du die Shopadresse im bestehend
 
 **Optionaler Prüfbrowser**
 
-Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.1/Heimatkraft-Shopstudio-Pruefbrowser-0.37.1.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
+Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.2/Heimatkraft-Shopstudio-Pruefbrowser-0.37.2.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
 
 **Freiwillige Nutzungsstatistik**
 
@@ -38,4 +44,4 @@ Ab Version 0.16.0 zeigt **Shopstudio-Updates** im Programm neue Versionen an. **
 
 **Hinweis zum Build**
 
-Die Datei `updates/0.37.1.zip` enthält die kompilierten Änderungen für den automatischen Windows-Build auf Basis von 0.36.3. Für Installation und Update verwende das vollständige Setup unter „Releases“.
+Für die Installation und das Update verwende das vollständige Setup unter „Releases“. Die Datei mit dem optionalen Prüfbrowser ergänzt die Installation nur für den Käufertest.
