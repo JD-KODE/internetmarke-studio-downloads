@@ -1,8 +1,14 @@
 # Heimatkraft Shopstudio für Windows
 
-[Shopstudio 0.37.2 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.2/Heimatkraft-Shopstudio-Setup-0.37.2.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.2/Heimatkraft-Shopstudio-Setup-0.37.2.sha256)
+[Shopstudio 0.37.3 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.3/Heimatkraft-Shopstudio-Setup-0.37.3.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.3/Heimatkraft-Shopstudio-Setup-0.37.3.sha256)
 
-**Neu in 0.37.2**
+**Neu in 0.37.3**
+
+Unter [Shop-Wartung → Übersicht](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html#wartung) zeigen dir vier Karten den Stand von JTL-Shop, Plugins, Backups und Urlaub. Von dort kannst du zum Beispiel direkt die Plugins prüfen oder deine Sicherungen öffnen.
+
+Du kannst das Menü weiter nutzen, während Shopstudio nach Programm- oder Plugin-Updates sucht. Die automatische Bereinigung alter Installationsdateien läuft ebenfalls im Hintergrund. Hinweise dazu erscheinen in der Statusleiste.
+
+**Plugins prüfen und aktualisieren**
 
 Öffne **Shop-Wartung → Plugin-Manager** und wähle **Updates prüfen**. **Aktivierung** zeigt, ob das Plugin aktiv ist. Unter **Status** siehst du beispielsweise **Aktuell**, **Kein Update gemeldet** oder **Update verfügbar**. Du kannst einzelne Plugins oder mehrere Updates installieren. Shopstudio prüft danach die Version und die Aktivierung erneut.
 
@@ -18,7 +24,7 @@ Bei einer Weiterleitung mit oder ohne www kannst du die Shopadresse im bestehend
 
 **Optionaler Prüfbrowser**
 
-Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.2/Heimatkraft-Shopstudio-Pruefbrowser-0.37.2.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
+Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.3/Heimatkraft-Shopstudio-Pruefbrowser-0.37.3.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
 
 **Freiwillige Nutzungsstatistik**
 
