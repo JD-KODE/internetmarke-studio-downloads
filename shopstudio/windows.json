@@ -1,9 +1,9 @@
 {
-  "version": "0.37.2",
+  "version": "0.37.3",
   "package": {
-    "path": "shopstudio/updates/0.37.2.zip",
-    "sha256": "e233700c08b4aecb745cead2520fc98c8e93494102505669cc64e88cb91fcfc6",
-    "size": 5008284
+    "path": "shopstudio/updates/0.37.3.zip",
+    "sha256": "e5d33b72269548802dd0d9b522a3fe4169268a9804780935eb4dacb90392242a",
+    "size": 172787
   },
   "icon": {
     "blobs": [
@@ -11,14 +11,10 @@
     ],
     "sha256": "64ce3855d96791001fe200f55de774aa09fa2d50303dece70a98137386a97712"
   },
-  "notes": "Heimatkraft Shopstudio 0.37.2 für Windows\n\n- **Plugin-Status auf einen Blick** – Öffne **Shop-Wartung → Plugin-Manager → Updates prüfen**. „Aktivierung“ zeigt, ob das Plugin aktiv ist. Unter „Status“ siehst du „Aktuell“ oder „Update verfügbar“. Meldet JTL kein Update und fehlt eine Vergleichsversion, steht dort „Kein Update gemeldet“.\n- **Übersichtlichere Prüfung** – Shopstudio erkennt weitere abweichende Plugin-Namen und vergleicht die mitgelieferten Heimatkraft-Plugins mit der installierten Version. Die beiden zusätzlichen Hinweiszeilen über der Liste entfallen.\n- **Updates installieren** – Aktualisiere ein einzelnes Plugin oder mehrere direkt installierbare Plugins nacheinander. Shopstudio prüft danach die Version und die Aktivierung erneut. Wenn JTL eine Bestätigung im Backend verlangt, führt dich „In JTL aktualisieren“ zu „Meine Käufe“.\n- **Automatik & Backup** – Lege je Shop fest, welche Plugins automatisch aktualisiert werden dürfen. Automatische Installation, die zusätzliche Freigabe für Zahlungsplugins und das Plesk-Backup sind standardmäßig ausgeschaltet. Sichere vor Änderungen die Shopdateien und die Datenbank.\n\nDas reguläre Setup verwendet dein bestehendes Shopstudio-Profil. Der optionale Prüfbrowser ist separat verfügbar. Ein vorhandener Prüfbrowser bleibt beim Update erhalten.",
-  "base_sha256": "5e7619c739bb1b376a366d3e8662208a87d7a8c7ce5a6d8d069b747c37ca69f0",
+  "notes": "Heimatkraft Shopstudio 0.37.3 für Windows\n\n- **Beim Start weiterarbeiten** – Während Shopstudio nach Programm- und Plugin-Updates sucht, kannst du das Menü und die Arbeitsbereiche weiter nutzen. Die automatische Bereinigung alter Installationsdateien läuft ohne Wartedialog. Die Statusleiste zeigt die laufende Updateprüfung an.\n- **Shop-Wartung auf einen Blick** – Vier Karten zeigen dir den Stand von JTL-Shop, Plugins, Backups und Urlaub. Über die Schaltflächen auf der jeweiligen Karte kannst du direkt prüfen, planen oder Details öffnen. Doppelte Hinweise entfallen.\n- **Prüfen und installieren** – Auch manuell gestartete Programm- und Pluginprüfungen laufen im Hintergrund. Das Programmupdate installierst du weiterhin erst nach deiner Bestätigung. Deine Einstellungen für automatische Plugin-Updates bleiben erhalten.\n\nDas Setup verwendet das bestehende Shopstudio-Profil. Der optionale Prüfbrowser ist separat verfügbar. Ein vorhandener Prüfbrowser bleibt beim Update erhalten.",
+  "base_sha256": "355942ce88060d69e2168a860fe8cc17aa3486a416dde0f0037f14f2e42fee5b",
   "updated_sha256": {
-    "_internal/README.md": "8332bb1d8241f13821bf7b9c8efaba1dd8e55c68d36b403d73b9e56b6c64f3cf",
-    "jtl-bridge/ShopNewsletter.exe": "5192e37cd2fdbc0372d9a063180255afab497923d6051fbe7d3af7aaaf527a76",
-    "jtl-bridge/ShopNewsletter.dll": "bc47408918c761d6982b1fe629d4fe1a6874510814719162bad0953ae820a32c",
-    "jtl-bridge/ShopNewsletter.deps.json": "2951edcfa8917e6e490715a10672f3728f48a164c0f63e4818dc1f24dea6293b",
-    "jtl-bridge/ShopNewsletter.runtimeconfig.json": "60da3dd0ebea57047d455bbe4d65027aa811bd4998d47ea9cd0e6111fed89815",
-    "Heimatkraft-Shopstudio.exe": "62ff48a6a9c0775083fe9ec031d910094fdaf428e916d5ef36373c17962071ae"
+    "_internal/README.md": "ac13d02bd2db22ab3910be47e6b5a439e079e4f6bd43604d7fd9105c174e23e2",
+    "Heimatkraft-Shopstudio.exe": "8e9302b78dee52daf0325ba3aa77645297fbe0a2358f05f18ceccbc64866057d"
   }
 }
