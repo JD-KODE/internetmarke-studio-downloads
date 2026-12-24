@@ -1,9 +1,9 @@
 {
-  "version": "0.39.0",
+  "version": "0.39.1",
   "package": {
-    "path": "shopstudio/updates/0.39.0.zip",
-    "size": 321355,
-    "sha256": "3754f4da2190c19a4cb8d011c834969c2bf1730fb600d585ff11798f9c1e4b88"
+    "path": "shopstudio/updates/0.39.1.zip",
+    "size": 195462,
+    "sha256": "ee55ab7e1d51d31d4d27d94e85478fc574d34b267bfed7cad987cd60c4897629"
   },
   "icon": {
     "blobs": [
@@ -11,12 +11,12 @@
     ],
     "sha256": "64ce3855d96791001fe200f55de774aa09fa2d50303dece70a98137386a97712"
   },
-  "notes": "Heimatkraft Shopstudio 0.39.0 für Windows\n\nBis einschließlich 31. Dezember 2026 sind alle Funktionen frei. Ab dem 1. Januar 2027 wechselst du ohne aktive Lizenz automatisch zu **Basis**. Es entsteht kein Abo.\n\n- **Basis bleibt kostenlos.** Für einen aktiven Shop je Händler kannst du Artikel einlesen, Texte bearbeiten und kopieren, den Shop analysieren, Updates prüfen, Newsletter gestalten und Testmails senden.\n- **Jeden Monat** stehen dir 20 unterschiedliche KI-Artikel, Alt-Texte für 30 Bilder, 5 Bildoptimierungen und 2 KI-Newsletter zur Verfügung. Die Kontingente gelten je Händlerprofil auf diesem PC im jeweiligen Windows-Benutzerkonto. In der Statusleiste findest du den aktuellen Stand. Bei Online-KI können Anbieterkosten entstehen.\n- **Pro** hebt diese Grenzen auf und umfasst mehrere Shops, Wawi-Übertragung, Ameise-Export, Stapelbearbeitung, Varianten, automatischen Bildabgleich, Kundenversand, Shop- und Plugin-Updates, Urlaubsmodus und automatische Sicherungen.\n- **Die gemeinsame Firmenlizenz** für Shopstudio und Versandstudio kostet 9,90 € netto pro Monat zuzüglich Umsatzsteuer. Bestehende Firmen- und Dauerlizenzen gelten weiter.\n\nGespeicherte Daten bleiben erhalten. Bitte schließe laufende Wartungen rechtzeitig ab und prüfe automatische Sicherungen vor dem Jahreswechsel. [Basis und Pro vergleichen](https://heimatkraft.de/internetmarke-studio/lizenz.html#shopstudio-tarife)",
-  "base_sha256": "1f9fdeb527923b2ecda37b8ba5e98108c7d0f12ab63c0166d40ba1b82167f35c",
+  "notes": "Heimatkraft Shopstudio 0.39.1 für Windows\n\n- **Hilfe & Support** ist unten links in jedem Arbeitsbereich erreichbar, auch in der Shop-Analyse. Am Symbol siehst du offene Anfragen und neue Antworten.\n- **Screenshot optional anhängen.** Prüfe die Vorschau und schwärze vertrauliche Stellen vor dem Senden.\n- **Meine Anfragen** zeigt den Verlauf. Ergänze eine Nachricht, markiere das Problem als gelöst oder öffne die Anfrage erneut.\n- **KI-Analyse ist freiwillig.** Du entscheidest bei jeder Nachricht, ob OpenAI sie mit den gewählten Anhängen auswerten darf. Du brauchst keinen eigenen API-Schlüssel für den Support.\n\nDer Support gehört zu Basis und Pro. Deine Kontingente für Shopaufgaben bleiben unverändert.",
+  "base_sha256": "7c43a52b06191cb7505264c2e10702b89a940b950ca51abff9b15a377bb6083d",
   "updated_sha256": {
-    "_internal/README.md": "c1ba438bb5bcd45e874c050e024872151dd41bd062d72918cfc9bdc159d072f2",
-    "recht/Datenschutz.txt": "9ecfdacde163b5882954879d895a19e7c4f5c2fc7f5e16c87a3b6185f6258a4e",
-    "recht/Nutzungsbedingungen.txt": "dd022b959a8da51b6f708bd814723015808b093a8ef5e4b4f2a52c5c6d172da6",
-    "Heimatkraft-Shopstudio.exe": "8ece2db78c2081f399eba3024d29875401bd6846960470f8ea93b03044f09a64"
+    "_internal/README.md": "b79aaaf540f011ba87eb09d8994a72e4ec37282bd915e954672097030821fb62",
+    "recht/Datenschutz.txt": "9ee8bd87ec7f2f7fa5c06287e1f0ee95561ec52bfbd0eafe968382c3ac5b0ff5",
+    "recht/Nutzungsbedingungen.txt": "9ac53962e8448b8caf3fa99cb6e09daf623e1fc2760dfa1aa3445f10afe67d54",
+    "Heimatkraft-Shopstudio.exe": "51d6647967e3a45d023922007b147d8a6e244a674849d5f158e7f52369128a4e"
   }
 }

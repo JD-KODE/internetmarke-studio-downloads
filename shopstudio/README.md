@@ -1,6 +1,14 @@
 # Heimatkraft Shopstudio für Windows
 
-[Shopstudio 0.39.0 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.0/Heimatkraft-Shopstudio-Setup-0.39.0.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.0/Heimatkraft-Shopstudio-Setup-0.39.0.sha256)
+[Shopstudio 0.39.1 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.1/Heimatkraft-Shopstudio-Setup-0.39.1.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.1/Heimatkraft-Shopstudio-Setup-0.39.1.sha256)
+
+## Hilfe & Support
+
+Unten links kannst du in jedem Bereich eine Anfrage senden. Das Support-Symbol zeigt dir laufende Anfragen und neue Antworten. Unter **Meine Anfragen** kannst du etwas ergänzen, das Problem als gelöst markieren, es erneut öffnen oder die Anfrage löschen.
+
+Wenn du ein Bild anhängst, prüfe die Vorschau und schwärze vertrauliche Stellen mit der Maus. Bitte sende keine Kundendaten, Zugangsdaten oder Schlüssel.
+
+Ob OpenAI die jeweilige Nachricht mit den gewählten Anhängen analysieren darf, entscheidest du bei jeder Nachricht selbst. Der Support ist auch ohne KI-Freigabe verfügbar und benötigt keinen eigenen API-Schlüssel. In Basis und Pro bleibt dein KI-Kontingent für Shopaufgaben unberührt.
 
 ## Basis und Pro ab 1. Januar 2027
 
@@ -29,7 +37,7 @@ Für lokale KI öffne **PC-Details** und prüfe den freien Arbeitsspeicher und d
 
 Die Dialoge folgen dem hellen oder dunklen Design von Shopstudio. Lange Hinweise lassen sich scrollen. Beim Wechsel zwischen Arbeitsbereichen aktualisiert Shopstudio weniger Bedienelemente.
 
-Installiere das reguläre Setup für das öffentliche Update. Die private Testausgabe 0.38.0 verwendet einen eigenen Datenordner und erhält keine öffentlichen Programmupdates.
+Bei einer privaten Testversion verwende bitte den regulären Windows-Download. Deine bisherigen Support-Tests bleiben vom öffentlichen Support getrennt.
 
 **Shop-Wartung**
 
@@ -53,7 +61,7 @@ Bei einer Weiterleitung mit oder ohne www kannst du die Shopadresse im bestehend
 
 **Optionaler Prüfbrowser**
 
-Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.0/Heimatkraft-Shopstudio-Pruefbrowser-0.39.0.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
+Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.1/Heimatkraft-Shopstudio-Pruefbrowser-0.39.1.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
 
 **Optionen bei der Installation**
 
