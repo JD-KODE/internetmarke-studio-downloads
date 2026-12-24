@@ -5,14 +5,20 @@ Zwei Windows-Programme für die Arbeit mit JTL-Wawi und JTL-Shop. Beide Setups s
 | Programm | Windows 10 oder 11 · 64 Bit | Hilfe |
 | --- | --- | --- |
 | **Shopstudio** – Artikel und Varianten prüfen, KI-Vorschläge vergleichen, Bilder und Newsletter bearbeiten | [Shopstudio 0.38.0 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.38.0/Heimatkraft-Shopstudio-Setup-0.38.0.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/shopstudio-v0.38.0) |
-| **Versandstudio** – Lieferscheine laden, Internetmarken und DHL-Labels drucken und Sendungen verfolgen | [Versandstudio 1.0.34 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.34/Heimatkraft-Versandstudio-Setup-1.0.34.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/v1.0.34) |
+| **Versandstudio** – Lieferscheine laden, Internetmarken und DHL-Labels drucken und Sendungen verfolgen | [Versandstudio 1.0.36 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.36/Heimatkraft-Versandstudio-Setup-1.0.36.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/v1.0.36) |
 
 > [!IMPORTANT]
 > Ist die **Versandautomatik im Echtbetrieb** aktiviert, kann sie nach dem Neustart wieder kostenpflichtige Sendungen buchen und Labels drucken. Schalte sie vor dem Update aus, wenn du das vermeiden möchtest. Sichere vor einer Aktualisierung deine Daten.
 
 ## Installation von Versandstudio
 
-**Neu in 1.0.34** · Für Internetmarke und DHL Paket Deutschland findest du [„Versand direkt an JTL melden“](https://heimatkraft.de/internetmarke-studio/dokumentation.html#direkte-rueckmeldung) an der Versandart. Eine kompatible lokale JTL-Wawi übernimmt die Nummer und schließt den Versand ohne CSV-Dateien oder Netzwerkordner ab.
+**Neu in 1.0.36** · Bei der Installation und beim Update kannst du die [Nutzungsstatistik](https://heimatkraft.de/internetmarke-studio/datenschutz.html#nutzungsstatistik) und die zusätzliche Installation von Shopstudio getrennt wählen. Im Versandarchiv erreichst du alle Spalten über die waagerechte Bildlaufleiste. Im gemeinsamen Archiv zeigt **Details** oder **F2** die vollständigen Angaben zum ausgewählten Beleg.
+
+Unter **Versand** kannst du lieferbare Aufträge ohne Lieferschein lokal archivieren. Über **Archivierte Aufträge → Auftrag einblenden** holst du sie zurück. Spätere Lieferscheine bleiben sichtbar. Im Startfenster der Automatik bestimmst du mit **Letzten Status beim Neustart übernehmen**, ob sie beim nächsten Start an, pausiert oder aus ist.
+
+### Versand direkt an JTL melden
+
+Für Internetmarke und DHL Paket Deutschland findest du [„Versand direkt an JTL melden“](https://heimatkraft.de/internetmarke-studio/dokumentation.html#direkte-rueckmeldung) an der Versandart. Eine kompatible lokale JTL-Wawi übernimmt die Nummer und schließt den Versand ohne CSV-Dateien oder Netzwerkordner ab.
 
 1. Öffne in Schritt 5 des Assistenten **Versandarten & Rückmeldung** oder **Einstellungen → JTL-Wawi → JTL-Versandarten**.
 2. Ordne der Versandart einen Tarif oder DHL Paket Deutschland zu. Wähle **Für die Automatik freigeben** und für den ersten Versand **Offene Lieferscheine**. Die Meldung erklärt, wann du den Kauf bestätigst.
@@ -30,7 +36,7 @@ Die [Druckereinrichtung](https://heimatkraft.de/internetmarke-studio/dokumentati
 
 Im [Layout-Editor](https://heimatkraft.de/internetmarke-studio/dokumentation.html#layout) kannst du die Briefmarke skalieren und den Matrixcode separat verschieben, auch auf Etiketten mit Empfängeradresse. Deine Vorlagen bleiben je Drucker und Etikettenformat erhalten. Wir empfehlen Originalgröße und eine kostenlose Druckprobe. Nach Änderungen ist die maschinelle Lesbarkeit nicht garantiert.
 
-Unter **Einstellungen → Datenschutz** kannst du freiwillig an der [Nutzungsstatistik](https://heimatkraft.de/internetmarke-studio/datenschutz.html#nutzungsstatistik) teilnehmen. Die Auswahl ist standardmäßig ausgeschaltet und lässt sich jederzeit ändern.
+Unter **Einstellungen → Datenschutz** kannst du freiwillig an der [Nutzungsstatistik](https://heimatkraft.de/internetmarke-studio/datenschutz.html#nutzungsstatistik) teilnehmen. Bei der Erstinstallation ist die Statistik aus. Bei Updates ist **Bisherige Einstellung beibehalten** vorausgewählt. Du kannst deine Wahl jederzeit ändern.
 
 [JTL-Versandarten](https://heimatkraft.de/internetmarke-studio/dokumentation.html#versandarten) zeigt zunächst die aktiven eigenen Versandarten. Inaktive kannst du einblenden. Ohne Zuordnung bleiben die Versandarten von Portokäufen ausgenommen. Mit der Suche und der manuellen Tarifwahl ordnest du auch Versandarten ohne Vorschlag zu. Seit 1.0.22 gibt es außerdem die [Warensendung bis 1.000 g](https://heimatkraft.de/internetmarke-studio/dokumentation.html#warensendung) und die Vorlage [DYMO Shipping 99014](https://heimatkraft.de/internetmarke-studio/dokumentation.html#dymo-99014).
 
@@ -38,9 +44,9 @@ Bei zusätzlichen JTL-Mandanten wie **Mandant_1** lädt Versandstudio die zugeor
 
 Über [Versand → Zusammenfassen](https://heimatkraft.de/internetmarke-studio/dokumentation.html#zusammenfassen) kannst du mehrere passende Lieferscheine mit einem DHL-Etikett oder einer Internetmarke versenden. Auch bei eingeschalteter Automatik entscheidest du vor dem Kauf. Lade alle beteiligten Lieferscheine vor der ersten Buchung.
 
-Im [Windows-Setup](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.34/Heimatkraft-Versandstudio-Setup-1.0.34.exe) bestätigst du die Nutzungsbedingungen und die Kenntnisnahme der Datenschutzhinweise getrennt. Zum Schluss kannst du Versandstudio starten und Shopstudio zusätzlich herunterladen. Beide Optionen sind zunächst ausgeschaltet. Der Shopstudio-Assistent öffnet sich erst nach der Dateiprüfung. Sobald Versandstudio die Installation erkennt, kannst du den Banner ausblenden und unter **Einstellungen → Hilfe & Updates** wieder einblenden.
+Im [Windows-Setup](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.36/Heimatkraft-Versandstudio-Setup-1.0.36.exe) bestätigst du die Nutzungsbedingungen und die Kenntnisnahme der Datenschutzhinweise getrennt. Vor der Installation kannst du **Shopstudio mitinstallieren** wählen. Nur dann startet der zusätzliche Download von rund 114 MB. Am Ende kannst du Versandstudio auf Wunsch öffnen. Der Shopstudio-Assistent öffnet sich erst nach der Dateiprüfung. Sobald Versandstudio die Installation erkennt, kannst du den Banner ausblenden und unter **Einstellungen → Hilfe & Updates** wieder einblenden.
 
-[Einrichtung und Aktualisierung](INSTALLATION.md) · [Versionshinweise](https://heimatkraft.de/internetmarke-studio/neu.html#version-1-0-34)
+[Einrichtung und Aktualisierung](INSTALLATION.md) · [Versionshinweise](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/v1.0.36)
 
 ## Was kostet die Nutzung?
 

@@ -1,4 +1,4 @@
-# Heimatkraft Versandstudio 1.0.25 für Windows
+# Heimatkraft Versandstudio 1.0.36 für Windows
 
 ## Vor einem Update
 
@@ -6,16 +6,18 @@ Sichere deine Daten. **Schalte die Versandautomatik im Echtbetrieb vor dem Updat
 
 ## Installieren
 
-1. Lade [Heimatkraft-Versandstudio-Setup-1.0.25.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.25/Heimatkraft-Versandstudio-Setup-1.0.25.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.25/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
+1. Lade [Heimatkraft-Versandstudio-Setup-1.0.36.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.36/Heimatkraft-Versandstudio-Setup-1.0.36.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.36/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
 2. Installiere das Update in den bisherigen Programmordner. Die Nutzungsbedingungen und die Datenschutzhinweise erscheinen auf eigenen Seiten. Du findest die Texte später unter **Einstellungen → Hilfe & Updates → Anbieter & Rechtliches → Softwaredokumente**.
-3. Am Ende kannst du **Versandstudio jetzt starten** und **Shopstudio herunterladen und installieren** unabhängig voneinander wählen. Beide Optionen sind zunächst ausgeschaltet. Eine vorhandene Shopstudio-Installation bleibt erhalten.
-4. Bei Auswahl des zusätzlichen Downloads prüft Versandstudio Größe und SHA-256 der öffentlichen Shopstudio-Version 0.36.3. Shopstudio führt dich durch einen eigenen Assistenten. Wenn du dort abbrichst, bleibt Versandstudio installiert.
+3. Wähle die **Nutzungsstatistik** für deinen Arbeitsplatz. Bei einer Neuinstallation ist **Nein, keine Nutzung melden** markiert. Bei Updates ist **Bisherige Einstellung beibehalten** markiert. Deine Auswahl wird beim nächsten Programmstart übernommen.
+4. Über **Shopstudio mitinstallieren** kannst du Shopstudio 0.38.0 zusätzlich herunterladen. Der Download ist optional und rund 114 MB groß. Bei einer vorhandenen Installation entfällt der zusätzliche Download.
+5. Prüfe deine Auswahl und wähle **Installieren**. Wenn du Shopstudio ausgewählt hast, prüft Versandstudio vor dem Start des separaten Assistenten die Dateigröße und die SHA-256-Prüfsumme. Ein Abbruch der Shopstudio-Installation lässt Versandstudio installiert.
+6. Mit **Versandstudio jetzt starten** kannst du die Anwendung nach der Installation öffnen.
 
 Wenn du die private Testversion 1.0.19 genutzt hast, schließe sie vor der Installation. Wähle den regulären Programmordner und öffne danach die Verknüpfung **Heimatkraft Versandstudio** ohne den Zusatz „Test“. Beide Versionen greifen im selben Windows-Konto auf gemeinsame Einstellungen und das Versandarchiv zu.
 
 ## Freiwillige Nutzungsstatistik
 
-Die Statistik ist auch nach einem Update standardmäßig aus. Die Kenntnisnahme der Datenschutzhinweise im Setup ist keine Einwilligung in die Statistik. Unter **Einstellungen → Datenschutz** kannst du die Teilnahme für diesen Arbeitsplatz ein- und ausschalten. Ohne Teilnahme stehen dir die gleichen Funktionen und Kontingente zur Verfügung. [Was wird erfasst?](https://heimatkraft.de/internetmarke-studio/datenschutz.html#nutzungsstatistik)
+Bei einer unbeaufsichtigten Installation bleibt die aktuelle Einstellung erhalten. Die Kenntnisnahme der Datenschutzhinweise im Setup ist keine Einwilligung in die Statistik. Unter **Einstellungen → Datenschutz** kannst du die Teilnahme für diesen Arbeitsplatz ein- und ausschalten. Ohne Teilnahme stehen dir die gleichen Funktionen und Kontingente zur Verfügung. [Was wird erfasst?](https://heimatkraft.de/internetmarke-studio/datenschutz.html#nutzungsstatistik)
 
 ## JTL-Verbindung nach dem Update prüfen
 
@@ -32,10 +34,16 @@ Falls die Liste leer bleibt, prüfe die [Firmenzuordnung in JTL-Wawi](https://he
 Bei **JTL direkt** gilt die Auswahl im Reiter **Versand** für Internetmarke, DHL Paket Deutschland und DHL Kleinpaket. Die Automatik startest du separat. Ein Wechsel der Vorgabe stoppt die Automatik. Prüfe vor dem Start die Ausnahmen.
 
 - **Nach Freigabe in JTL** wartet auf den Versandabschluss in JTL.
-- **Jeden Kauf bestätigen** zeigt dir die Sendung, bevor du sie buchst. Du siehst bei Internetmarken den Betrag und bei DHL Produkt, Gewicht und den Hinweis auf deinen Vertragspreis.
-- **Automatisch am Packtisch** bucht geeignete neue offene Lieferscheine nach dem Start ohne Einzelbestätigung. Bereits offene Pakete bleiben ausgenommen.
+- **Offene Lieferscheine** zeigt dir die Sendung vor dem Kauf. Du bestätigst jede Buchung selbst. Du siehst bei Internetmarken den Betrag und bei DHL Produkt, Gewicht und den Hinweis auf deinen Vertragspreis.
+- **Am Packtisch** bucht geeignete neue offene Lieferscheine nach dem Start ohne Einzelbestätigung. Bereits offene Pakete bleiben ausgenommen.
 
-Bei offenen Lieferscheinen brauchst du für Internetmarken den [JTL-Versanddatenimport](Versanddatenimport.md). Bei DHL wird die Sendungsnummer in das vorhandene offene Paket eingetragen. Den Versandstatus setzt du in JTL. Beim Wechsel von der Testversion 1.0.24 prüfe die bisherigen Regeln einmal, bevor du den automatischen Kauf für DHL startest.
+Bei **Offene Lieferscheine** kann JTL eine einzelne Sendung direkt abschließen. Prüfe dafür die Option [Versand direkt an JTL melden](https://heimatkraft.de/internetmarke-studio/dokumentation.html#direkte-rueckmeldung) an der jeweiligen Versandart. Ohne direkte Rückmeldung nutzt du bei Internetmarken den [JTL-Versanddatenimport](Versanddatenimport.md). Bei DHL kontrollierst du die Sendungsnummer und schließt den Versand in JTL selbst ab.
+
+Mit **Letzten Status beim Neustart übernehmen** merkt sich die Automatik ihren Zustand. Wenn du die Option ausschaltest, startet Versandstudio mit ausgeschalteter Automatik. Ein pausierter Lauf wartet auf **Fortsetzen**. Ein Testlauf bleibt ein Testlauf.
+
+## Versandarchiv auf kleinen Bildschirmen
+
+Nutze die waagerechte Bildlaufleiste, um weitere Spalten zu sehen. Im gemeinsamen Archiv kannst du auch die Umschalttaste gedrückt halten und das Mausrad drehen. Wähle einen Beleg aus und klicke auf **Details** oder drücke **F2**, um lange Werte zu lesen. Der Privatmodus bleibt dabei erhalten.
 
 ## JTL-Versandarten und Internetmarken
 
@@ -49,7 +57,7 @@ Unter **Einstellungen → Versandautomatik** kannst du die Empfängeradresse fü
 
 ## Fortschritt bei Updates
 
-Öffne **Einstellungen → Hilfe & Updates → Software-Updates** und wähle **Nach Updates suchen**. Wenn eine neue Version verfügbar ist, wähle **Herunterladen und installieren** und bestätige den Download.
+Klicke in der Statusleiste auf **Update** oder öffne **Einstellungen → Hilfe & Updates → Software-Updates** und wähle **Nach Updates suchen**. Wenn eine neue Version verfügbar ist, wähle **Herunterladen und installieren** und bestätige den Download.
 
 Seit Version 1.0.18 erscheint der Fortschritt in der Fenstermitte. Bei einem Update aus Version 1.0.17 oder älter siehst du noch die bisherige Anzeige.
 
