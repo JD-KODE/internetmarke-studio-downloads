@@ -88,8 +88,16 @@ jobs:
           $originalBrowser = @(Get-BrowserManifest $base)
           if ($originalBrowser.Count -ne 70) { throw 'Vorgänger-Browser ist unvollständig' }
           Set-Content "$base/eigene-datei.txt" 'Bestand'
-          foreach ($target in @($base,(Join-Path $env:RUNNER_TEMP 'ShopstudioNew'))) {
-            $p = Start-Process $setup -ArgumentList @('/CURRENTUSER','/VERYSILENT','/NORESTART','/SUPPRESSMSGBOXES',"/DIR=`"$target`"") -PassThru -Wait
+          # Use the product's standard install directory for the footprint check.
+          # The runner scratch disk can be ReFS. The previous installation stays there.
+          $clean = Join-Path $env:LOCALAPPDATA 'Programs\Heimatkraft Shopstudio'
+          if (Test-Path -LiteralPath $clean) { throw 'Ziel für Neuinstallation bereits belegt' }
+          foreach ($target in @($base,$clean)) {
+            $drive = [System.IO.DriveInfo]::new([System.IO.Path]::GetPathRoot($target))
+            Write-Host "Installationsziel $target Dateisystem $($drive.DriveFormat)"
+            if ($target -eq $clean -and $drive.DriveFormat -ne 'NTFS') { throw 'NTFS-Testziel erforderlich' }
+            $logPath = Join-Path $env:RUNNER_TEMP 'setup-log.txt'
+            $p = Start-Process $setup -ArgumentList @('/CURRENTUSER',"/LOG=$logPath",'/VERYSILENT','/NORESTART','/SUPPRESSMSGBOXES',"/DIR=`"$target`"") -PassThru -Wait
             if ($p.ExitCode -ne 0) {throw 'Installation fehlgeschlagen'}
             foreach ($file in @('Heimatkraft-Shopstudio.exe','jtl-bridge/ShopJtl.dll','jtl-bridge/ShopNewsletter.exe','jtl-bridge/ShopNewsletter.dll','jtl-bridge/ShopNewsletter.deps.json','jtl-bridge/ShopNewsletter.runtimeconfig.json','jtl-bridge/ShopJtl.exe','jtl-bridge/ShopJtl.deps.json','jtl-bridge/ShopJtl.runtimeconfig.json','recht/Datenschutz.txt','recht/KI-Anbieter.txt','_internal/alt_plugin.php','_internal/newsletter_plugin.php','_internal/newsletter_customers.sql','_internal/README.md')) {
               if ((Get-FileHash "$target/$file").Hash -ne (Get-FileHash "dist/Heimatkraft-Shopstudio/$file").Hash) {throw "Unvollständige Installation $file"}
@@ -102,7 +110,10 @@ jobs:
             if (Test-Path "$env:LOCALAPPDATA\Programs\InternetmarkeStudio\InternetmarkeStudio.exe") {throw 'Versandstudio wurde ungefragt installiert'}
             if ($target -ne $base) {
               python compact380.py --measure "$target"
-              if ($LASTEXITCODE -ne 0) { throw 'NTFS-Platzbedarf der Neuinstallation' }
+              if ($LASTEXITCODE -ne 0) {
+                Select-String -Path $logPath -Pattern 'compact.exe|Exit code|Error' | Select-Object -First 8 | ForEach-Object { Write-Host $_.Line.Substring(0,[Math]::Min(175,$_.Line.Length)) }
+                throw 'NTFS-Platzbedarf der Neuinstallation'
+              }
             }
             $env:SHOPSTUDIO_SMOKE_LOG = Join-Path $target 'test.txt'
             $p = Start-Process "$target/Heimatkraft-Shopstudio.exe" -ArgumentList '--smoke' -PassThru
