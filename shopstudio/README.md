@@ -1,8 +1,27 @@
 # Heimatkraft Shopstudio für Windows
 
-[Shopstudio 0.38.0 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.38.0/Heimatkraft-Shopstudio-Setup-0.38.0.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.38.0/Heimatkraft-Shopstudio-Setup-0.38.0.sha256)
+[Shopstudio 0.39.0 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.0/Heimatkraft-Shopstudio-Setup-0.39.0.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.0/Heimatkraft-Shopstudio-Setup-0.39.0.sha256)
 
-**Neu in 0.38.0**
+## Basis und Pro ab 1. Januar 2027
+
+Bis einschließlich 31. Dezember 2026 sind alle Funktionen frei. Danach wechselt Shopstudio ohne aktive Lizenz automatisch zu **Basis**. Es entsteht kein Abo. Bestehende Firmen- und Dauerlizenzen schalten **Pro** frei.
+
+| Funktion | Basis · kostenlos | Pro |
+| --- | --- | --- |
+| Shops je Händler | 1 aktiv | mehrere |
+| Artikel einlesen, Shop scannen, Texte bearbeiten, Verlauf und Programmupdates | enthalten | enthalten |
+| KI je Kalendermonat | 20 Artikel, 30 Bilder mit Alt-Text, 5 Bildoptimierungen, 2 KI-Newsletter | ohne diese Grenzen |
+| Newsletter gestalten und an die Testadresse schicken | enthalten | enthalten |
+| In JTL-Wawi schreiben, Ameise-Export, Varianten und Stapelbearbeitung | – | enthalten |
+| Kundenversand und automatische Rabattcodes | – | enthalten |
+| Shop- und Plugin-Updates prüfen | enthalten | enthalten |
+| Shop- und Plugin-Updates installieren, Urlaub, automatische Sicherungen | – | enthalten |
+
+Die Zähler gelten je Händlerprofil auf diesem PC im jeweiligen Windows-Benutzerkonto. Jeder Artikel und jedes Bild für Alt-Texte zählen nur einmal im Monat. Klicke auf den Tarif in der Statusleiste, um die verbleibenden Mengen zu sehen.
+
+**Pro** kostet 9,90 € netto pro Firma und Monat zuzüglich Umsatzsteuer und enthält auch Versandstudio. Ein vorhandener Firmenschlüssel reicht. [Alle Leistungen vergleichen](https://heimatkraft.de/internetmarke-studio/lizenz.html#shopstudio-tarife)
+
+**KI einrichten**
 
 Wähle unter **Einstellungen → KI-Anbindung** pro Shop ein Modell aus. Für **GPT-6 Luna** und **Claude Haiku 5.5** benötigst du einen eigenen API-Schlüssel. Bei diesen Anbietern können Nutzungskosten anfallen.
 
@@ -34,7 +53,7 @@ Bei einer Weiterleitung mit oder ohne www kannst du die Shopadresse im bestehend
 
 **Optionaler Prüfbrowser**
 
-Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.38.0/Heimatkraft-Shopstudio-Pruefbrowser-0.38.0.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
+Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.0/Heimatkraft-Shopstudio-Pruefbrowser-0.39.0.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
 
 **Optionen bei der Installation**
 
@@ -44,7 +63,7 @@ Wähle **Versandstudio mitinstallieren**, wenn du auch DHL-Etiketten und Interne
 
 **Freiwillige Nutzungsstatistik**
 
-Unter **Einstellungen → Datenschutz** kannst du für das aktuelle Händlerprofil freiwillig eine tägliche Nutzungsmeldung erlauben und die Einwilligung dort jederzeit widerrufen. Im Lesemodus findest du den Schalter auch im Lizenzbereich. Er ist zunächst ausgeschaltet. Funktionen, Lizenz und Kosten bleiben unabhängig von deiner Wahl gleich. [Datenschutz](https://heimatkraft.de/internetmarke-studio/datenschutz.html#nutzungsstatistik)
+Unter **Einstellungen → Datenschutz** kannst du für das aktuelle Händlerprofil freiwillig eine tägliche Nutzungsmeldung erlauben und die Einwilligung dort jederzeit widerrufen. Er ist zunächst ausgeschaltet. Funktionen, Lizenz und Kosten bleiben unabhängig von deiner Wahl gleich. [Datenschutz](https://heimatkraft.de/internetmarke-studio/datenschutz.html#nutzungsstatistik)
 
 **JTL-Wawi**
 
