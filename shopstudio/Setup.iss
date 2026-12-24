@@ -2,13 +2,13 @@
 AppId=Heimatkraft.Shopstudio
 AppName=Heimatkraft Shopstudio
 SetupIconFile=assets\shopstudio.ico
-AppVersion=0.38.0
-AppVerName=Heimatkraft Shopstudio 0.38.0
+AppVersion=0.39.0
+AppVerName=Heimatkraft Shopstudio 0.39.0
 AppPublisher=Dimitri Ruppel
 AppSupportURL=mailto:info@heimatkraft.de
 VersionInfoCompany=Dimitri Ruppel
 VersionInfoDescription=Heimatkraft Shopstudio für Windows
-VersionInfoVersion=0.38.0.0
+VersionInfoVersion=0.39.0.0
 WizardStyle=modern
 WizardSmallImageFile=shopstudio-setup.png
 WizardSizePercent=120,120
@@ -18,7 +18,7 @@ DefaultDirName={localappdata}\Programs\Heimatkraft Shopstudio
 DefaultGroupName=Heimatkraft Shopstudio
 PrivilegesRequired=lowest
 OutputDir=output
-OutputBaseFilename=Heimatkraft-Shopstudio-Setup-0.38.0
+OutputBaseFilename=Heimatkraft-Shopstudio-Setup-0.39.0
 Compression=lzma2
 SolidCompression=yes
 UninstallDisplayIcon={app}\Heimatkraft-Shopstudio.exe
@@ -83,9 +83,9 @@ Type: files; Name: "{localappdata}\Heimatkraft\Shopstudio\Nutzungsstatistik\Setu
 // The two optional choices are deliberately independent. No extra setup in unattended mode.
 const
   ShippingReg = 'Software\Microsoft\Windows\CurrentVersion\Uninstall\{A15D17A4-9FD7-4F76-9A80-92F1B7DFB3E0}_is1';
-  ShippingFile = 'Heimatkraft-Versandstudio-Setup-1.0.34.exe';
-  ShippingUrl = 'https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.34/';
-  ShippingDigest = 'fe74c57db3aab631f459e214d181ecf8451e420544c79a9fd9cb89bc4a3dd94a';
+  ShippingFile = 'Heimatkraft-Versandstudio-Setup-1.0.36.exe';
+  ShippingUrl = 'https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.36/';
+  ShippingDigest = '977f52ab9016e4e24db9ca28ccf8f1464198870628b53f01b721ff6ff6a90197';
 
 var
   UsagePage, ShippingPage: TWizardPage;

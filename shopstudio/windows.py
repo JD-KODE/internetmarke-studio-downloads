@@ -12,7 +12,7 @@ import os
 repo = 'JD-KODE/internetmarke-studio-downloads'
 assert os.environ['GITHUB_REPOSITORY']==repo
 config=json.loads(Path('shopstudio/windows.json').read_text(encoding='utf-8'))
-assert config['version']=='0.38.0'
+assert config['version']=='0.39.0'
 source=Path(os.environ['RUNNER_TEMP'])/'ShopstudioBase'
 source.mkdir(exist_ok=True)
 dist=Path('shopstudio/dist/Heimatkraft-Shopstudio')
@@ -55,12 +55,12 @@ def fingerprint(files):
 
 expected=manifest()
 baseline=fingerprint(expected)
-print('Shopstudio 0.37.3', baseline)
-assert config['base_sha256']=='15d75638c52a8e642ddea4eb71a55754adf5ca3376209a11bece6aaf5c1176fa'
-assert baseline==(2285,config['base_sha256']), 'Unexpected prior installation'
+print('Shopstudio 0.38.0', baseline)
+assert config['base_sha256']=='1f9fdeb527923b2ecda37b8ba5e98108c7d0f12ab63c0166d40ba1b82167f35c'
+assert baseline==(2286,config['base_sha256']), 'Unexpected prior installation'
 # The compiled changes are tracked alongside this manifest for reproducible builds.
 package_info = config['package']
-update_path = Path('shopstudio/updates/0.38.0.zip')
+update_path = Path('shopstudio/updates/0.39.0.zip')
 if (package_info['path'] != update_path.as_posix() or update_path.is_symlink()
         or update_path.stat().st_size != package_info['size'] or not 0 < package_info['size'] <= 16000000):
     raise ValueError('Unerwartete Update-Datei')
@@ -69,17 +69,15 @@ if hashlib.sha256(compiled_update).hexdigest() != package_info['sha256']:
     raise ValueError('Prüfsumme des kompilierten Updates stimmt nicht')
 with zipfile.ZipFile(io.BytesIO(compiled_update)) as archive:
     exe='Heimatkraft-Shopstudio.exe'
-    new_file='recht/KI-Anbieter.txt'
-    wanted={exe,'_internal/README.md','recht/Datenschutz.txt',new_file}|{
-        'jtl-bridge/ShopNewsletter.'+ext for ext in ('exe','dll','deps.json','runtimeconfig.json')}
+    wanted={exe,'_internal/README.md','recht/Datenschutz.txt','recht/Nutzungsbedingungen.txt'}
     contents=(wanted-{exe})|{'offsets.json','update.bin'}
     assert set(archive.namelist())==contents and len(archive.namelist())==len(contents)
     assert set(config['updated_sha256'])==wanted
     assert sum(entry.file_size for entry in archive.infolist())<=32000000
     assert archive.testzip() is None
     for name in sorted(wanted):
-        assert (dist/name).is_file()==(name!=new_file)
-        assert (name.casefold() in expected)==(name!=new_file)
+        assert (dist/name).is_file()
+        assert (name.casefold() in expected)
         if name==exe:
             # Reuse only byte ranges of the verified predecessor. Verify the complete
             # reconstructed application below before writing it to the staging area.
@@ -100,12 +98,12 @@ with zipfile.ZipFile(io.BytesIO(compiled_update)) as archive:
         expected[name.casefold()]=wanted_hash
         (dist/name).write_bytes(data)
         print(name,hashlib.sha256(data).hexdigest())
-assert '0.38.0' in (dist/'_internal/README.md').read_text(encoding='utf-8-sig').splitlines()[0]
-# 0.37.3 already separated the browser. The workflow pins its public ZIP
+assert '0.39.0' in (dist/'_internal/README.md').read_text(encoding='utf-8-sig').splitlines()[0]
+# 0.38.0 already separated the browser. The workflow pins its public ZIP
 # before this step. Keep all files and licence notices and update only the guide.
 assert not (dist/'pruefbrowser').exists()
-prior=Path(os.environ['RUNNER_TEMP'])/'Browser-0.37.3.zip'
-addon=Path('shopstudio/output/Heimatkraft-Shopstudio-Pruefbrowser-0.38.0.zip')
+prior=Path(os.environ['RUNNER_TEMP'])/'Browser-0.38.0.zip'
+addon=Path('shopstudio/output/Heimatkraft-Shopstudio-Pruefbrowser-0.39.0.zip')
 addon.parent.mkdir(exist_ok=True)
 guide='Zuerst-lesen-Pruefbrowser.txt'
 browser_prefix='pruefbrowser/'
@@ -117,8 +115,8 @@ with zipfile.ZipFile(prior) as original:
     assert sum(n.startswith(browser_prefix) for n in names)==70
     assert 'pruefbrowser/firefox-1586/firefox/firefox.exe' in names
     hints=original.read(guide).decode('utf-8-sig')
-    assert hints.startswith('Heimatkraft Shopstudio 0.37.3')
-    hints=hints.replace('Heimatkraft Shopstudio 0.37.3','Heimatkraft Shopstudio 0.38.0',1)
+    assert hints.startswith('Heimatkraft Shopstudio 0.38.0')
+    hints=hints.replace('Heimatkraft Shopstudio 0.38.0','Heimatkraft Shopstudio 0.39.0',1)
     preserved={}
     with zipfile.ZipFile(addon,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=7) as package:
         for name in names:
@@ -132,5 +130,5 @@ print(addon.name,addon.stat().st_size,digest(addon))
 shutil.copytree(dist/'recht','shopstudio/recht')
 verified=manifest()
 count,actual=fingerprint(verified)
-print('Shopstudio 0.38.0',count,'files',actual)
+print('Shopstudio 0.39.0',count,'files',actual)
 assert count==2286 and verified==expected, 'Unexpected runtime file or hash'

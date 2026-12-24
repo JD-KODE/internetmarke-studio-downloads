@@ -1,4 +1,4 @@
-name: Shopstudio 0.38.0 mit der öffentlichen Windows-Laufzeit testen
+name: Shopstudio 0.39.0 mit der öffentlichen Windows-Laufzeit testen
 on:
   push:
     branches: [main]
@@ -24,21 +24,21 @@ jobs:
       - name: Geprüfte öffentliche Vorgängerversion installieren
         run: |
           $base = Join-Path $env:RUNNER_TEMP 'ShopstudioBase'
-          $url = 'https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.3/Heimatkraft-Shopstudio-Setup-0.37.3.exe'
+          $url = 'https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.38.0/Heimatkraft-Shopstudio-Setup-0.38.0.exe'
           Invoke-WebRequest $url -OutFile old.exe
-          if ((Get-FileHash old.exe).Hash -ne '393809db7db1c3439a47834b36da2eba9162a282ddf5e3ebada0205d93928172') { throw 'Falsche Basis' }
+          if ((Get-FileHash old.exe).Hash -ne '79979f473ed359ebe9915837c1d6bb88fbb833a5db9c19845e7c69ff3a8fc8d5') { throw 'Falsche Basis' }
           $p = Start-Process .\old.exe -ArgumentList @('/CURRENTUSER','/VERYSILENT','/NORESTART','/SUPPRESSMSGBOXES',"/DIR=`"$base`"") -PassThru -Wait
           if ($p.ExitCode -ne 0) {throw 'Basisinstallation fehlgeschlagen'}
       - name: Optionalen Prüfbrowser der Vorgängerversion prüfen
         run: |
-          $uri = 'https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.3/Heimatkraft-Shopstudio-Pruefbrowser-0.37.3.zip'
-          $browser = Join-Path $env:RUNNER_TEMP 'Browser-0.37.3.zip'
+          $uri = 'https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.38.0/Heimatkraft-Shopstudio-Pruefbrowser-0.38.0.zip'
+          $browser = Join-Path $env:RUNNER_TEMP 'Browser-0.38.0.zip'
           Invoke-WebRequest $uri -OutFile $browser
-          if ((Get-FileHash $browser -Algorithm SHA256).Hash -ne 'ed5cb6bfaa226ce4b17b021c816ea43550c0fb6e9fdf2f8c6cb19758eec1379f') { throw 'Falscher Prüfbrowser' }
+          if ((Get-FileHash $browser -Algorithm SHA256).Hash -ne '22da283cc5b1beba0b2b6ff537c69011c3bdcddff8d1d1b11134e010a3a829c8') { throw 'Falscher Prüfbrowser' }
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Alle 2285 Dateien der Vorgängerversion prüfen und Update übernehmen
+      - name: Alle 2286 Dateien der Vorgängerversion prüfen und Update übernehmen
         run: python shopstudio/windows.py
         env:
           GH_TOKEN: ${{ github.token }}
@@ -52,7 +52,7 @@ jobs:
       - name: Freiwillige Optionen und Versandstudio-Download prüfen
         working-directory: shopstudio
         run: |
-          python -X utf8 check_setup.py 'output/Heimatkraft-Shopstudio-Setup-0.38.0.exe'
+          python -X utf8 check_setup.py 'output/Heimatkraft-Shopstudio-Setup-0.39.0.exe'
           if ($LASTEXITCODE -ne 0) {throw 'Installationsdialoge'}
           $source = Get-Content 'Setup.iss' -Raw -Encoding utf8
           function Read-ShippingConstant([string]$key) {
@@ -70,12 +70,12 @@ jobs:
         id: test
         working-directory: shopstudio
         run: |
-          $setup = (Resolve-Path 'output\Heimatkraft-Shopstudio-Setup-0.38.0.exe').Path
+          $setup = (Resolve-Path 'output\Heimatkraft-Shopstudio-Setup-0.39.0.exe').Path
           $base = Join-Path $env:RUNNER_TEMP 'ShopstudioBase'
-          $addon = (Resolve-Path 'output/Heimatkraft-Shopstudio-Pruefbrowser-0.38.0.zip').Path
+          $addon = (Resolve-Path 'output/Heimatkraft-Shopstudio-Pruefbrowser-0.39.0.zip').Path
           # Reproduce an existing installation with the optional browser.
           # The clean target must stay browser-free until the add-on is unpacked.
-          $oldAddon = Join-Path $env:RUNNER_TEMP 'Browser-0.37.3.zip'
+          $oldAddon = Join-Path $env:RUNNER_TEMP 'Browser-0.38.0.zip'
           $oldBrowser = Join-Path $env:RUNNER_TEMP 'Browser-Alt'
           Expand-Archive -Path $oldAddon -DestinationPath $oldBrowser
           Move-Item "$oldBrowser/pruefbrowser" "$base/pruefbrowser"
@@ -99,7 +99,7 @@ jobs:
             $logPath = Join-Path $env:RUNNER_TEMP 'setup-log.txt'
             $p = Start-Process $setup -ArgumentList @('/CURRENTUSER',"/LOG=$logPath",'/VERYSILENT','/NORESTART','/SUPPRESSMSGBOXES',"/DIR=`"$target`"") -PassThru -Wait
             if ($p.ExitCode -ne 0) {throw 'Installation fehlgeschlagen'}
-            foreach ($file in @('Heimatkraft-Shopstudio.exe','jtl-bridge/ShopJtl.dll','jtl-bridge/ShopNewsletter.exe','jtl-bridge/ShopNewsletter.dll','jtl-bridge/ShopNewsletter.deps.json','jtl-bridge/ShopNewsletter.runtimeconfig.json','jtl-bridge/ShopJtl.exe','jtl-bridge/ShopJtl.deps.json','jtl-bridge/ShopJtl.runtimeconfig.json','recht/Datenschutz.txt','recht/KI-Anbieter.txt','_internal/alt_plugin.php','_internal/newsletter_plugin.php','_internal/newsletter_customers.sql','_internal/README.md')) {
+            foreach ($file in @('Heimatkraft-Shopstudio.exe','jtl-bridge/ShopJtl.dll','jtl-bridge/ShopNewsletter.exe','jtl-bridge/ShopNewsletter.dll','jtl-bridge/ShopNewsletter.deps.json','jtl-bridge/ShopNewsletter.runtimeconfig.json','jtl-bridge/ShopJtl.exe','jtl-bridge/ShopJtl.deps.json','jtl-bridge/ShopJtl.runtimeconfig.json','recht/Nutzungsbedingungen.txt','recht/Datenschutz.txt','recht/KI-Anbieter.txt','_internal/alt_plugin.php','_internal/newsletter_plugin.php','_internal/newsletter_customers.sql','_internal/README.md')) {
               if ((Get-FileHash "$target/$file").Hash -ne (Get-FileHash "dist/Heimatkraft-Shopstudio/$file").Hash) {throw "Unvollständige Installation $file"}
             }
             if (!(Get-ChildItem "$target/recht/Lizenzen" -File -Recurse)) {throw 'Lizenztexte fehlen'}
@@ -122,6 +122,7 @@ jobs:
               throw 'Startprüfung fehlgeschlagen'
             }
             if (!(Get-Content $env:SHOPSTUDIO_SMOKE_LOG -Raw -Encoding utf8).Contains('Modellwechsel geprüft')) {throw 'KI-Prüfung fehlt'}
+            if (!(Get-Content $env:SHOPSTUDIO_SMOKE_LOG -Raw -Encoding utf8).Contains('Jahreswechsel, Bedienung und Kontingente')) {throw 'Basis-Test fehlt'}
             Write-Host "Startprüfung erfolgreich für $target"
           }
           if ((Get-Content "$base/eigene-datei.txt") -ne 'Bestand') {throw 'Bestandsdatei fehlt'}
@@ -140,15 +141,15 @@ jobs:
           $hash = (Get-FileHash $setup).Hash.ToLowerInvariant()
           $bytes = (Get-Item $setup).Length
           if ($bytes -lt 90000000 -or $bytes -ge 180000000) {throw 'Unerwartete Größe'}
-          Write-Host "Shopstudio 0.38.0 $bytes $hash"
+          Write-Host "Shopstudio 0.39.0 $bytes $hash"
           "digest=$hash" >> $env:GITHUB_OUTPUT
           "bytes=$bytes" >> $env:GITHUB_OUTPUT
       - uses: actions/upload-artifact@v4
         with:
-          name: Shopstudio-0.38.0
+          name: Shopstudio-0.39.0
           path: |
-            shopstudio/output/Heimatkraft-Shopstudio-Setup-0.38.0.exe
-            shopstudio/output/Heimatkraft-Shopstudio-Pruefbrowser-0.38.0.zip
+            shopstudio/output/Heimatkraft-Shopstudio-Setup-0.39.0.exe
+            shopstudio/output/Heimatkraft-Shopstudio-Pruefbrowser-0.39.0.zip
           retention-days: 7
           if-no-files-found: error
   release:
@@ -163,7 +164,7 @@ jobs:
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
-          name: Shopstudio-0.38.0
+          name: Shopstudio-0.39.0
           path: out
       - name: Genau den getesteten Installer freigeben und anonym prüfen
         env:

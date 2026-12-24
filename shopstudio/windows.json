@@ -1,9 +1,9 @@
 {
-  "version": "0.38.0",
+  "version": "0.39.0",
   "package": {
-    "path": "shopstudio/updates/0.38.0.zip",
-    "size": 550417,
-    "sha256": "1e02aabf27f64d9695e6efaa22dec2b7172f037d94f4cbe3515ef2491156a9b5"
+    "path": "shopstudio/updates/0.39.0.zip",
+    "size": 321355,
+    "sha256": "3754f4da2190c19a4cb8d011c834969c2bf1730fb600d585ff11798f9c1e4b88"
   },
   "icon": {
     "blobs": [
@@ -11,16 +11,12 @@
     ],
     "sha256": "64ce3855d96791001fe200f55de774aa09fa2d50303dece70a98137386a97712"
   },
-  "notes": "Heimatkraft Shopstudio 0.38.0 für Windows\n\n- **Zwei freiwillige Optionen im Setup** – Entscheide getrennt über die Nutzungsstatistik und den zusätzlichen Download von Versandstudio. Beides ist bei einer Neuinstallation ausgeschaltet.\n- **KI pro Shop wählen** – Unter Einstellungen → KI-Anbindung stehen GPT-6 Luna von OpenAI, Claude Haiku 5.5 von Anthropic und die lokalen Modelle Qwen 3.5 4B und 9B zur Auswahl. Die Online-Modelle brauchen einen eigenen API-Schlüssel und können Kosten verursachen.\n- **Lokale KI einrichten** – „PC-Details“ zeigt Prozessor, Grafik und freien Speicher. Shopstudio erkennt Ollama, bietet die Einrichtung an und testet das gewählte Modell mit einem Beispielartikel. Ollama und die Modelle sind separate Downloads.\n- **Dialoge im Shopstudio-Design** – Hinweise, Warnungen und Rückfragen passen sich dem hellen oder dunklen Design an. Auch bei langen Meldungen bleiben die Schaltflächen erreichbar.\n- **Schneller zwischen Bereichen wechseln** – Shopstudio vermeidet beim Start und beim Reiterwechsel unnötige Aktualisierungen.\n\nDas Update verwendet das bestehende reguläre Shopstudio-Profil. Auf unterstützten NTFS-Laufwerken werden die Programmdateien platzsparend gespeichert. Der optionale Prüfbrowser bleibt separat. Eine vorhandene private Testinstallation hat einen eigenen Datenordner.",
-  "base_sha256": "15d75638c52a8e642ddea4eb71a55754adf5ca3376209a11bece6aaf5c1176fa",
+  "notes": "Heimatkraft Shopstudio 0.39.0 für Windows\n\nBis einschließlich 31. Dezember 2026 sind alle Funktionen frei. Ab dem 1. Januar 2027 wechselst du ohne aktive Lizenz automatisch zu **Basis**. Es entsteht kein Abo.\n\n- **Basis bleibt kostenlos.** Für einen aktiven Shop je Händler kannst du Artikel einlesen, Texte bearbeiten und kopieren, den Shop analysieren, Updates prüfen, Newsletter gestalten und Testmails senden.\n- **Jeden Monat** stehen dir 20 unterschiedliche KI-Artikel, Alt-Texte für 30 Bilder, 5 Bildoptimierungen und 2 KI-Newsletter zur Verfügung. Die Kontingente gelten je Händlerprofil auf diesem PC im jeweiligen Windows-Benutzerkonto. In der Statusleiste findest du den aktuellen Stand. Bei Online-KI können Anbieterkosten entstehen.\n- **Pro** hebt diese Grenzen auf und umfasst mehrere Shops, Wawi-Übertragung, Ameise-Export, Stapelbearbeitung, Varianten, automatischen Bildabgleich, Kundenversand, Shop- und Plugin-Updates, Urlaubsmodus und automatische Sicherungen.\n- **Die gemeinsame Firmenlizenz** für Shopstudio und Versandstudio kostet 9,90 € netto pro Monat zuzüglich Umsatzsteuer. Bestehende Firmen- und Dauerlizenzen gelten weiter.\n\nGespeicherte Daten bleiben erhalten. Bitte schließe laufende Wartungen rechtzeitig ab und prüfe automatische Sicherungen vor dem Jahreswechsel. [Basis und Pro vergleichen](https://heimatkraft.de/internetmarke-studio/lizenz.html#shopstudio-tarife)",
+  "base_sha256": "1f9fdeb527923b2ecda37b8ba5e98108c7d0f12ab63c0166d40ba1b82167f35c",
   "updated_sha256": {
-    "_internal/README.md": "11fa07f220c42b7c7f6e81fa9004afae509e41f2bc9cb4f7d186999a17d42cb6",
-    "recht/Datenschutz.txt": "837ac8d2aeff73d75dca665b862dc50b1f779b13a8b5d82166cfa9c85ff781df",
-    "recht/KI-Anbieter.txt": "2028314c421f0bf8bb5669b9f5fe520080b1be04fa40338fbf6c6f9c2b3b4c9b",
-    "jtl-bridge/ShopNewsletter.exe": "c8792644a664689575634318f7939817a02a59f722b97c8af1880122e04ea2b8",
-    "jtl-bridge/ShopNewsletter.dll": "c3f31d4147b2031c7b93185d9784a145944ae71c2cb8f4ba1bfbbeec0f80b155",
-    "jtl-bridge/ShopNewsletter.deps.json": "2951edcfa8917e6e490715a10672f3728f48a164c0f63e4818dc1f24dea6293b",
-    "jtl-bridge/ShopNewsletter.runtimeconfig.json": "60da3dd0ebea57047d455bbe4d65027aa811bd4998d47ea9cd0e6111fed89815",
-    "Heimatkraft-Shopstudio.exe": "54e638b9d13643e5a34a37ffbd656917902cedb8be662367039ef73ededbe259"
+    "_internal/README.md": "c1ba438bb5bcd45e874c050e024872151dd41bd062d72918cfc9bdc159d072f2",
+    "recht/Datenschutz.txt": "9ecfdacde163b5882954879d895a19e7c4f5c2fc7f5e16c87a3b6185f6258a4e",
+    "recht/Nutzungsbedingungen.txt": "dd022b959a8da51b6f708bd814723015808b093a8ef5e4b4f2a52c5c6d172da6",
+    "Heimatkraft-Shopstudio.exe": "8ece2db78c2081f399eba3024d29875401bd6846960470f8ea93b03044f09a64"
   }
 }
