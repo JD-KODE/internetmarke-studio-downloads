@@ -4,7 +4,7 @@ Zwei Windows-Programme für die Arbeit mit JTL-Wawi und JTL-Shop. Beide Setups s
 
 | Programm | Windows 10 oder 11 · 64 Bit | Hilfe |
 | --- | --- | --- |
-| **Shopstudio** – Artikel und Varianten prüfen, KI-Vorschläge vergleichen, Bilder und Newsletter bearbeiten | [Shopstudio 0.37.3 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.3/Heimatkraft-Shopstudio-Setup-0.37.3.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/shopstudio-v0.37.3) |
+| **Shopstudio** – Artikel und Varianten prüfen, KI-Vorschläge vergleichen, Bilder und Newsletter bearbeiten | [Shopstudio 0.38.0 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.38.0/Heimatkraft-Shopstudio-Setup-0.38.0.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/shopstudio-v0.38.0) |
 | **Versandstudio** – Lieferscheine laden, Internetmarken und DHL-Labels drucken und Sendungen verfolgen | [Versandstudio 1.0.34 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.34/Heimatkraft-Versandstudio-Setup-1.0.34.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/v1.0.34) |
 
 > [!IMPORTANT]
@@ -44,7 +44,7 @@ Im [Windows-Setup](https://github.com/JD-KODE/internetmarke-studio-downloads/rel
 
 ## Was kostet die Nutzung?
 
-- **Shopstudio** ist bis einschließlich **31. Dezember 2026** ohne Lizenzgebühr nutzbar. Du brauchst für KI-Funktionen einen eigenen Zugang. Dein KI-Anbieter kann die Nutzung berechnen. Ab 1. Januar 2027 bleiben gespeicherte Texte, Entwürfe und Verlauf ohne aktive Lizenz im Lesemodus zugänglich. Prüfe rechtzeitig geplante PC-Backups und offene Wartungen.
+- **Shopstudio** ist bis einschließlich **31. Dezember 2026** ohne Lizenzgebühr nutzbar. Für OpenAI und Claude brauchst du einen eigenen API-Schlüssel. Dabei können Kosten entstehen. Die lokalen Qwen-Modelle laufen nach separater Einrichtung auf deinem PC. Ab 1. Januar 2027 bleiben gespeicherte Texte, Entwürfe und Verlauf ohne aktive Lizenz im Lesemodus zugänglich. Prüfe rechtzeitig geplante PC-Backups und offene Wartungen.
 - **Versandstudio** umfasst ohne Abo 100 reguläre Versandlabels oder Internetmarken pro Firma und Kalendermonat. Käufe im Marken-Shop zählen nicht mit. Porto und Versandkosten fallen separat an.
 - **Eine Firmenlizenz** für 9,90 € netto monatlich zuzüglich Umsatzsteuer gilt für beide Programme und alle Arbeitsplätze der Firma. Bestehende Abos und Dauerlizenzen gelten weiter. Durch Download oder Update entsteht kein Abo.
 

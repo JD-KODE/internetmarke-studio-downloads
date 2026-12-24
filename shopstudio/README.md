@@ -1,8 +1,18 @@
 # Heimatkraft Shopstudio für Windows
 
-[Shopstudio 0.37.3 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.3/Heimatkraft-Shopstudio-Setup-0.37.3.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.3/Heimatkraft-Shopstudio-Setup-0.37.3.sha256)
+[Shopstudio 0.38.0 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.38.0/Heimatkraft-Shopstudio-Setup-0.38.0.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.38.0/Heimatkraft-Shopstudio-Setup-0.38.0.sha256)
 
-**Neu in 0.37.3**
+**Neu in 0.38.0**
+
+Wähle unter **Einstellungen → KI-Anbindung** pro Shop ein Modell aus. Für **GPT-6 Luna** und **Claude Haiku 5.5** benötigst du einen eigenen API-Schlüssel. Bei diesen Anbietern können Nutzungskosten anfallen.
+
+Für lokale KI öffne **PC-Details** und prüfe den freien Arbeitsspeicher und den freien Platz auf dem Laufwerk. Wähle **Qwen 3.5 4B** (etwa 3,3 GB) oder **Qwen 3.5 9B** (etwa 6,6 GB) und dann **Lokal einrichten**. Shopstudio erkennt Ollama oder bietet die separate Einrichtung an (zusätzlich etwa 2,1 GB Download). Ein Beispielartikel zeigt dir die Antwortzeit. Shopstudio wechselt bei einem Fehler nicht selbstständig zu einem Cloud-Anbieter.
+
+Die Dialoge folgen dem hellen oder dunklen Design von Shopstudio. Lange Hinweise lassen sich scrollen. Beim Wechsel zwischen Arbeitsbereichen aktualisiert Shopstudio weniger Bedienelemente.
+
+Installiere das reguläre Setup für das öffentliche Update. Die private Testausgabe 0.38.0 verwendet einen eigenen Datenordner und erhält keine öffentlichen Programmupdates.
+
+**Shop-Wartung**
 
 Unter [Shop-Wartung → Übersicht](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html#wartung) zeigen dir vier Karten den Stand von JTL-Shop, Plugins, Backups und Urlaub. Von dort kannst du zum Beispiel direkt die Plugins prüfen oder deine Sicherungen öffnen.
 
@@ -24,7 +34,13 @@ Bei einer Weiterleitung mit oder ohne www kannst du die Shopadresse im bestehend
 
 **Optionaler Prüfbrowser**
 
-Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.37.3/Heimatkraft-Shopstudio-Pruefbrowser-0.37.3.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
+Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.38.0/Heimatkraft-Shopstudio-Pruefbrowser-0.38.0.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
+
+**Optionen bei der Installation**
+
+Die Auswahl zur Statistik gilt nur für das beim nächsten Start aktive Händlerprofil. Bei einer Neuinstallation ist die Statistik aus. Bei Updates kannst du deine Wahl beibehalten.
+
+Wähle **Versandstudio mitinstallieren**, wenn du auch DHL-Etiketten und Internetmarken drucken möchtest. Das Setup lädt Versandstudio getrennt herunter, prüft die Datei und startet den eigenen Installationsassistenten. Eine vorhandene Installation bleibt unverändert. Durch die Installation entsteht kein Abo.
 
 **Freiwillige Nutzungsstatistik**
 
