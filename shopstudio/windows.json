@@ -1,9 +1,9 @@
 {
-  "version": "0.37.3",
+  "version": "0.38.0",
   "package": {
-    "path": "shopstudio/updates/0.37.3.zip",
-    "sha256": "e5d33b72269548802dd0d9b522a3fe4169268a9804780935eb4dacb90392242a",
-    "size": 172787
+    "path": "shopstudio/updates/0.38.0.zip",
+    "size": 550417,
+    "sha256": "1e02aabf27f64d9695e6efaa22dec2b7172f037d94f4cbe3515ef2491156a9b5"
   },
   "icon": {
     "blobs": [
@@ -11,10 +11,16 @@
     ],
     "sha256": "64ce3855d96791001fe200f55de774aa09fa2d50303dece70a98137386a97712"
   },
-  "notes": "Heimatkraft Shopstudio 0.37.3 für Windows\n\n- **Beim Start weiterarbeiten** – Während Shopstudio nach Programm- und Plugin-Updates sucht, kannst du das Menü und die Arbeitsbereiche weiter nutzen. Die automatische Bereinigung alter Installationsdateien läuft ohne Wartedialog. Die Statusleiste zeigt die laufende Updateprüfung an.\n- **Shop-Wartung auf einen Blick** – Vier Karten zeigen dir den Stand von JTL-Shop, Plugins, Backups und Urlaub. Über die Schaltflächen auf der jeweiligen Karte kannst du direkt prüfen, planen oder Details öffnen. Doppelte Hinweise entfallen.\n- **Prüfen und installieren** – Auch manuell gestartete Programm- und Pluginprüfungen laufen im Hintergrund. Das Programmupdate installierst du weiterhin erst nach deiner Bestätigung. Deine Einstellungen für automatische Plugin-Updates bleiben erhalten.\n\nDas Setup verwendet das bestehende Shopstudio-Profil. Der optionale Prüfbrowser ist separat verfügbar. Ein vorhandener Prüfbrowser bleibt beim Update erhalten.",
-  "base_sha256": "355942ce88060d69e2168a860fe8cc17aa3486a416dde0f0037f14f2e42fee5b",
+  "notes": "Heimatkraft Shopstudio 0.38.0 für Windows\n\n- **Zwei freiwillige Optionen im Setup** – Entscheide getrennt über die Nutzungsstatistik und den zusätzlichen Download von Versandstudio. Beides ist bei einer Neuinstallation ausgeschaltet.\n- **KI pro Shop wählen** – Unter Einstellungen → KI-Anbindung stehen GPT-6 Luna von OpenAI, Claude Haiku 5.5 von Anthropic und die lokalen Modelle Qwen 3.5 4B und 9B zur Auswahl. Die Online-Modelle brauchen einen eigenen API-Schlüssel und können Kosten verursachen.\n- **Lokale KI einrichten** – „PC-Details“ zeigt Prozessor, Grafik und freien Speicher. Shopstudio erkennt Ollama, bietet die Einrichtung an und testet das gewählte Modell mit einem Beispielartikel. Ollama und die Modelle sind separate Downloads.\n- **Dialoge im Shopstudio-Design** – Hinweise, Warnungen und Rückfragen passen sich dem hellen oder dunklen Design an. Auch bei langen Meldungen bleiben die Schaltflächen erreichbar.\n- **Schneller zwischen Bereichen wechseln** – Shopstudio vermeidet beim Start und beim Reiterwechsel unnötige Aktualisierungen.\n\nDas Update verwendet das bestehende reguläre Shopstudio-Profil. Der optionale Prüfbrowser bleibt separat. Eine vorhandene private Testinstallation hat einen eigenen Datenordner.",
+  "base_sha256": "15d75638c52a8e642ddea4eb71a55754adf5ca3376209a11bece6aaf5c1176fa",
   "updated_sha256": {
-    "_internal/README.md": "ac13d02bd2db22ab3910be47e6b5a439e079e4f6bd43604d7fd9105c174e23e2",
-    "Heimatkraft-Shopstudio.exe": "8e9302b78dee52daf0325ba3aa77645297fbe0a2358f05f18ceccbc64866057d"
+    "_internal/README.md": "11fa07f220c42b7c7f6e81fa9004afae509e41f2bc9cb4f7d186999a17d42cb6",
+    "recht/Datenschutz.txt": "837ac8d2aeff73d75dca665b862dc50b1f779b13a8b5d82166cfa9c85ff781df",
+    "recht/KI-Anbieter.txt": "2028314c421f0bf8bb5669b9f5fe520080b1be04fa40338fbf6c6f9c2b3b4c9b",
+    "jtl-bridge/ShopNewsletter.exe": "c8792644a664689575634318f7939817a02a59f722b97c8af1880122e04ea2b8",
+    "jtl-bridge/ShopNewsletter.dll": "c3f31d4147b2031c7b93185d9784a145944ae71c2cb8f4ba1bfbbeec0f80b155",
+    "jtl-bridge/ShopNewsletter.deps.json": "2951edcfa8917e6e490715a10672f3728f48a164c0f63e4818dc1f24dea6293b",
+    "jtl-bridge/ShopNewsletter.runtimeconfig.json": "60da3dd0ebea57047d455bbe4d65027aa811bd4998d47ea9cd0e6111fed89815",
+    "Heimatkraft-Shopstudio.exe": "54e638b9d13643e5a34a37ffbd656917902cedb8be662367039ef73ededbe259"
   }
 }
