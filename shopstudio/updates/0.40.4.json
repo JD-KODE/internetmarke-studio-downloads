@@ -1,0 +1,21 @@
+{
+  "version": "0.40.4",
+  "notes": "Heimatkraft Shopstudio 0.40.4 für Windows x64\n\n- Die Verkaufsübersicht zeigt Artikel ohne Bestand. Die Analyse nutzt nach Möglichkeit Lagerbuchungen aus JTL-Wawi.\n- Basis bietet Monatsvergleich, Bestseller und Fehlbestände. Pro ergänzt Verkaufschancen und Vorschläge zur Nachbestellung.\n- In Pro siehst du Google-Impressionen, Klicks und Klickraten je zugeordneter Produktseite neben den Verkäufen. Google-Funktionen einschließlich Import sind Pro vorbehalten.\n- Newsletter, Artikelauswahl und Bedienung wurden überarbeitet.\n\nStarte das Setup, um Shopstudio zu aktualisieren oder neu zu installieren. Schließe vorher Shopstudio. Deine lokalen Daten bleiben erhalten.\nDer Prüfbrowser ist weiterhin optional. Ein vorhandener Prüfbrowser aus 0.39.1 kann weiterverwendet werden.",
+  "base_sha256": "e9732bad90e6842ffd59fb40b2aa82e5fe4a9ac93f6a8f1b963d32ece3efa8d0",
+  "final_sha256": "78b0c54d3279459e3f736b13e1a59b557675daeb977bdbf99ee59e295b4e1e42",
+  "updated_sha256": {
+    "Heimatkraft-Shopstudio.exe": "79b71d9a532d0b8c6003f7362f96877eeaf46dfc39aef6c96b57e9fa4f3de147",
+    "_internal/README.md": "bf0eeed2941eed34f8bd7cc5405bb17476f0b03ccc4dc1c53d1c4316b5958078",
+    "_internal/sales.sql": "2d5c884675347026a6f2b9f680ac0d4be62c489537c89782c24cfe61946b4d1a",
+    "jtl-bridge/ShopSales.deps.json": "5c655ae6b6e3cfa020f396796481cbf25ff5a3a8ffe4f198b5c916080d795563",
+    "jtl-bridge/ShopSales.dll": "61512d6066b2dfa7dc2320c8759e0195ba6f93b3b74c29b742eee422494a0e7c",
+    "jtl-bridge/ShopSales.exe": "0e0ddfe47886004b3fa0cb60c52f8ca6b5dc9cddbe53660914664a6d49e2b1b8",
+    "jtl-bridge/ShopSales.runtimeconfig.json": "60da3dd0ebea57047d455bbe4d65027aa811bd4998d47ea9cd0e6111fed89815",
+    "recht/Datenschutz.txt": "671dd2785003395ce05aa985336be099908b0116da0794a99981d879ce6e2831"
+  },
+  "package": {
+    "path": "shopstudio/updates/0.40.4.zip",
+    "size": 864581,
+    "sha256": "e74404247503bf4a9a128fdd4d8aa5488976ae6254f7718ecf3f9029bb03fadb"
+  }
+}

@@ -1,0 +1,111 @@
+name: Shopstudio 0.40.4 für Windows testen und freigeben
+on:
+  push:
+    branches: [main]
+    paths: ['shopstudio/updates/0.40.4.json']
+concurrency:
+  group: shopstudio-download
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  setup:
+    if: github.repository == 'JD-KODE/internetmarke-studio-downloads' && github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: windows-latest
+    timeout-minutes: 25
+    outputs:
+      digest: ${{ steps.test.outputs.digest }}
+      bytes: ${{ steps.test.outputs.bytes }}
+      addon_sha: ${{ steps.test.outputs.addon_sha }}
+      addon_bytes: ${{ steps.test.outputs.addon_bytes }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Geprüfte öffentliche Vorgängerversion installieren
+        run: |
+          $base = Join-Path $env:RUNNER_TEMP 'ShopstudioBase'
+          $url = 'https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.1/Heimatkraft-Shopstudio-Setup-0.39.1.exe'
+          curl.exe --fail --location --retry 2 --max-time 200 --silent --show-error $url --output old.exe
+          if ($LASTEXITCODE -ne 0) {throw 'Basisdownload fehlgeschlagen'}
+          if ((Get-FileHash old.exe).Hash -ne 'c8108f6a11aafc1c53c21c7e98c2976f00143dc86f4e08145912d8ce102e1fde') { throw 'Falsche Basis' }
+          $p = Start-Process .\old.exe -ArgumentList @('/CURRENTUSER','/VERYSILENT','/NORESTART','/SUPPRESSMSGBOXES',"/DIR=`"$base`"") -PassThru -Wait
+          if ($p.ExitCode -ne 0) {throw 'Basisinstallation fehlgeschlagen'}
+      - name: Optionalen Prüfbrowser der Vorgängerversion prüfen
+        run: |
+          $uri = 'https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.1/Heimatkraft-Shopstudio-Pruefbrowser-0.39.1.zip'
+          $browser = Join-Path $env:RUNNER_TEMP 'Browser-0.39.1.zip'
+          curl.exe --fail --location --retry 2 --max-time 200 --silent --show-error $uri --output $browser
+          if ($LASTEXITCODE -ne 0) {throw 'Prüfbrowser fehlt'}
+          if ((Get-FileHash $browser -Algorithm SHA256).Hash -ne 'c03b8a84d826a6399f20b9cc0559bf03389d7cc395f57bfb1f74e36fdefe95f1') { throw 'Falscher Prüfbrowser' }
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Alle 2286 Dateien der Vorgängerversion prüfen und Update übernehmen
+        run: python -X utf8 shopstudio/windows404.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Installationsprogramm erstellen
+        working-directory: shopstudio
+        run: |
+          python compact380.py
+          if ($LASTEXITCODE -ne 0) {throw 'Liste der Programmdateien fehlt'}
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" /Q Setup-full-404.iss
+          if ($LASTEXITCODE -ne 0) {throw 'Windows-Setup fehlt'}
+      - name: Freiwillige Optionen und Versandstudio-Download prüfen
+        working-directory: shopstudio
+        run: |
+          python -X utf8 check_setup.py 'output/Heimatkraft-Shopstudio-Setup-0.40.4.exe'
+          if ($LASTEXITCODE -ne 0) {throw 'Installationsdialoge'}
+          $source = Get-Content 'Setup-full-404.iss' -Raw -Encoding utf8
+          function Read-ShippingConstant([string]$key) {
+            $m = [regex]::Match($source, "(?m)^  $key = '([^']+)';")
+            if (!$m.Success) {throw 'Auslieferungsdaten für Versandstudio fehlen'}
+            return $m.Groups[1].Value
+          }
+          $url = (Read-ShippingConstant 'ShippingUrl') + (Read-ShippingConstant 'ShippingFile')
+          if ($url -notmatch '^https://github[.]com/JD-KODE/internetmarke-studio-downloads/releases/download/v[0-9.]+/Heimatkraft-Versandstudio-Setup-[0-9.]+[.]exe$') {throw 'Downloadziel'}
+          $shipping = Join-Path $env:RUNNER_TEMP 'Versandstudio-Check.exe'
+          curl.exe --fail --location --retry 2 --max-time 200 --silent --show-error $url --output $shipping
+          if ($LASTEXITCODE -ne 0) {throw 'Versandstudio-Download fehlgeschlagen'}
+          if ((Get-FileHash $shipping).Hash -ne (Read-ShippingConstant 'ShippingDigest')) {throw 'Download von Versandstudio passt nicht zur Prüfsumme'}
+          Remove-Item -LiteralPath $shipping
+      - name: Windows-Update, Profilschutz, Neuinstallation und optionalen Browser prüfen
+        id: test
+        run: |
+          $drive = [System.IO.DriveInfo]::new([System.IO.Path]::GetPathRoot($env:LOCALAPPDATA))
+          if ($drive.DriveFormat -ne 'NTFS') { throw 'NTFS-Testziel erforderlich' }
+          python -X utf8 shopstudio/check_windows404.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Shopstudio-0.40.4
+          path: |
+            shopstudio/output/Heimatkraft-Shopstudio-Setup-0.40.4.exe
+            shopstudio/output/Heimatkraft-Shopstudio-Pruefbrowser-0.40.4.zip
+          compression-level: 0
+          retention-days: 7
+          if-no-files-found: error
+  release:
+    if: github.repository == 'JD-KODE/internetmarke-studio-downloads' && github.ref == 'refs/heads/main' && github.event_name == 'push' && needs.setup.result == 'success'
+    needs: setup
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: Shopstudio-0.40.4
+          path: out
+      - name: Genau den getesteten Installer freigeben und anonym prüfen
+        env:
+          GH_REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+          SIZE: ${{ needs.setup.outputs.bytes }}
+          SHA256: ${{ needs.setup.outputs.digest }}
+          ADDON_SHA256: ${{ needs.setup.outputs.addon_sha }}
+          ADDON_SIZE: ${{ needs.setup.outputs.addon_bytes }}
+        run: python -X utf8 shopstudio/publish_windows404.py
