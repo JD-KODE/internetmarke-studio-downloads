@@ -5,12 +5,14 @@ Zwei Windows-Programme für die Arbeit mit JTL-Wawi und JTL-Shop. Beide Setups s
 | Programm | Windows 10 oder 11 · 64 Bit | Hilfe |
 | --- | --- | --- |
 | **Shopstudio** – Artikel und Varianten prüfen, KI-Vorschläge vergleichen, Bilder und Newsletter bearbeiten | [Shopstudio 0.39.1 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.1/Heimatkraft-Shopstudio-Setup-0.39.1.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/shopstudio-v0.39.1) |
-| **Versandstudio** – Lieferscheine laden, Internetmarken und DHL-Labels drucken und Sendungen verfolgen | [Versandstudio 1.0.38 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.38/Heimatkraft-Versandstudio-Setup-1.0.38.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/v1.0.38) |
+| **Versandstudio** – Lieferscheine laden, Internetmarken und DHL-Labels drucken und Sendungen verfolgen | [Versandstudio 1.0.39 herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.39/Heimatkraft-Versandstudio-Setup-1.0.39.exe) | [Handbuch](https://heimatkraft.de/internetmarke-studio/dokumentation.html) · [Änderungen und SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/v1.0.39) |
 
 > [!IMPORTANT]
 > Ist die **Versandautomatik im Echtbetrieb** aktiviert, kann sie nach dem Neustart wieder kostenpflichtige Sendungen buchen und Labels drucken. Schalte sie vor dem Update aus, wenn du das vermeiden möchtest. Sichere vor einer Aktualisierung deine Daten.
 
 ## Installation von Versandstudio
+
+**Neu in Versandstudio 1.0.39** · Versandstudio prüft die Postnummer für Packstationen, Postfilialen und DHL Paketshops vor dem Kauf. Für den [DHL-Dateiaustausch am Packtisch](Versanddatenimport.md) reicht ein Hauptordner. Der Briefimport kann Straße und Hausnummer aus getrennten Spalten übernehmen.
 
 **Neu in beiden Programmen** · Das Headset bei **Hilfe & Support** zeigt offene Anfragen und neue Antworten. Melde dein Problem direkt im Programm, füge auf Wunsch einen geprüften Screenshot hinzu und schwärze vorher vertrauliche Stellen. Die KI-Analyse ist für jede Nachricht freiwillig. Antworten findest du unter **Meine Anfragen**. [Anleitung für Shopstudio](https://heimatkraft.de/internetmarke-studio/shopstudio-dokumentation.html#support) · [Anleitung für Versandstudio](https://heimatkraft.de/internetmarke-studio/dokumentation.html#support)
 
@@ -46,9 +48,9 @@ Bei zusätzlichen JTL-Mandanten wie **Mandant_1** lädt Versandstudio die zugeor
 
 Über [Versand → Zusammenfassen](https://heimatkraft.de/internetmarke-studio/dokumentation.html#zusammenfassen) kannst du mehrere passende Lieferscheine mit einem DHL-Etikett oder einer Internetmarke versenden. Auch bei eingeschalteter Automatik entscheidest du vor dem Kauf. Lade alle beteiligten Lieferscheine vor der ersten Buchung.
 
-Im [Windows-Setup](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.38/Heimatkraft-Versandstudio-Setup-1.0.38.exe) bestätigst du die Nutzungsbedingungen und die Kenntnisnahme der Datenschutzhinweise getrennt. Vor der Installation kannst du **Shopstudio mitinstallieren** wählen. Nur dann startet der zusätzliche Download von rund 114 MB. Am Ende kannst du Versandstudio auf Wunsch öffnen. Der Shopstudio-Assistent öffnet sich erst nach der Dateiprüfung. Sobald Versandstudio die Installation erkennt, kannst du den Banner ausblenden und unter **Einstellungen → Hilfe & Updates** wieder einblenden.
+Im [Windows-Setup](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.39/Heimatkraft-Versandstudio-Setup-1.0.39.exe) bestätigst du die Nutzungsbedingungen und die Kenntnisnahme der Datenschutzhinweise getrennt. Vor der Installation kannst du **Shopstudio mitinstallieren** wählen. Nur dann startet der zusätzliche Download der aktuellen öffentlichen Shopstudio-Version. Am Ende kannst du Versandstudio auf Wunsch öffnen. Der Shopstudio-Assistent öffnet sich erst nach der Dateiprüfung. Sobald Versandstudio die Installation erkennt, kannst du den Banner ausblenden und unter **Einstellungen → Hilfe & Updates** wieder einblenden.
 
-[Einrichtung und Aktualisierung](INSTALLATION.md) · [Versionshinweise](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/v1.0.38)
+[Einrichtung und Aktualisierung](INSTALLATION.md) · [Versionshinweise](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/tag/v1.0.39)
 
 ## Was kostet die Nutzung?
 

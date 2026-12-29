@@ -1,4 +1,4 @@
-# Heimatkraft Versandstudio 1.0.36 für Windows
+# Heimatkraft Versandstudio 1.0.39 für Windows
 
 ## Vor einem Update
 
@@ -6,10 +6,10 @@ Sichere deine Daten. **Schalte die Versandautomatik im Echtbetrieb vor dem Updat
 
 ## Installieren
 
-1. Lade [Heimatkraft-Versandstudio-Setup-1.0.36.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.36/Heimatkraft-Versandstudio-Setup-1.0.36.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.36/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
+1. Lade [Heimatkraft-Versandstudio-Setup-1.0.39.exe](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.39/Heimatkraft-Versandstudio-Setup-1.0.39.exe) im Windows-Konto des Packplatzes herunter. Du kannst den SHA-256-Wert mit [SHA256.txt](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/v1.0.39/SHA256.txt) vergleichen. Bei Abweichungen die Datei nicht starten.
 2. Installiere das Update in den bisherigen Programmordner. Die Nutzungsbedingungen und die Datenschutzhinweise erscheinen auf eigenen Seiten. Du findest die Texte später unter **Einstellungen → Hilfe & Updates → Anbieter & Rechtliches → Softwaredokumente**.
 3. Wähle die **Nutzungsstatistik** für deinen Arbeitsplatz. Bei einer Neuinstallation ist **Nein, keine Nutzung melden** markiert. Bei Updates ist **Bisherige Einstellung beibehalten** markiert. Deine Auswahl wird beim nächsten Programmstart übernommen.
-4. Über **Shopstudio mitinstallieren** kannst du Shopstudio 0.38.0 zusätzlich herunterladen. Der Download ist optional und rund 114 MB groß. Bei einer vorhandenen Installation entfällt der zusätzliche Download.
+4. Über **Shopstudio mitinstallieren** kannst du die aktuelle öffentliche Shopstudio-Version zusätzlich herunterladen. Bei einer vorhandenen Installation entfällt der zusätzliche Download.
 5. Prüfe deine Auswahl und wähle **Installieren**. Wenn du Shopstudio ausgewählt hast, prüft Versandstudio vor dem Start des separaten Assistenten die Dateigröße und die SHA-256-Prüfsumme. Ein Abbruch der Shopstudio-Installation lässt Versandstudio installiert.
 6. Mit **Versandstudio jetzt starten** kannst du die Anwendung nach der Installation öffnen.
 
@@ -18,6 +18,10 @@ Wenn du die private Testversion 1.0.19 genutzt hast, schließe sie vor der Insta
 ## Freiwillige Nutzungsstatistik
 
 Bei einer unbeaufsichtigten Installation bleibt die aktuelle Einstellung erhalten. Die Kenntnisnahme der Datenschutzhinweise im Setup ist keine Einwilligung in die Statistik. Unter **Einstellungen → Datenschutz** kannst du die Teilnahme für diesen Arbeitsplatz ein- und ausschalten. Ohne Teilnahme stehen dir die gleichen Funktionen und Kontingente zur Verfügung. [Was wird erfasst?](https://heimatkraft.de/internetmarke-studio/datenschutz.html#nutzungsstatistik)
+
+## DHL und CSV nach dem Update
+
+Bei bestehenden Direktverbindungen musst du keinen Ordner einrichten. Für den Dateiaustausch mit DHL Paket Deutschland findest du unter **Einstellungen → JTL-Wawi → DHL · CSV-Austausch** die Ordnerprüfung und die Exportvorlage. Verwende für Beispieldateien einen getrennten Testordner und lasse die Automatik ausgeschaltet. [Anleitung für den Versanddatenimport](Versanddatenimport.md)
 
 ## JTL-Verbindung nach dem Update prüfen
 
