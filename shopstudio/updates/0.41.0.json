@@ -1,0 +1,18 @@
+{
+  "version": "0.41.0",
+  "notes": "Heimatkraft Shopstudio 0.41.0 für Windows x64\n\n- KI-Vorschläge für Artikel und Bild-Alt-Texte gesammelt prüfen und übernehmen. Bestätigte Änderungen werden beim Fortsetzen übersprungen.\n- Globale und shopspezifische Texte getrennt bearbeiten. Bei geänderten Merkmalen bleiben betroffene Artikel zur Prüfung offen.\n- In der Verkaufsanalyse zwischen Netto und Brutto wechseln. Für ältere Berichte die Daten einmal neu aus JTL-Wawi laden.\n- Die Firmenlizenz aus Versandstudio auf demselben PC übernehmen oder einen weiteren PC mit derselben Wawi nach Codevergleich freigeben.\n- Ruhigere Ansichten, klarere Statusanzeigen und eine erneute Versionsprüfung vor der Installation.\n\nSchließe Shopstudio und starte das Setup. Lokale Daten bleiben erhalten. Ein bereits installierter Prüfbrowser aus 0.40.4 kann weiterverwendet werden.",
+  "base_sha256": "78b0c54d3279459e3f736b13e1a59b557675daeb977bdbf99ee59e295b4e1e42",
+  "final_sha256": "7aea8a75bb152ac8ec631124f3341f14c44c1d8a65974dbcf347ec267967c5ad",
+  "updated_sha256": {
+    "Heimatkraft-Shopstudio.exe": "ac3711b6f79558f8b7232c02e9ac75cb11d04b4311771addebeac7ab3869c173",
+    "_internal/README.md": "808f0da506cc35d501ca19330f0859a3aad609cab2a29723925b2c70f3a966d2",
+    "_internal/sales.sql": "814b04bfecea05731dab0fc59663c475232db44a50b049db7fff3d92049f7242",
+    "jtl-bridge/ShopSales.dll": "4b1d802e8d623bce9346f44e464bc057efe801471cf1044e1ee220438f15419e",
+    "recht/Datenschutz.txt": "e02c667176dee3b08abfe7c50f5a844017599470d5f9e2779a42ce1017649693"
+  },
+  "package": {
+    "path": "shopstudio/updates/0.41.0.zip",
+    "size": 814969,
+    "sha256": "4f466392df8b33fd7a340d27a49e2bfebb44ae72b7d3dca3e5fb3dbfd814e6ff"
+  }
+}

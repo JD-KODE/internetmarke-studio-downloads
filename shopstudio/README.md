@@ -1,6 +1,13 @@
 # Heimatkraft Shopstudio für Windows
 
-[Shopstudio 0.39.1 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.1/Heimatkraft-Shopstudio-Setup-0.39.1.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.1/Heimatkraft-Shopstudio-Setup-0.39.1.sha256)
+[Shopstudio 0.41.0 für Windows herunterladen](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.41.0/Heimatkraft-Shopstudio-Setup-0.41.0.exe) · [SHA-256](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.41.0/Heimatkraft-Shopstudio-Setup-0.41.0.sha256)
+
+## Neu in 0.41.0
+
+- KI-Entwürfe für Artikel und Alt-Texte in der Vorschau prüfen und gesammelt übernehmen.
+- Änderungen auf einen Shop begrenzen oder die Wawi-Standardtexte bearbeiten.
+- Netto und Brutto in der Verkaufsanalyse umschalten. Ältere Berichte einmal über **Aus Wawi laden** aktualisieren.
+- Unter **Firmenlizenz** einen weiteren PC mit derselben Wawi nach Codevergleich freigeben.
 
 ## Hilfe & Support
 
@@ -12,7 +19,7 @@ Ob OpenAI die jeweilige Nachricht mit den gewählten Anhängen analysieren darf,
 
 ## Basis und Pro ab 1. Januar 2027
 
-Bis einschließlich 31. Dezember 2026 sind alle Funktionen frei. Danach wechselt Shopstudio ohne aktive Lizenz automatisch zu **Basis**. Es entsteht kein Abo. Bestehende Firmen- und Dauerlizenzen schalten **Pro** frei.
+Ohne aktive Lizenz verwendet Shopstudio automatisch **Basis**. Es entsteht kein Abo. Bestehende Firmen- und Dauerlizenzen schalten **Pro** frei.
 
 | Funktion | Basis · kostenlos | Pro |
 | --- | --- | --- |
@@ -61,7 +68,7 @@ Bei einer Weiterleitung mit oder ohne www kannst du die Shopadresse im bestehend
 
 **Optionaler Prüfbrowser**
 
-Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.39.1/Heimatkraft-Shopstudio-Pruefbrowser-0.39.1.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
+Für den Käufertest kannst du Edge, Chrome oder den vorhandenen Prüfbrowser verwenden. Falls keiner davon verfügbar ist, entpacke das [Zusatzpaket](https://github.com/JD-KODE/internetmarke-studio-downloads/releases/download/shopstudio-v0.41.0/Heimatkraft-Shopstudio-Pruefbrowser-0.41.0.zip) und kopiere den Ordner **pruefbrowser** neben die Programmdatei. Die Shopanmeldung verwendet Microsoft WebView2.
 
 **Optionen bei der Installation**
 
